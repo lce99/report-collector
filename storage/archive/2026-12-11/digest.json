@@ -1,19 +1,19 @@
 {
   "date": "2026-12-11",
   "requested_date": "2026-12-11",
-  "generated_at": "2026-12-11T08:21:03+09:00",
+  "generated_at": "2026-12-11T23:14:21+09:00",
   "collection_note": "",
   "dashboard_url": "https://lce99.github.io/report-collector/?date=2026-12-11",
-  "editorial_note": "이익 추정 상향 1건이 감지됐습니다. 오늘은 종목분석 리포트가 2건으로 가장 많았습니다. 신한투자증권, 한국투자증권 발간 비중이 높았고, 우선 확인할 만한 핵심 리포트는 노머스; 2027년은 공연의 해, 지아이이노베이션; NDR 후기: 근거 있는 자신감, 2026년 12월 11일 한눈에 투데이입니다.",
+  "editorial_note": "이익 추정 상향 5건, 마진 개선 2건이 감지됐습니다. 오늘은 산업분석 리포트가 8건으로 가장 많았습니다. 미래에셋증권, 신한투자증권 발간 비중이 높았고, 우선 확인할 만한 핵심 리포트는 신한 자동차/철강금속 Weekly(2026.12.11), 인텔리빅스 (420610/Not Rated), 노머스; 2027년은 공연의 해입니다.",
   "keywords": [
-    "노머스",
-    "년은",
-    "공연의",
-    "지아이이노베이션",
-    "NDR",
-    "후기",
-    "근거",
-    "있는"
+    "신한",
+    "마켓",
+    "AI",
+    "자동차",
+    "철강금속",
+    "인텔리빅스",
+    "NOT",
+    "RATED"
   ],
   "priority_filters": {
     "enabled": true,
@@ -35,24 +35,24 @@
       "항공"
     ],
     "priority_only": false,
-    "matched_reports": 2,
-    "matched_must_read": 2
+    "matched_reports": 12,
+    "matched_must_read": 8
   },
   "stats": {
-    "total_reports": 5,
-    "priority_match_reports": 2,
+    "total_reports": 19,
+    "priority_match_reports": 12,
     "pdf_text_reports": 0,
-    "estimate_metric_reports": 1,
-    "estimate_signal_reports": 1,
-    "earnings_estimate_up": 1,
-    "earnings_estimate_down": 0,
-    "margin_estimate_up": 0,
+    "estimate_metric_reports": 2,
+    "estimate_signal_reports": 6,
+    "earnings_estimate_up": 5,
+    "earnings_estimate_down": 2,
+    "margin_estimate_up": 2,
     "margin_estimate_down": 0,
     "estimate_revision_up": 0,
     "estimate_revision_down": 0,
     "llm_summary_reports": 0,
     "llm_investment_memo_reports": 0,
-    "changed_reports": 1,
+    "changed_reports": 6,
     "collector_health": [
       {
         "source": "naver_research",
@@ -60,34 +60,34 @@
         "collector": "NaverResearchCollector",
         "status": "empty",
         "report_count": 0,
-        "duration_seconds": 12.76,
+        "duration_seconds": 11.23,
         "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
       },
       {
         "source": "mirae_asset_official",
         "label": "미래에셋증권 공식",
         "collector": "MiraeAssetCollector",
-        "status": "empty",
-        "report_count": 0,
-        "duration_seconds": 1.62,
-        "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
+        "status": "ok",
+        "report_count": 10,
+        "duration_seconds": 19.03,
+        "message": ""
       },
       {
         "source": "korea_investment_official",
         "label": "한국투자증권 공식",
         "collector": "KoreaInvestmentCollector",
-        "status": "ok",
-        "report_count": 1,
-        "duration_seconds": 23.7,
-        "message": ""
+        "status": "failed",
+        "report_count": 0,
+        "duration_seconds": 0.84,
+        "message": "HTTPError: HTTP Error 403: Forbidden"
       },
       {
         "source": "shinhan_investment_official",
         "label": "신한투자증권 공식",
         "collector": "ShinhanInvestmentCollector",
         "status": "ok",
-        "report_count": 4,
-        "duration_seconds": 8.2,
+        "report_count": 9,
+        "duration_seconds": 8.5,
         "message": ""
       }
     ],
@@ -96,16 +96,16 @@
       "active_date": "2026-12-11",
       "attempt_count": 1,
       "ok_sources": 2,
-      "empty_sources": 2,
-      "failed_sources": 0,
-      "raw_report_count": 5,
-      "deduped_report_count": 5
+      "empty_sources": 1,
+      "failed_sources": 1,
+      "raw_report_count": 19,
+      "deduped_report_count": 19
     },
     "collector_health_attempts": [
       {
         "date": "2026-12-11",
-        "raw_report_count": 5,
-        "deduped_report_count": 5,
+        "raw_report_count": 19,
+        "deduped_report_count": 19,
         "collectors": [
           {
             "source": "naver_research",
@@ -113,34 +113,34 @@
             "collector": "NaverResearchCollector",
             "status": "empty",
             "report_count": 0,
-            "duration_seconds": 12.76,
+            "duration_seconds": 11.23,
             "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
           },
           {
             "source": "mirae_asset_official",
             "label": "미래에셋증권 공식",
             "collector": "MiraeAssetCollector",
-            "status": "empty",
-            "report_count": 0,
-            "duration_seconds": 1.62,
-            "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
+            "status": "ok",
+            "report_count": 10,
+            "duration_seconds": 19.03,
+            "message": ""
           },
           {
             "source": "korea_investment_official",
             "label": "한국투자증권 공식",
             "collector": "KoreaInvestmentCollector",
-            "status": "ok",
-            "report_count": 1,
-            "duration_seconds": 23.7,
-            "message": ""
+            "status": "failed",
+            "report_count": 0,
+            "duration_seconds": 0.84,
+            "message": "HTTPError: HTTP Error 403: Forbidden"
           },
           {
             "source": "shinhan_investment_official",
             "label": "신한투자증권 공식",
             "collector": "ShinhanInvestmentCollector",
             "status": "ok",
-            "report_count": 4,
-            "duration_seconds": 8.2,
+            "report_count": 9,
+            "duration_seconds": 8.5,
             "message": ""
           }
         ]
@@ -148,37 +148,37 @@
     ],
     "collector_alerts": [
       {
-        "type": "collector_empty",
-        "severity": "warning",
-        "source": "mirae_asset_official",
-        "label": "미래에셋증권 공식",
-        "title": "미래에셋증권 공식 무출력",
-        "message": "오늘 0건입니다. 최근 평균은 4.6건입니다.",
+        "type": "collector_failed",
+        "severity": "critical",
+        "source": "korea_investment_official",
+        "label": "한국투자증권 공식",
+        "title": "한국투자증권 공식 수집 실패",
+        "message": "HTTPError: HTTP Error 403: Forbidden",
         "current_count": 0,
-        "average_count": 4.6,
+        "average_count": 2.8,
         "sample_days": 5
       }
     ],
     "collector_alert_summary": {
       "available": true,
       "total_alerts": 1,
-      "critical_alerts": 0,
-      "warning_alerts": 1,
-      "failed_sources": 0,
-      "empty_sources": 1,
+      "critical_alerts": 1,
+      "warning_alerts": 0,
+      "failed_sources": 1,
+      "empty_sources": 0,
       "volume_drop_alerts": 0
     },
     "link_health": {
-      "pdf_preferred": 4,
-      "detail_only": 1,
+      "pdf_preferred": 19,
+      "detail_only": 0,
       "missing": 0,
-      "total": 5
+      "total": 19
     },
     "must_read_diversity": {
-      "selected": 5,
-      "unique_subject_or_title": 5,
+      "selected": 12,
+      "unique_subject_or_title": 12,
       "unique_brokers": 2,
-      "max_broker_count": 4,
+      "max_broker_count": 7,
       "max_subject_or_title_count": 1,
       "broker_soft_limit": 3,
       "broker_hard_limit": 5,
@@ -186,48 +186,52 @@
     },
     "categories": [
       {
+        "label": "산업분석",
+        "count": 8
+      },
+      {
+        "label": "시황정보",
+        "count": 5
+      },
+      {
+        "label": "경제분석",
+        "count": 3
+      },
+      {
         "label": "종목분석",
         "count": 2
       },
       {
-        "label": "시황정보",
-        "count": 1
-      },
-      {
-        "label": "경제분석",
-        "count": 1
-      },
-      {
-        "label": "산업분석",
+        "label": "투자정보",
         "count": 1
       }
     ],
     "brokers": [
       {
-        "name": "신한투자증권",
-        "count": 4
+        "name": "미래에셋증권",
+        "count": 10
       },
       {
-        "name": "한국투자증권",
-        "count": 1
+        "name": "신한투자증권",
+        "count": 9
       }
     ],
     "keywords": [
-      "노머스",
-      "년은",
-      "공연의",
-      "지아이이노베이션",
-      "NDR",
-      "후기",
-      "근거",
-      "있는"
+      "신한",
+      "마켓",
+      "AI",
+      "자동차",
+      "철강금속",
+      "인텔리빅스",
+      "NOT",
+      "RATED"
     ],
     "selection_performance": {
-      "tracked_selections": 1934,
+      "tracked_selections": 1942,
       "pending_by_horizon": {
-        "1d": 5,
-        "7d": 47,
-        "30d": 321
+        "1d": 13,
+        "7d": 55,
+        "30d": 329
       },
       "completed_by_horizon": {
         "1d": 1929,
@@ -822,7 +826,7 @@
   },
   "change_summary": {
     "available": true,
-    "changed_reports": 1,
+    "changed_reports": 6,
     "target_price_up": 0,
     "target_price_down": 0,
     "opinion_changed": 0,
@@ -830,10 +834,10 @@
     "opinion_down": 0,
     "analyst_changed": 0,
     "coverage_initiated": 0,
-    "estimate_signal_reports": 1,
-    "earnings_estimate_up": 1,
-    "earnings_estimate_down": 0,
-    "margin_estimate_up": 0,
+    "estimate_signal_reports": 6,
+    "earnings_estimate_up": 5,
+    "earnings_estimate_down": 2,
+    "margin_estimate_up": 2,
     "margin_estimate_down": 0,
     "estimate_revision_up": 0,
     "estimate_revision_down": 0
@@ -858,7 +862,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 13,
+          "views": 88,
           "analyst": "허성규",
           "target_price": "16,500원",
           "target_price_value": 16500,
@@ -922,7 +926,7 @@
           ],
           "estimate_revisions": [],
           "stance": "positive",
-          "score": 10.54,
+          "score": 11.37,
           "score_reasons": [
             "종목분석 카테고리",
             "공식 소스",
@@ -937,13 +941,13 @@
               "kind": "boost"
             },
             {
-              "label": "이익 추정 상향",
-              "value": 1.8,
+              "label": "조회수",
+              "value": 1.94,
               "kind": "boost"
             },
             {
-              "label": "조회수",
-              "value": 1.11,
+              "label": "이익 추정 상향",
+              "value": 1.8,
               "kind": "boost"
             },
             {
@@ -1028,7 +1032,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 15,
+          "views": 180,
           "analyst": "엄민용",
           "target_price": null,
           "target_price_value": null,
@@ -1047,7 +1051,7 @@
           "estimate_reasons": [],
           "estimate_revisions": [],
           "stance": "neutral",
-          "score": 7.28,
+          "score": 8.36,
           "score_reasons": [
             "종목분석 카테고리",
             "공식 소스",
@@ -1062,7 +1066,7 @@
             },
             {
               "label": "조회수",
-              "value": 1.18,
+              "value": 2.26,
               "kind": "boost"
             },
             {
@@ -1123,23 +1127,23 @@
       "label": "산업 랭킹",
       "reports": [
         {
-          "source": "korea_investment_official",
+          "source": "shinhan_investment_official",
           "category": "industry",
           "category_label": "산업분석",
-          "report_id": "kis-162223",
-          "title": "2026년 12월 11일 한눈에 투데이",
-          "display_title": "2026년 12월 11일 한눈에 투데이",
-          "broker": "한국투자증권",
+          "report_id": "shinhan-giindustry-944876",
+          "title": "신한 자동차/철강금속 Weekly(2026.12.11)",
+          "display_title": "신한 자동차/철강금속 Weekly(2026.12.11)",
+          "broker": "신한투자증권",
           "published_date": "2026-12-11",
-          "detail_url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162223",
-          "pdf_url": null,
-          "primary_url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162223",
-          "primary_url_label": "상세",
+          "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=giindustry&messageId=944876",
+          "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355475",
+          "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355475",
+          "primary_url_label": "PDF",
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 0,
-          "analyst": "리서치본부",
+          "views": 42,
+          "analyst": "박광래",
           "target_price": null,
           "target_price_value": null,
           "opinion": null,
@@ -1148,20 +1152,30 @@
           "content_sources": [
             "html"
           ],
-          "excerpt": "- 미국 10월 CPI 헤드라인은 전월비 -0.1%, 전년동기대비 3.7% 상승하며 시장 컨센서스 부합. 근원물가도 전월비 0.2%, 전년동기대비 2.9% 상승하며 컨센서스에 부합",
-          "summary": "- 미국 10월 CPI 헤드라인은 전월비 -0.1%, 전년동기대비 3.7% 상승하며 시장 컨센서스 부합. 근원물가도 전월비 0.2%, 전년동기대비 2.9% 상승하며 컨센서스에 부합 -",
+          "excerpt": "◆ Top Gainers (WoW %) - 자동차/타이어/부품: 에스엘 (+14.5%), KG모빌리티 (+11.7%)",
+          "summary": "◆ Top Gainers (WoW %) - 자동차/타이어/부품: 에스엘 (+14.5%), KG모빌리티 (+11.7%) - 철강/비철금속/광물: 고려아연 (+14.3%), 현대제철 (+11.7%)",
           "summary_engine": "rule",
           "investment_memo": {},
           "estimate_metrics": [],
-          "estimate_signal_types": [],
-          "estimate_reasons": [],
+          "estimate_signal_types": [
+            "earnings_estimate_down",
+            "earnings_estimate_up",
+            "margin_estimate_up"
+          ],
+          "estimate_reasons": [
+            "이익 추정 하향/감소",
+            "이익 추정 상향/증가",
+            "마진율 추정 상승/개선"
+          ],
           "estimate_revisions": [],
-          "stance": "neutral",
-          "score": 4.35,
+          "stance": "positive",
+          "score": 13.82,
           "score_reasons": [
             "산업분석 카테고리",
             "공식 소스",
-            "우선 추적 증권사"
+            "관심 섹터/키워드(건설)",
+            "이익 추정 상향/증가",
+            "마진율 추정 상승/개선"
           ],
           "score_breakdown": [
             {
@@ -1170,12 +1184,47 @@
               "kind": "boost"
             },
             {
+              "label": "관심 섹터/키워드",
+              "value": 2.4,
+              "kind": "boost"
+            },
+            {
+              "label": "이익 추정 상향",
+              "value": 1.8,
+              "kind": "boost"
+            },
+            {
+              "label": "조회수",
+              "value": 1.62,
+              "kind": "boost"
+            },
+            {
+              "label": "마진율 개선",
+              "value": 1.5,
+              "kind": "boost"
+            },
+            {
+              "label": "이익 추정 하향",
+              "value": 1.1,
+              "kind": "boost"
+            },
+            {
               "label": "우선 추적 증권사",
-              "value": 1.05,
+              "value": 1.1,
+              "kind": "boost"
+            },
+            {
+              "label": "본문 정보량",
+              "value": 0.55,
               "kind": "boost"
             },
             {
               "label": "소스 가중치",
+              "value": 0.45,
+              "kind": "boost"
+            },
+            {
+              "label": "제목 키워드: weekly",
               "value": 0.4,
               "kind": "boost"
             },
@@ -1186,17 +1235,533 @@
             }
           ],
           "link_health": {
-            "status": "detail_only",
-            "primary_kind": "detail",
-            "has_pdf": false,
+            "status": "pdf_preferred",
+            "primary_kind": "pdf",
+            "has_pdf": true,
             "has_detail": true,
-            "detail_host": "securities.koreainvestment.com",
-            "pdf_host": "",
-            "note": "상세 페이지 링크만 확보됐습니다."
+            "detail_host": "bbs2.shinhansec.com",
+            "pdf_host": "bbs2.shinhansec.com",
+            "note": "PDF 링크를 대표 링크로 사용합니다."
           },
           "priority_subject_matches": [],
-          "priority_keyword_matches": [],
-          "is_priority_match": false,
+          "priority_keyword_matches": [
+            "건설"
+          ],
+          "is_priority_match": true,
+          "previous_report_date": null,
+          "previous_target_price": null,
+          "previous_opinion": null,
+          "previous_analyst": null,
+          "target_price_change": null,
+          "target_price_change_pct": null,
+          "opinion_changed": false,
+          "opinion_change_direction": null,
+          "analyst_changed": false,
+          "coverage_initiated": false,
+          "change_types": [
+            "earnings_estimate_down",
+            "earnings_estimate_up",
+            "margin_estimate_up"
+          ],
+          "change_reasons": [
+            "이익 추정 하향/감소",
+            "이익 추정 상향/증가",
+            "마진율 추정 상승/개선"
+          ],
+          "has_change_signal": true
+        },
+        {
+          "source": "mirae_asset_official",
+          "category": "industry",
+          "category_label": "산업분석",
+          "report_id": "mirae-2344918",
+          "title": "한국&중국 마켓 클로징(12월 11일)",
+          "display_title": "한국&중국 마켓 클로징(12월 11일)",
+          "broker": "미래에셋증권",
+          "published_date": "2026-12-11",
+          "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344918&messageNumber=2573&categoryId=1521",
+          "pdf_url": "https://securities.miraeasset.com/bbs/download/2149013.pdf?attachmentId=2149013",
+          "primary_url": "https://securities.miraeasset.com/bbs/download/2149013.pdf?attachmentId=2149013",
+          "primary_url_label": "PDF",
+          "subject": null,
+          "subject_key": null,
+          "ticker": null,
+          "views": 0,
+          "analyst": "박수진",
+          "target_price": null,
+          "target_price_value": null,
+          "opinion": null,
+          "opinion_normalized": null,
+          "has_pdf_text": false,
+          "content_sources": [
+            "html"
+          ],
+          "excerpt": "한국&중국 마켓 클로징(12월 11일) 12월, 두 번째 검은 금요일",
+          "summary": "한국&중국 마켓 클로징(12월 11일) 12월, 두 번째 검은 금요일 # 국내 마감",
+          "summary_engine": "rule",
+          "investment_memo": {},
+          "estimate_metrics": [],
+          "estimate_signal_types": [
+            "earnings_estimate_down"
+          ],
+          "estimate_reasons": [
+            "이익 추정 하향/감소"
+          ],
+          "estimate_revisions": [],
+          "stance": "negative",
+          "score": 12.9,
+          "score_reasons": [
+            "산업분석 카테고리",
+            "공식 소스",
+            "관심 종목(삼성전자, SK하이닉스)",
+            "관심 섹터/키워드(반도체, 로봇, 건설)",
+            "이익 추정 하향/감소"
+          ],
+          "score_breakdown": [
+            {
+              "label": "관심 종목",
+              "value": 4.35,
+              "kind": "boost"
+            },
+            {
+              "label": "관심 섹터/키워드",
+              "value": 2.8,
+              "kind": "boost"
+            },
+            {
+              "label": "산업분석 카테고리",
+              "value": 2.7,
+              "kind": "boost"
+            },
+            {
+              "label": "이익 추정 하향",
+              "value": 1.1,
+              "kind": "boost"
+            },
+            {
+              "label": "우선 추적 증권사",
+              "value": 0.75,
+              "kind": "boost"
+            },
+            {
+              "label": "본문 정보량",
+              "value": 0.55,
+              "kind": "boost"
+            },
+            {
+              "label": "소스 가중치",
+              "value": 0.45,
+              "kind": "boost"
+            },
+            {
+              "label": "애널리스트",
+              "value": 0.2,
+              "kind": "boost"
+            }
+          ],
+          "link_health": {
+            "status": "pdf_preferred",
+            "primary_kind": "pdf",
+            "has_pdf": true,
+            "has_detail": true,
+            "detail_host": "securities.miraeasset.com",
+            "pdf_host": "securities.miraeasset.com",
+            "note": "PDF 링크를 대표 링크로 사용합니다."
+          },
+          "priority_subject_matches": [
+            "삼성전자",
+            "SK하이닉스"
+          ],
+          "priority_keyword_matches": [
+            "반도체",
+            "로봇",
+            "건설"
+          ],
+          "is_priority_match": true,
+          "previous_report_date": null,
+          "previous_target_price": null,
+          "previous_opinion": null,
+          "previous_analyst": null,
+          "target_price_change": null,
+          "target_price_change_pct": null,
+          "opinion_changed": false,
+          "opinion_change_direction": null,
+          "analyst_changed": false,
+          "coverage_initiated": false,
+          "change_types": [
+            "earnings_estimate_down"
+          ],
+          "change_reasons": [
+            "이익 추정 하향/감소"
+          ],
+          "has_change_signal": true
+        },
+        {
+          "source": "mirae_asset_official",
+          "category": "industry",
+          "category_label": "산업분석",
+          "report_id": "mirae-2344923",
+          "title": "인텔리빅스 (420610/Not Rated)",
+          "display_title": "인텔리빅스 (420610/Not Rated)",
+          "broker": "미래에셋증권",
+          "published_date": "2026-12-11",
+          "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344923&messageNumber=2575&categoryId=1521",
+          "pdf_url": "https://securities.miraeasset.com/bbs/download/2149018.pdf?attachmentId=2149018",
+          "primary_url": "https://securities.miraeasset.com/bbs/download/2149018.pdf?attachmentId=2149018",
+          "primary_url_label": "PDF",
+          "subject": null,
+          "subject_key": null,
+          "ticker": null,
+          "views": 0,
+          "analyst": "임희석",
+          "target_price": null,
+          "target_price_value": null,
+          "opinion": null,
+          "opinion_normalized": null,
+          "has_pdf_text": false,
+          "content_sources": [
+            "html"
+          ],
+          "excerpt": "관련종목 안전 특화 Vision AI 솔루션 기업",
+          "summary": "관련종목 안전 특화 Vision AI 솔루션 기업 2000년 설립된 인텔리빅스는 자체 Vision AI 기술을 기반으로 공공·산업·교통·국방 분야에 안전관제 솔루션을 제공하는 기업이다.",
+          "summary_engine": "rule",
+          "investment_memo": {},
+          "estimate_metrics": [
+            {
+              "metric": "revenue",
+              "metric_group": "earnings",
+              "label": "매출액",
+              "period": "3Q26",
+              "value": 105.0,
+              "unit": "억원",
+              "source_excerpt": "3Q26 Review: 가파른 외형 성장 및 수익성 개선 3Q26 매출액 105억원(+190% YoY), 영업손실 8억원(적자지속 YoY)을 기록했다.",
+              "value_krw_100m": 105.0
+            },
+            {
+              "metric": "revenue",
+              "metric_group": "earnings",
+              "label": "매출액",
+              "period": null,
+              "value": 340.0,
+              "unit": "억원",
+              "source_excerpt": "3Q26 누적 매출액은 340억원(+34% YoY), 영업이익은 4억원(흑자전환 YoY)을 기록했다.",
+              "value_krw_100m": 340.0
+            },
+            {
+              "metric": "operating_profit",
+              "metric_group": "earnings",
+              "label": "영업이익",
+              "period": null,
+              "value": 4.0,
+              "unit": "억원",
+              "source_excerpt": "3Q26 누적 매출액은 340억원(+34% YoY), 영업이익은 4억원(흑자전환 YoY)을 기록했다.",
+              "value_krw_100m": 4.0
+            }
+          ],
+          "estimate_signal_types": [
+            "margin_estimate_up",
+            "earnings_estimate_up"
+          ],
+          "estimate_reasons": [
+            "마진율 추정 상승/개선",
+            "이익 추정 상향/증가"
+          ],
+          "estimate_revisions": [],
+          "stance": "positive",
+          "score": 11.06,
+          "score_reasons": [
+            "산업분석 카테고리",
+            "공식 소스",
+            "관심 섹터/키워드(로봇)",
+            "실적/마진 추정치 포함",
+            "이익 추정 상향/증가"
+          ],
+          "score_breakdown": [
+            {
+              "label": "산업분석 카테고리",
+              "value": 2.7,
+              "kind": "boost"
+            },
+            {
+              "label": "관심 섹터/키워드",
+              "value": 2.4,
+              "kind": "boost"
+            },
+            {
+              "label": "이익 추정 상향",
+              "value": 1.8,
+              "kind": "boost"
+            },
+            {
+              "label": "마진율 개선",
+              "value": 1.5,
+              "kind": "boost"
+            },
+            {
+              "label": "우선 추적 증권사",
+              "value": 0.75,
+              "kind": "boost"
+            },
+            {
+              "label": "실적/마진 추정치",
+              "value": 0.71,
+              "kind": "boost"
+            },
+            {
+              "label": "본문 정보량",
+              "value": 0.55,
+              "kind": "boost"
+            },
+            {
+              "label": "소스 가중치",
+              "value": 0.45,
+              "kind": "boost"
+            },
+            {
+              "label": "애널리스트",
+              "value": 0.2,
+              "kind": "boost"
+            }
+          ],
+          "link_health": {
+            "status": "pdf_preferred",
+            "primary_kind": "pdf",
+            "has_pdf": true,
+            "has_detail": true,
+            "detail_host": "securities.miraeasset.com",
+            "pdf_host": "securities.miraeasset.com",
+            "note": "PDF 링크를 대표 링크로 사용합니다."
+          },
+          "priority_subject_matches": [],
+          "priority_keyword_matches": [
+            "로봇"
+          ],
+          "is_priority_match": true,
+          "previous_report_date": null,
+          "previous_target_price": null,
+          "previous_opinion": null,
+          "previous_analyst": null,
+          "target_price_change": null,
+          "target_price_change_pct": null,
+          "opinion_changed": false,
+          "opinion_change_direction": null,
+          "analyst_changed": false,
+          "coverage_initiated": false,
+          "change_types": [
+            "margin_estimate_up",
+            "earnings_estimate_up"
+          ],
+          "change_reasons": [
+            "마진율 추정 상승/개선",
+            "이익 추정 상향/증가"
+          ],
+          "has_change_signal": true
+        },
+        {
+          "source": "mirae_asset_official",
+          "category": "industry",
+          "category_label": "산업분석",
+          "report_id": "mirae-2344915",
+          "title": "월스트리트파인더 Ep.218",
+          "display_title": "월스트리트파인더 Ep.218",
+          "broker": "미래에셋증권",
+          "published_date": "2026-12-11",
+          "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344915&messageNumber=2572&categoryId=1521",
+          "pdf_url": "https://securities.miraeasset.com/bbs/download/2149011.pdf?attachmentId=2149011",
+          "primary_url": "https://securities.miraeasset.com/bbs/download/2149011.pdf?attachmentId=2149011",
+          "primary_url_label": "PDF",
+          "subject": null,
+          "subject_key": null,
+          "ticker": null,
+          "views": 0,
+          "analyst": "김석환",
+          "target_price": null,
+          "target_price_value": null,
+          "opinion": null,
+          "opinion_normalized": null,
+          "has_pdf_text": false,
+          "content_sources": [
+            "html"
+          ],
+          "excerpt": "2027년 성장 지속에도 2028년 이후 반도체 업황 둔화 전망 (Weekly Preview) G20 정상회담, 오라클·마이크론 실적, 영국·유럽·일본 금리 결정",
+          "summary": "2027년 성장 지속에도 2028년 이후 반도체 업황 둔화 전망 (Weekly Preview) G20 정상회담, 오라클·마이크론 실적, 영국·유럽·일본 금리 결정 **** 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+          "summary_engine": "rule",
+          "investment_memo": {},
+          "estimate_metrics": [],
+          "estimate_signal_types": [
+            "earnings_estimate_up"
+          ],
+          "estimate_reasons": [
+            "이익 추정 상향/증가"
+          ],
+          "estimate_revisions": [],
+          "stance": "positive",
+          "score": 8.3,
+          "score_reasons": [
+            "산업분석 카테고리",
+            "공식 소스",
+            "관심 섹터/키워드(반도체)",
+            "이익 추정 상향/증가",
+            "우선 추적 증권사"
+          ],
+          "score_breakdown": [
+            {
+              "label": "산업분석 카테고리",
+              "value": 2.7,
+              "kind": "boost"
+            },
+            {
+              "label": "관심 섹터/키워드",
+              "value": 2.4,
+              "kind": "boost"
+            },
+            {
+              "label": "이익 추정 상향",
+              "value": 1.8,
+              "kind": "boost"
+            },
+            {
+              "label": "우선 추적 증권사",
+              "value": 0.75,
+              "kind": "boost"
+            },
+            {
+              "label": "소스 가중치",
+              "value": 0.45,
+              "kind": "boost"
+            },
+            {
+              "label": "애널리스트",
+              "value": 0.2,
+              "kind": "boost"
+            }
+          ],
+          "link_health": {
+            "status": "pdf_preferred",
+            "primary_kind": "pdf",
+            "has_pdf": true,
+            "has_detail": true,
+            "detail_host": "securities.miraeasset.com",
+            "pdf_host": "securities.miraeasset.com",
+            "note": "PDF 링크를 대표 링크로 사용합니다."
+          },
+          "priority_subject_matches": [],
+          "priority_keyword_matches": [
+            "반도체"
+          ],
+          "is_priority_match": true,
+          "previous_report_date": null,
+          "previous_target_price": null,
+          "previous_opinion": null,
+          "previous_analyst": null,
+          "target_price_change": null,
+          "target_price_change_pct": null,
+          "opinion_changed": false,
+          "opinion_change_direction": null,
+          "analyst_changed": false,
+          "coverage_initiated": false,
+          "change_types": [
+            "earnings_estimate_up"
+          ],
+          "change_reasons": [
+            "이익 추정 상향/증가"
+          ],
+          "has_change_signal": true
+        },
+        {
+          "source": "mirae_asset_official",
+          "category": "industry",
+          "category_label": "산업분석",
+          "report_id": "mirae-2344903",
+          "title": "중국반도체",
+          "display_title": "중국반도체",
+          "broker": "미래에셋증권",
+          "published_date": "2026-12-11",
+          "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344903&messageNumber=2567&categoryId=1521",
+          "pdf_url": "https://securities.miraeasset.com/bbs/download/2149001.pdf?attachmentId=2149001",
+          "primary_url": "https://securities.miraeasset.com/bbs/download/2149001.pdf?attachmentId=2149001",
+          "primary_url_label": "PDF",
+          "subject": null,
+          "subject_key": null,
+          "ticker": null,
+          "views": 0,
+          "analyst": "강민희",
+          "target_price": null,
+          "target_price_value": null,
+          "opinion": null,
+          "opinion_normalized": null,
+          "has_pdf_text": false,
+          "content_sources": [
+            "html"
+          ],
+          "excerpt": "관련종목 미국의 중국 반도체 규제 영향 점검",
+          "summary": "관련종목 미국의 중국 반도체 규제 영향 점검 규제 시한 앞둔 중국 반도체, 노광이 증설의 병목으로",
+          "summary_engine": "rule",
+          "investment_memo": {},
+          "estimate_metrics": [],
+          "estimate_signal_types": [],
+          "estimate_reasons": [],
+          "estimate_revisions": [],
+          "stance": "neutral",
+          "score": 7.55,
+          "score_reasons": [
+            "산업분석 카테고리",
+            "공식 소스",
+            "관심 섹터/키워드(반도체)",
+            "우선 추적 증권사",
+            "핵심 키워드(반도체)"
+          ],
+          "score_breakdown": [
+            {
+              "label": "산업분석 카테고리",
+              "value": 2.7,
+              "kind": "boost"
+            },
+            {
+              "label": "관심 섹터/키워드",
+              "value": 2.4,
+              "kind": "boost"
+            },
+            {
+              "label": "우선 추적 증권사",
+              "value": 0.75,
+              "kind": "boost"
+            },
+            {
+              "label": "본문 정보량",
+              "value": 0.55,
+              "kind": "boost"
+            },
+            {
+              "label": "제목 키워드: 반도체",
+              "value": 0.5,
+              "kind": "boost"
+            },
+            {
+              "label": "소스 가중치",
+              "value": 0.45,
+              "kind": "boost"
+            },
+            {
+              "label": "애널리스트",
+              "value": 0.2,
+              "kind": "boost"
+            }
+          ],
+          "link_health": {
+            "status": "pdf_preferred",
+            "primary_kind": "pdf",
+            "has_pdf": true,
+            "has_detail": true,
+            "detail_host": "securities.miraeasset.com",
+            "pdf_host": "securities.miraeasset.com",
+            "note": "PDF 링크를 대표 링크로 사용합니다."
+          },
+          "priority_subject_matches": [],
+          "priority_keyword_matches": [
+            "반도체"
+          ],
+          "is_priority_match": true,
           "previous_report_date": null,
           "previous_target_price": null,
           "previous_opinion": null,
@@ -1220,6 +1785,245 @@
           "source": "shinhan_investment_official",
           "category": "market",
           "category_label": "시황정보",
+          "report_id": "shinhan-gicomment-944880",
+          "title": "마켓레이더 - AI 자본제약 본격화, 재차 20일선 테스트 (12월 11일)",
+          "display_title": "마켓레이더 - AI 자본제약 본격화, 재차 20일선 테스트 (12월 11일)",
+          "broker": "신한투자증권",
+          "published_date": "2026-12-11",
+          "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=944880",
+          "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355476",
+          "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355476",
+          "primary_url_label": "PDF",
+          "subject": null,
+          "subject_key": null,
+          "ticker": null,
+          "views": 45,
+          "analyst": "강진혁",
+          "target_price": null,
+          "target_price_value": null,
+          "opinion": null,
+          "opinion_normalized": null,
+          "has_pdf_text": false,
+          "content_sources": [
+            "html"
+          ],
+          "excerpt": "KOSPI는 4.5% 하락한 5,109.6p. 여전한 인플레 부담과 AI 자본제약 우려 속 반도체 중심 Risk-off",
+          "summary": "KOSPI는 4.5% 하락한 5,109.6p. 여전한 인플레 부담과 AI 자본제약 우려 속 반도체 중심 Risk-off KOSDAQ은 3.2% 하락한 710.5p.",
+          "summary_engine": "rule",
+          "investment_memo": {},
+          "estimate_metrics": [],
+          "estimate_signal_types": [],
+          "estimate_reasons": [],
+          "estimate_revisions": [],
+          "stance": "neutral",
+          "score": 12.55,
+          "score_reasons": [
+            "시황정보 카테고리",
+            "공식 소스",
+            "관심 종목(삼성전자)",
+            "관심 섹터/키워드(반도체, 로봇, 건설)",
+            "우선 추적 증권사"
+          ],
+          "score_breakdown": [
+            {
+              "label": "관심 종목",
+              "value": 4.0,
+              "kind": "boost"
+            },
+            {
+              "label": "관심 섹터/키워드",
+              "value": 2.8,
+              "kind": "boost"
+            },
+            {
+              "label": "시황정보 카테고리",
+              "value": 1.8,
+              "kind": "boost"
+            },
+            {
+              "label": "조회수",
+              "value": 1.65,
+              "kind": "boost"
+            },
+            {
+              "label": "우선 추적 증권사",
+              "value": 1.1,
+              "kind": "boost"
+            },
+            {
+              "label": "본문 정보량",
+              "value": 0.55,
+              "kind": "boost"
+            },
+            {
+              "label": "소스 가중치",
+              "value": 0.45,
+              "kind": "boost"
+            },
+            {
+              "label": "애널리스트",
+              "value": 0.2,
+              "kind": "boost"
+            }
+          ],
+          "link_health": {
+            "status": "pdf_preferred",
+            "primary_kind": "pdf",
+            "has_pdf": true,
+            "has_detail": true,
+            "detail_host": "bbs2.shinhansec.com",
+            "pdf_host": "bbs2.shinhansec.com",
+            "note": "PDF 링크를 대표 링크로 사용합니다."
+          },
+          "priority_subject_matches": [
+            "삼성전자"
+          ],
+          "priority_keyword_matches": [
+            "반도체",
+            "로봇",
+            "건설"
+          ],
+          "is_priority_match": true,
+          "previous_report_date": null,
+          "previous_target_price": null,
+          "previous_opinion": null,
+          "previous_analyst": null,
+          "target_price_change": null,
+          "target_price_change_pct": null,
+          "opinion_changed": false,
+          "opinion_change_direction": null,
+          "analyst_changed": false,
+          "coverage_initiated": false,
+          "change_types": [],
+          "change_reasons": [],
+          "has_change_signal": false
+        },
+        {
+          "source": "shinhan_investment_official",
+          "category": "market",
+          "category_label": "시황정보",
+          "report_id": "shinhan-gicomment-944894",
+          "title": "국내 주식 마감 시황 - AI 넘어 자산시장 전반 Risk-off 확산(12월 11일)",
+          "display_title": "국내 주식 마감 시황 - AI 넘어 자산시장 전반 Risk-off 확산(12월 11일)",
+          "broker": "신한투자증권",
+          "published_date": "2026-12-11",
+          "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=944894",
+          "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355486",
+          "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355486",
+          "primary_url_label": "PDF",
+          "subject": null,
+          "subject_key": null,
+          "ticker": null,
+          "views": 39,
+          "analyst": "강진혁",
+          "target_price": null,
+          "target_price_value": null,
+          "opinion": null,
+          "opinion_normalized": null,
+          "has_pdf_text": false,
+          "content_sources": [
+            "html"
+          ],
+          "excerpt": "Risk-off 가운데 AI 악재에 KOSPI 매도 사이드카 대부분 업종 부진에 20일선 지지도 실패",
+          "summary": "Risk-off 가운데 AI 악재에 KOSPI 매도 사이드카 대부분 업종 부진에 20일선 지지도 실패 단기에 해소되기 어려운 공급 제약 노이즈",
+          "summary_engine": "rule",
+          "investment_memo": {},
+          "estimate_metrics": [],
+          "estimate_signal_types": [],
+          "estimate_reasons": [],
+          "estimate_revisions": [],
+          "stance": "neutral",
+          "score": 12.29,
+          "score_reasons": [
+            "시황정보 카테고리",
+            "공식 소스",
+            "관심 종목(삼성전자)",
+            "관심 섹터/키워드(반도체, 건설, 우주)",
+            "우선 추적 증권사"
+          ],
+          "score_breakdown": [
+            {
+              "label": "관심 종목",
+              "value": 4.0,
+              "kind": "boost"
+            },
+            {
+              "label": "관심 섹터/키워드",
+              "value": 2.8,
+              "kind": "boost"
+            },
+            {
+              "label": "시황정보 카테고리",
+              "value": 1.8,
+              "kind": "boost"
+            },
+            {
+              "label": "조회수",
+              "value": 1.59,
+              "kind": "boost"
+            },
+            {
+              "label": "우선 추적 증권사",
+              "value": 1.1,
+              "kind": "boost"
+            },
+            {
+              "label": "본문 정보량",
+              "value": 0.55,
+              "kind": "boost"
+            },
+            {
+              "label": "소스 가중치",
+              "value": 0.45,
+              "kind": "boost"
+            },
+            {
+              "label": "애널리스트",
+              "value": 0.2,
+              "kind": "boost"
+            },
+            {
+              "label": "제목 패널티: 마감",
+              "value": -0.2,
+              "kind": "penalty"
+            }
+          ],
+          "link_health": {
+            "status": "pdf_preferred",
+            "primary_kind": "pdf",
+            "has_pdf": true,
+            "has_detail": true,
+            "detail_host": "bbs2.shinhansec.com",
+            "pdf_host": "bbs2.shinhansec.com",
+            "note": "PDF 링크를 대표 링크로 사용합니다."
+          },
+          "priority_subject_matches": [
+            "삼성전자"
+          ],
+          "priority_keyword_matches": [
+            "반도체",
+            "건설",
+            "우주"
+          ],
+          "is_priority_match": true,
+          "previous_report_date": null,
+          "previous_target_price": null,
+          "previous_opinion": null,
+          "previous_analyst": null,
+          "target_price_change": null,
+          "target_price_change_pct": null,
+          "opinion_changed": false,
+          "opinion_change_direction": null,
+          "analyst_changed": false,
+          "coverage_initiated": false,
+          "change_types": [],
+          "change_reasons": [],
+          "has_change_signal": false
+        },
+        {
+          "source": "shinhan_investment_official",
+          "category": "market",
+          "category_label": "시황정보",
           "report_id": "shinhan-gicomment-944864",
           "title": "국내주식전략; 신한 M.R.I: 침투율로 읽는 기술 사이클, 인프라에서 서비스로",
           "display_title": "국내주식전략; 신한 M.R.I: 침투율로 읽는 기술 사이클, 인프라에서 서비스로",
@@ -1232,7 +2036,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 5,
+          "views": 64,
           "analyst": "강진혁",
           "target_price": null,
           "target_price_value": null,
@@ -1251,7 +2055,7 @@
           "estimate_reasons": [],
           "estimate_revisions": [],
           "stance": "neutral",
-          "score": 10.9,
+          "score": 12.01,
           "score_reasons": [
             "시황정보 카테고리",
             "공식 소스",
@@ -1271,6 +2075,11 @@
               "kind": "boost"
             },
             {
+              "label": "조회수",
+              "value": 1.81,
+              "kind": "boost"
+            },
+            {
               "label": "시황정보 카테고리",
               "value": 1.8,
               "kind": "boost"
@@ -1278,11 +2087,6 @@
             {
               "label": "우선 추적 증권사",
               "value": 1.1,
-              "kind": "boost"
-            },
-            {
-              "label": "조회수",
-              "value": 0.7,
               "kind": "boost"
             },
             {
@@ -1347,7 +2151,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 1,
+          "views": 36,
           "analyst": "하건형",
           "target_price": null,
           "target_price_value": null,
@@ -1366,7 +2170,7 @@
           "estimate_reasons": [],
           "estimate_revisions": [],
           "stance": "neutral",
-          "score": 7.2,
+          "score": 8.76,
           "score_reasons": [
             "경제분석 카테고리",
             "공식 소스",
@@ -1382,6 +2186,11 @@
             {
               "label": "경제분석 카테고리",
               "value": 2.3,
+              "kind": "boost"
+            },
+            {
+              "label": "조회수",
+              "value": 1.56,
               "kind": "boost"
             },
             {
@@ -1433,11 +2242,528 @@
           "change_types": [],
           "change_reasons": [],
           "has_change_signal": false
+        },
+        {
+          "source": "shinhan_investment_official",
+          "category": "economy",
+          "category_label": "경제분석",
+          "report_id": "shinhan-gieconomy-944884",
+          "title": "신한 FX Check-up; ECB와 BOJ 주목. 원/달러 수급 공방",
+          "display_title": "신한 FX Check-up; ECB와 BOJ 주목. 원/달러 수급 공방",
+          "broker": "신한투자증권",
+          "published_date": "2026-12-11",
+          "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gieconomy&messageId=944884",
+          "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355477",
+          "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355477",
+          "primary_url_label": "PDF",
+          "subject": null,
+          "subject_key": null,
+          "ticker": null,
+          "views": 11,
+          "analyst": "최예찬",
+          "target_price": null,
+          "target_price_value": null,
+          "opinion": null,
+          "opinion_normalized": null,
+          "has_pdf_text": false,
+          "content_sources": [
+            "html"
+          ],
+          "excerpt": "Review: AI 불안에 강달러 재개. 원화 강세 제동",
+          "summary": "Review: AI 불안에 강달러 재개. 원화 강세 제동 Preview: ECB와 BOJ 주목.",
+          "summary_engine": "rule",
+          "investment_memo": {},
+          "estimate_metrics": [],
+          "estimate_signal_types": [],
+          "estimate_reasons": [],
+          "estimate_revisions": [],
+          "stance": "neutral",
+          "score": 8.04,
+          "score_reasons": [
+            "경제분석 카테고리",
+            "공식 소스",
+            "관심 섹터/키워드(반도체)",
+            "우선 추적 증권사"
+          ],
+          "score_breakdown": [
+            {
+              "label": "관심 섹터/키워드",
+              "value": 2.4,
+              "kind": "boost"
+            },
+            {
+              "label": "경제분석 카테고리",
+              "value": 2.3,
+              "kind": "boost"
+            },
+            {
+              "label": "우선 추적 증권사",
+              "value": 1.1,
+              "kind": "boost"
+            },
+            {
+              "label": "조회수",
+              "value": 1.04,
+              "kind": "boost"
+            },
+            {
+              "label": "본문 정보량",
+              "value": 0.55,
+              "kind": "boost"
+            },
+            {
+              "label": "소스 가중치",
+              "value": 0.45,
+              "kind": "boost"
+            },
+            {
+              "label": "애널리스트",
+              "value": 0.2,
+              "kind": "boost"
+            }
+          ],
+          "link_health": {
+            "status": "pdf_preferred",
+            "primary_kind": "pdf",
+            "has_pdf": true,
+            "has_detail": true,
+            "detail_host": "bbs2.shinhansec.com",
+            "pdf_host": "bbs2.shinhansec.com",
+            "note": "PDF 링크를 대표 링크로 사용합니다."
+          },
+          "priority_subject_matches": [],
+          "priority_keyword_matches": [
+            "반도체"
+          ],
+          "is_priority_match": true,
+          "previous_report_date": null,
+          "previous_target_price": null,
+          "previous_opinion": null,
+          "previous_analyst": null,
+          "target_price_change": null,
+          "target_price_change_pct": null,
+          "opinion_changed": false,
+          "opinion_change_direction": null,
+          "analyst_changed": false,
+          "coverage_initiated": false,
+          "change_types": [],
+          "change_reasons": [],
+          "has_change_signal": false
+        }
+      ]
+    },
+    "strategy": {
+      "label": "전략 랭킹",
+      "reports": [
+        {
+          "source": "mirae_asset_official",
+          "category": "invest",
+          "category_label": "투자정보",
+          "report_id": "mirae-2344922",
+          "title": "NAV Weekly Dashboard",
+          "display_title": "NAV Weekly Dashboard",
+          "broker": "미래에셋증권",
+          "published_date": "2026-12-11",
+          "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344922&messageNumber=2574&categoryId=1521",
+          "pdf_url": "https://securities.miraeasset.com/bbs/download/2149017.pdf?attachmentId=2149017",
+          "primary_url": "https://securities.miraeasset.com/bbs/download/2149017.pdf?attachmentId=2149017",
+          "primary_url_label": "PDF",
+          "subject": null,
+          "subject_key": null,
+          "ticker": null,
+          "views": 0,
+          "analyst": "류제현",
+          "target_price": null,
+          "target_price_value": null,
+          "opinion": null,
+          "opinion_normalized": null,
+          "has_pdf_text": false,
+          "content_sources": [
+            "html"
+          ],
+          "excerpt": "관련종목 제도의 변화가 만들어 내는 할인율 축소",
+          "summary": "관련종목 제도의 변화가 만들어 내는 할인율 축소 커버리지 평균 현할인 54.3% · 할인 최대 확대 CJ -2.3%p · 최대 축소 HD현대 -7.0%p",
+          "summary_engine": "rule",
+          "investment_memo": {},
+          "estimate_metrics": [],
+          "estimate_signal_types": [],
+          "estimate_reasons": [],
+          "estimate_revisions": [],
+          "stance": "neutral",
+          "score": 4.55,
+          "score_reasons": [
+            "투자정보 카테고리",
+            "공식 소스",
+            "우선 추적 증권사",
+            "핵심 키워드(weekly)"
+          ],
+          "score_breakdown": [
+            {
+              "label": "투자정보 카테고리",
+              "value": 2.5,
+              "kind": "boost"
+            },
+            {
+              "label": "우선 추적 증권사",
+              "value": 0.75,
+              "kind": "boost"
+            },
+            {
+              "label": "소스 가중치",
+              "value": 0.45,
+              "kind": "boost"
+            },
+            {
+              "label": "제목 키워드: weekly",
+              "value": 0.4,
+              "kind": "boost"
+            },
+            {
+              "label": "본문 정보량",
+              "value": 0.25,
+              "kind": "boost"
+            },
+            {
+              "label": "애널리스트",
+              "value": 0.2,
+              "kind": "boost"
+            }
+          ],
+          "link_health": {
+            "status": "pdf_preferred",
+            "primary_kind": "pdf",
+            "has_pdf": true,
+            "has_detail": true,
+            "detail_host": "securities.miraeasset.com",
+            "pdf_host": "securities.miraeasset.com",
+            "note": "PDF 링크를 대표 링크로 사용합니다."
+          },
+          "priority_subject_matches": [],
+          "priority_keyword_matches": [],
+          "is_priority_match": false,
+          "previous_report_date": null,
+          "previous_target_price": null,
+          "previous_opinion": null,
+          "previous_analyst": null,
+          "target_price_change": null,
+          "target_price_change_pct": null,
+          "opinion_changed": false,
+          "opinion_change_direction": null,
+          "analyst_changed": false,
+          "coverage_initiated": false,
+          "change_types": [],
+          "change_reasons": [],
+          "has_change_signal": false
         }
       ]
     }
   },
   "changes": [
+    {
+      "source": "shinhan_investment_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "shinhan-giindustry-944876",
+      "title": "신한 자동차/철강금속 Weekly(2026.12.11)",
+      "display_title": "신한 자동차/철강금속 Weekly(2026.12.11)",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=giindustry&messageId=944876",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355475",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355475",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 42,
+      "analyst": "박광래",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "◆ Top Gainers (WoW %) - 자동차/타이어/부품: 에스엘 (+14.5%), KG모빌리티 (+11.7%)",
+      "summary": "◆ Top Gainers (WoW %) - 자동차/타이어/부품: 에스엘 (+14.5%), KG모빌리티 (+11.7%) - 철강/비철금속/광물: 고려아연 (+14.3%), 현대제철 (+11.7%)",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_down",
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 하향/감소",
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 13.82,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(건설)",
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.62,
+          "kind": "boost"
+        },
+        {
+          "label": "마진율 개선",
+          "value": 1.5,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 하향",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 키워드: weekly",
+          "value": 0.4,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "건설"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_down",
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 하향/감소",
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344923",
+      "title": "인텔리빅스 (420610/Not Rated)",
+      "display_title": "인텔리빅스 (420610/Not Rated)",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344923&messageNumber=2575&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149018.pdf?attachmentId=2149018",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149018.pdf?attachmentId=2149018",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "임희석",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "관련종목 안전 특화 Vision AI 솔루션 기업",
+      "summary": "관련종목 안전 특화 Vision AI 솔루션 기업 2000년 설립된 인텔리빅스는 자체 Vision AI 기술을 기반으로 공공·산업·교통·국방 분야에 안전관제 솔루션을 제공하는 기업이다.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [
+        {
+          "metric": "revenue",
+          "metric_group": "earnings",
+          "label": "매출액",
+          "period": "3Q26",
+          "value": 105.0,
+          "unit": "억원",
+          "source_excerpt": "3Q26 Review: 가파른 외형 성장 및 수익성 개선 3Q26 매출액 105억원(+190% YoY), 영업손실 8억원(적자지속 YoY)을 기록했다.",
+          "value_krw_100m": 105.0
+        },
+        {
+          "metric": "revenue",
+          "metric_group": "earnings",
+          "label": "매출액",
+          "period": null,
+          "value": 340.0,
+          "unit": "억원",
+          "source_excerpt": "3Q26 누적 매출액은 340억원(+34% YoY), 영업이익은 4억원(흑자전환 YoY)을 기록했다.",
+          "value_krw_100m": 340.0
+        },
+        {
+          "metric": "operating_profit",
+          "metric_group": "earnings",
+          "label": "영업이익",
+          "period": null,
+          "value": 4.0,
+          "unit": "억원",
+          "source_excerpt": "3Q26 누적 매출액은 340억원(+34% YoY), 영업이익은 4억원(흑자전환 YoY)을 기록했다.",
+          "value_krw_100m": 4.0
+        }
+      ],
+      "estimate_signal_types": [
+        "margin_estimate_up",
+        "earnings_estimate_up"
+      ],
+      "estimate_reasons": [
+        "마진율 추정 상승/개선",
+        "이익 추정 상향/증가"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 11.06,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(로봇)",
+        "실적/마진 추정치 포함",
+        "이익 추정 상향/증가"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "마진율 개선",
+          "value": 1.5,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "실적/마진 추정치",
+          "value": 0.71,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "로봇"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "margin_estimate_up",
+        "earnings_estimate_up"
+      ],
+      "change_reasons": [
+        "마진율 추정 상승/개선",
+        "이익 추정 상향/증가"
+      ],
+      "has_change_signal": true
+    },
     {
       "source": "shinhan_investment_official",
       "category": "company",
@@ -1454,7 +2780,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 13,
+      "views": 88,
       "analyst": "허성규",
       "target_price": "16,500원",
       "target_price_value": 16500,
@@ -1518,7 +2844,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 10.54,
+      "score": 11.37,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -1533,13 +2859,13 @@
           "kind": "boost"
         },
         {
-          "label": "이익 추정 상향",
-          "value": 1.8,
+          "label": "조회수",
+          "value": 1.94,
           "kind": "boost"
         },
         {
-          "label": "조회수",
-          "value": 1.11,
+          "label": "이익 추정 상향",
+          "value": 1.8,
           "kind": "boost"
         },
         {
@@ -1607,9 +2933,659 @@
         "이익 추정 상향/증가"
       ],
       "has_change_signal": true
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344915",
+      "title": "월스트리트파인더 Ep.218",
+      "display_title": "월스트리트파인더 Ep.218",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344915&messageNumber=2572&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149011.pdf?attachmentId=2149011",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149011.pdf?attachmentId=2149011",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "김석환",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "2027년 성장 지속에도 2028년 이후 반도체 업황 둔화 전망 (Weekly Preview) G20 정상회담, 오라클·마이크론 실적, 영국·유럽·일본 금리 결정",
+      "summary": "2027년 성장 지속에도 2028년 이후 반도체 업황 둔화 전망 (Weekly Preview) G20 정상회담, 오라클·마이크론 실적, 영국·유럽·일본 금리 결정 **** 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 상향/증가"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 8.3,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(반도체)",
+        "이익 추정 상향/증가",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "반도체"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 상향/증가"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344914",
+      "title": "Energy Bites",
+      "display_title": "Energy Bites",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344914&messageNumber=2571&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149010.pdf?attachmentId=2149010",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149010.pdf?attachmentId=2149010",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "이진호",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "관련종목 US Solar Market Insight",
+      "summary": "관련종목 US Solar Market Insight - 설치량은 부진했으나, 늘어난 세이프하버 물량",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 상향/증가"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 6.45,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "이익 추정 상향/증가",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [],
+      "is_priority_match": false,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 상향/증가"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344918",
+      "title": "한국&중국 마켓 클로징(12월 11일)",
+      "display_title": "한국&중국 마켓 클로징(12월 11일)",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344918&messageNumber=2573&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149013.pdf?attachmentId=2149013",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149013.pdf?attachmentId=2149013",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "박수진",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "한국&중국 마켓 클로징(12월 11일) 12월, 두 번째 검은 금요일",
+      "summary": "한국&중국 마켓 클로징(12월 11일) 12월, 두 번째 검은 금요일 # 국내 마감",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_down"
+      ],
+      "estimate_reasons": [
+        "이익 추정 하향/감소"
+      ],
+      "estimate_revisions": [],
+      "stance": "negative",
+      "score": 12.9,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 종목(삼성전자, SK하이닉스)",
+        "관심 섹터/키워드(반도체, 로봇, 건설)",
+        "이익 추정 하향/감소"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.35,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.8,
+          "kind": "boost"
+        },
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 하향",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "priority_keyword_matches": [
+        "반도체",
+        "로봇",
+        "건설"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_down"
+      ],
+      "change_reasons": [
+        "이익 추정 하향/감소"
+      ],
+      "has_change_signal": true
     }
   ],
   "must_read": [
+    {
+      "source": "shinhan_investment_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "shinhan-giindustry-944876",
+      "title": "신한 자동차/철강금속 Weekly(2026.12.11)",
+      "display_title": "신한 자동차/철강금속 Weekly(2026.12.11)",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=giindustry&messageId=944876",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355475",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355475",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 42,
+      "analyst": "박광래",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "◆ Top Gainers (WoW %) - 자동차/타이어/부품: 에스엘 (+14.5%), KG모빌리티 (+11.7%)",
+      "summary": "◆ Top Gainers (WoW %) - 자동차/타이어/부품: 에스엘 (+14.5%), KG모빌리티 (+11.7%) - 철강/비철금속/광물: 고려아연 (+14.3%), 현대제철 (+11.7%)",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_down",
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 하향/감소",
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 13.82,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(건설)",
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.62,
+          "kind": "boost"
+        },
+        {
+          "label": "마진율 개선",
+          "value": 1.5,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 하향",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 키워드: weekly",
+          "value": 0.4,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "건설"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_down",
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 하향/감소",
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344923",
+      "title": "인텔리빅스 (420610/Not Rated)",
+      "display_title": "인텔리빅스 (420610/Not Rated)",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344923&messageNumber=2575&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149018.pdf?attachmentId=2149018",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149018.pdf?attachmentId=2149018",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "임희석",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "관련종목 안전 특화 Vision AI 솔루션 기업",
+      "summary": "관련종목 안전 특화 Vision AI 솔루션 기업 2000년 설립된 인텔리빅스는 자체 Vision AI 기술을 기반으로 공공·산업·교통·국방 분야에 안전관제 솔루션을 제공하는 기업이다.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [
+        {
+          "metric": "revenue",
+          "metric_group": "earnings",
+          "label": "매출액",
+          "period": "3Q26",
+          "value": 105.0,
+          "unit": "억원",
+          "source_excerpt": "3Q26 Review: 가파른 외형 성장 및 수익성 개선 3Q26 매출액 105억원(+190% YoY), 영업손실 8억원(적자지속 YoY)을 기록했다.",
+          "value_krw_100m": 105.0
+        },
+        {
+          "metric": "revenue",
+          "metric_group": "earnings",
+          "label": "매출액",
+          "period": null,
+          "value": 340.0,
+          "unit": "억원",
+          "source_excerpt": "3Q26 누적 매출액은 340억원(+34% YoY), 영업이익은 4억원(흑자전환 YoY)을 기록했다.",
+          "value_krw_100m": 340.0
+        },
+        {
+          "metric": "operating_profit",
+          "metric_group": "earnings",
+          "label": "영업이익",
+          "period": null,
+          "value": 4.0,
+          "unit": "억원",
+          "source_excerpt": "3Q26 누적 매출액은 340억원(+34% YoY), 영업이익은 4억원(흑자전환 YoY)을 기록했다.",
+          "value_krw_100m": 4.0
+        }
+      ],
+      "estimate_signal_types": [
+        "margin_estimate_up",
+        "earnings_estimate_up"
+      ],
+      "estimate_reasons": [
+        "마진율 추정 상승/개선",
+        "이익 추정 상향/증가"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 11.06,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(로봇)",
+        "실적/마진 추정치 포함",
+        "이익 추정 상향/증가"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "마진율 개선",
+          "value": 1.5,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "실적/마진 추정치",
+          "value": 0.71,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "로봇"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "margin_estimate_up",
+        "earnings_estimate_up"
+      ],
+      "change_reasons": [
+        "마진율 추정 상승/개선",
+        "이익 추정 상향/증가"
+      ],
+      "has_change_signal": true
+    },
     {
       "source": "shinhan_investment_official",
       "category": "company",
@@ -1626,7 +3602,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 13,
+      "views": 88,
       "analyst": "허성규",
       "target_price": "16,500원",
       "target_price_value": 16500,
@@ -1690,7 +3666,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 10.54,
+      "score": 11.37,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -1705,13 +3681,13 @@
           "kind": "boost"
         },
         {
-          "label": "이익 추정 상향",
-          "value": 1.8,
+          "label": "조회수",
+          "value": 1.94,
           "kind": "boost"
         },
         {
-          "label": "조회수",
-          "value": 1.11,
+          "label": "이익 추정 상향",
+          "value": 1.8,
           "kind": "boost"
         },
         {
@@ -1796,7 +3772,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 15,
+      "views": 180,
       "analyst": "엄민용",
       "target_price": null,
       "target_price_value": null,
@@ -1815,7 +3791,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 7.28,
+      "score": 8.36,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -1830,7 +3806,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.18,
+          "value": 2.26,
           "kind": "boost"
         },
         {
@@ -1886,23 +3862,23 @@
       "has_change_signal": false
     },
     {
-      "source": "korea_investment_official",
-      "category": "industry",
-      "category_label": "산업분석",
-      "report_id": "kis-162223",
-      "title": "2026년 12월 11일 한눈에 투데이",
-      "display_title": "2026년 12월 11일 한눈에 투데이",
-      "broker": "한국투자증권",
+      "source": "mirae_asset_official",
+      "category": "invest",
+      "category_label": "투자정보",
+      "report_id": "mirae-2344922",
+      "title": "NAV Weekly Dashboard",
+      "display_title": "NAV Weekly Dashboard",
+      "broker": "미래에셋증권",
       "published_date": "2026-12-11",
-      "detail_url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162223",
-      "pdf_url": null,
-      "primary_url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162223",
-      "primary_url_label": "상세",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344922&messageNumber=2574&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149017.pdf?attachmentId=2149017",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149017.pdf?attachmentId=2149017",
+      "primary_url_label": "PDF",
       "subject": null,
       "subject_key": null,
       "ticker": null,
       "views": 0,
-      "analyst": "리서치본부",
+      "analyst": "류제현",
       "target_price": null,
       "target_price_value": null,
       "opinion": null,
@@ -1911,8 +3887,8 @@
       "content_sources": [
         "html"
       ],
-      "excerpt": "- 미국 10월 CPI 헤드라인은 전월비 -0.1%, 전년동기대비 3.7% 상승하며 시장 컨센서스 부합. 근원물가도 전월비 0.2%, 전년동기대비 2.9% 상승하며 컨센서스에 부합",
-      "summary": "- 미국 10월 CPI 헤드라인은 전월비 -0.1%, 전년동기대비 3.7% 상승하며 시장 컨센서스 부합. 근원물가도 전월비 0.2%, 전년동기대비 2.9% 상승하며 컨센서스에 부합 -",
+      "excerpt": "관련종목 제도의 변화가 만들어 내는 할인율 축소",
+      "summary": "관련종목 제도의 변화가 만들어 내는 할인율 축소 커버리지 평균 현할인 54.3% · 할인 최대 확대 CJ -2.3%p · 최대 축소 HD현대 -7.0%p",
       "summary_engine": "rule",
       "investment_memo": {},
       "estimate_metrics": [],
@@ -1920,26 +3896,37 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 4.35,
+      "score": 4.55,
       "score_reasons": [
-        "산업분석 카테고리",
+        "투자정보 카테고리",
         "공식 소스",
-        "우선 추적 증권사"
+        "우선 추적 증권사",
+        "핵심 키워드(weekly)"
       ],
       "score_breakdown": [
         {
-          "label": "산업분석 카테고리",
-          "value": 2.7,
+          "label": "투자정보 카테고리",
+          "value": 2.5,
           "kind": "boost"
         },
         {
           "label": "우선 추적 증권사",
-          "value": 1.05,
+          "value": 0.75,
           "kind": "boost"
         },
         {
           "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 키워드: weekly",
           "value": 0.4,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.25,
           "kind": "boost"
         },
         {
@@ -1949,17 +3936,695 @@
         }
       ],
       "link_health": {
-        "status": "detail_only",
-        "primary_kind": "detail",
-        "has_pdf": false,
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
         "has_detail": true,
-        "detail_host": "securities.koreainvestment.com",
-        "pdf_host": "",
-        "note": "상세 페이지 링크만 확보됐습니다."
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
       },
       "priority_subject_matches": [],
       "priority_keyword_matches": [],
       "is_priority_match": false,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "mirae-2344891",
+      "title": "글로벌 마켓 브리핑(12월 11일)",
+      "display_title": "글로벌 마켓 브리핑(12월 11일)",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344891&messageNumber=2566&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2148983.pdf?attachmentId=2148983",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2148983.pdf?attachmentId=2148983",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "김주연",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [],
+      "excerpt": "글로벌 마켓 브리핑(12월 11일)",
+      "summary": "글로벌 마켓 브리핑(12월 11일)",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 3.2,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [],
+      "is_priority_match": false,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344918",
+      "title": "한국&중국 마켓 클로징(12월 11일)",
+      "display_title": "한국&중국 마켓 클로징(12월 11일)",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344918&messageNumber=2573&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149013.pdf?attachmentId=2149013",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149013.pdf?attachmentId=2149013",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "박수진",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "한국&중국 마켓 클로징(12월 11일) 12월, 두 번째 검은 금요일",
+      "summary": "한국&중국 마켓 클로징(12월 11일) 12월, 두 번째 검은 금요일 # 국내 마감",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_down"
+      ],
+      "estimate_reasons": [
+        "이익 추정 하향/감소"
+      ],
+      "estimate_revisions": [],
+      "stance": "negative",
+      "score": 12.9,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 종목(삼성전자, SK하이닉스)",
+        "관심 섹터/키워드(반도체, 로봇, 건설)",
+        "이익 추정 하향/감소"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.35,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.8,
+          "kind": "boost"
+        },
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 하향",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "priority_keyword_matches": [
+        "반도체",
+        "로봇",
+        "건설"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_down"
+      ],
+      "change_reasons": [
+        "이익 추정 하향/감소"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "shinhan_investment_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "shinhan-gicomment-944880",
+      "title": "마켓레이더 - AI 자본제약 본격화, 재차 20일선 테스트 (12월 11일)",
+      "display_title": "마켓레이더 - AI 자본제약 본격화, 재차 20일선 테스트 (12월 11일)",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=944880",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355476",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355476",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 45,
+      "analyst": "강진혁",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "KOSPI는 4.5% 하락한 5,109.6p. 여전한 인플레 부담과 AI 자본제약 우려 속 반도체 중심 Risk-off",
+      "summary": "KOSPI는 4.5% 하락한 5,109.6p. 여전한 인플레 부담과 AI 자본제약 우려 속 반도체 중심 Risk-off KOSDAQ은 3.2% 하락한 710.5p.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 12.55,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "관심 종목(삼성전자)",
+        "관심 섹터/키워드(반도체, 로봇, 건설)",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.0,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.8,
+          "kind": "boost"
+        },
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.65,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "삼성전자"
+      ],
+      "priority_keyword_matches": [
+        "반도체",
+        "로봇",
+        "건설"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "shinhan_investment_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "shinhan-gicomment-944894",
+      "title": "국내 주식 마감 시황 - AI 넘어 자산시장 전반 Risk-off 확산(12월 11일)",
+      "display_title": "국내 주식 마감 시황 - AI 넘어 자산시장 전반 Risk-off 확산(12월 11일)",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=944894",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355486",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355486",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 39,
+      "analyst": "강진혁",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "Risk-off 가운데 AI 악재에 KOSPI 매도 사이드카 대부분 업종 부진에 20일선 지지도 실패",
+      "summary": "Risk-off 가운데 AI 악재에 KOSPI 매도 사이드카 대부분 업종 부진에 20일선 지지도 실패 단기에 해소되기 어려운 공급 제약 노이즈",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 12.29,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "관심 종목(삼성전자)",
+        "관심 섹터/키워드(반도체, 건설, 우주)",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.0,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.8,
+          "kind": "boost"
+        },
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.59,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 패널티: 마감",
+          "value": -0.2,
+          "kind": "penalty"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "삼성전자"
+      ],
+      "priority_keyword_matches": [
+        "반도체",
+        "건설",
+        "우주"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344915",
+      "title": "월스트리트파인더 Ep.218",
+      "display_title": "월스트리트파인더 Ep.218",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344915&messageNumber=2572&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149011.pdf?attachmentId=2149011",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149011.pdf?attachmentId=2149011",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "김석환",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "2027년 성장 지속에도 2028년 이후 반도체 업황 둔화 전망 (Weekly Preview) G20 정상회담, 오라클·마이크론 실적, 영국·유럽·일본 금리 결정",
+      "summary": "2027년 성장 지속에도 2028년 이후 반도체 업황 둔화 전망 (Weekly Preview) G20 정상회담, 오라클·마이크론 실적, 영국·유럽·일본 금리 결정 **** 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 상향/증가"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 8.3,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(반도체)",
+        "이익 추정 상향/증가",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "반도체"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 상향/증가"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "shinhan_investment_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "shinhan-gicomment-944864",
+      "title": "국내주식전략; 신한 M.R.I: 침투율로 읽는 기술 사이클, 인프라에서 서비스로",
+      "display_title": "국내주식전략; 신한 M.R.I: 침투율로 읽는 기술 사이클, 인프라에서 서비스로",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=944864",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355469",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355469",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 64,
+      "analyst": "강진혁",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "주간 Review: 폭풍같이 몰아친 슈퍼위크, 결과는 중립 이상 차주 Preview: 단, Macro 불확실성 및 수급 불안 여진은 지속",
+      "summary": "주간 Review: 폭풍같이 몰아친 슈퍼위크, 결과는 중립 이상 차주 Preview: 단, Macro 불확실성 및 수급 불안 여진은 지속 Market Insight: 침투율로 읽는 기술 사이클, 인프라에서 서비스로",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 12.01,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "관심 종목(SK하이닉스)",
+        "관심 섹터/키워드(반도체)",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.0,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.81,
+          "kind": "boost"
+        },
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.25,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "SK하이닉스"
+      ],
+      "priority_keyword_matches": [
+        "반도체"
+      ],
+      "is_priority_match": true,
       "previous_report_date": null,
       "previous_target_price": null,
       "previous_opinion": null,
@@ -1990,7 +4655,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 1,
+      "views": 36,
       "analyst": "하건형",
       "target_price": null,
       "target_price_value": null,
@@ -2009,7 +4674,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 7.2,
+      "score": 8.76,
       "score_reasons": [
         "경제분석 카테고리",
         "공식 소스",
@@ -2025,6 +4690,11 @@
         {
           "label": "경제분석 카테고리",
           "value": 2.3,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.56,
           "kind": "boost"
         },
         {
@@ -2061,121 +4731,6 @@
       "priority_keyword_matches": [
         "건설",
         "항공"
-      ],
-      "is_priority_match": true,
-      "previous_report_date": null,
-      "previous_target_price": null,
-      "previous_opinion": null,
-      "previous_analyst": null,
-      "target_price_change": null,
-      "target_price_change_pct": null,
-      "opinion_changed": false,
-      "opinion_change_direction": null,
-      "analyst_changed": false,
-      "coverage_initiated": false,
-      "change_types": [],
-      "change_reasons": [],
-      "has_change_signal": false
-    },
-    {
-      "source": "shinhan_investment_official",
-      "category": "market",
-      "category_label": "시황정보",
-      "report_id": "shinhan-gicomment-944864",
-      "title": "국내주식전략; 신한 M.R.I: 침투율로 읽는 기술 사이클, 인프라에서 서비스로",
-      "display_title": "국내주식전략; 신한 M.R.I: 침투율로 읽는 기술 사이클, 인프라에서 서비스로",
-      "broker": "신한투자증권",
-      "published_date": "2026-12-11",
-      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=944864",
-      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355469",
-      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355469",
-      "primary_url_label": "PDF",
-      "subject": null,
-      "subject_key": null,
-      "ticker": null,
-      "views": 5,
-      "analyst": "강진혁",
-      "target_price": null,
-      "target_price_value": null,
-      "opinion": null,
-      "opinion_normalized": null,
-      "has_pdf_text": false,
-      "content_sources": [
-        "html"
-      ],
-      "excerpt": "주간 Review: 폭풍같이 몰아친 슈퍼위크, 결과는 중립 이상 차주 Preview: 단, Macro 불확실성 및 수급 불안 여진은 지속",
-      "summary": "주간 Review: 폭풍같이 몰아친 슈퍼위크, 결과는 중립 이상 차주 Preview: 단, Macro 불확실성 및 수급 불안 여진은 지속 Market Insight: 침투율로 읽는 기술 사이클, 인프라에서 서비스로",
-      "summary_engine": "rule",
-      "investment_memo": {},
-      "estimate_metrics": [],
-      "estimate_signal_types": [],
-      "estimate_reasons": [],
-      "estimate_revisions": [],
-      "stance": "neutral",
-      "score": 10.9,
-      "score_reasons": [
-        "시황정보 카테고리",
-        "공식 소스",
-        "관심 종목(SK하이닉스)",
-        "관심 섹터/키워드(반도체)",
-        "우선 추적 증권사"
-      ],
-      "score_breakdown": [
-        {
-          "label": "관심 종목",
-          "value": 4.0,
-          "kind": "boost"
-        },
-        {
-          "label": "관심 섹터/키워드",
-          "value": 2.4,
-          "kind": "boost"
-        },
-        {
-          "label": "시황정보 카테고리",
-          "value": 1.8,
-          "kind": "boost"
-        },
-        {
-          "label": "우선 추적 증권사",
-          "value": 1.1,
-          "kind": "boost"
-        },
-        {
-          "label": "조회수",
-          "value": 0.7,
-          "kind": "boost"
-        },
-        {
-          "label": "소스 가중치",
-          "value": 0.45,
-          "kind": "boost"
-        },
-        {
-          "label": "본문 정보량",
-          "value": 0.25,
-          "kind": "boost"
-        },
-        {
-          "label": "애널리스트",
-          "value": 0.2,
-          "kind": "boost"
-        }
-      ],
-      "link_health": {
-        "status": "pdf_preferred",
-        "primary_kind": "pdf",
-        "has_pdf": true,
-        "has_detail": true,
-        "detail_host": "bbs2.shinhansec.com",
-        "pdf_host": "bbs2.shinhansec.com",
-        "note": "PDF 링크를 대표 링크로 사용합니다."
-      },
-      "priority_subject_matches": [
-        "SK하이닉스"
-      ],
-      "priority_keyword_matches": [
-        "반도체"
       ],
       "is_priority_match": true,
       "previous_report_date": null,
@@ -2196,6 +4751,515 @@
   "reports": [
     {
       "source": "shinhan_investment_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "shinhan-giindustry-944876",
+      "title": "신한 자동차/철강금속 Weekly(2026.12.11)",
+      "display_title": "신한 자동차/철강금속 Weekly(2026.12.11)",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=giindustry&messageId=944876",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355475",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355475",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 42,
+      "analyst": "박광래",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "◆ Top Gainers (WoW %) - 자동차/타이어/부품: 에스엘 (+14.5%), KG모빌리티 (+11.7%)",
+      "summary": "◆ Top Gainers (WoW %) - 자동차/타이어/부품: 에스엘 (+14.5%), KG모빌리티 (+11.7%) - 철강/비철금속/광물: 고려아연 (+14.3%), 현대제철 (+11.7%)",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_down",
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 하향/감소",
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 13.82,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(건설)",
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.62,
+          "kind": "boost"
+        },
+        {
+          "label": "마진율 개선",
+          "value": 1.5,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 하향",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 키워드: weekly",
+          "value": 0.4,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "건설"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_down",
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 하향/감소",
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344918",
+      "title": "한국&중국 마켓 클로징(12월 11일)",
+      "display_title": "한국&중국 마켓 클로징(12월 11일)",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344918&messageNumber=2573&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149013.pdf?attachmentId=2149013",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149013.pdf?attachmentId=2149013",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "박수진",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "한국&중국 마켓 클로징(12월 11일) 12월, 두 번째 검은 금요일",
+      "summary": "한국&중국 마켓 클로징(12월 11일) 12월, 두 번째 검은 금요일 # 국내 마감",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_down"
+      ],
+      "estimate_reasons": [
+        "이익 추정 하향/감소"
+      ],
+      "estimate_revisions": [],
+      "stance": "negative",
+      "score": 12.9,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 종목(삼성전자, SK하이닉스)",
+        "관심 섹터/키워드(반도체, 로봇, 건설)",
+        "이익 추정 하향/감소"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.35,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.8,
+          "kind": "boost"
+        },
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 하향",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "priority_keyword_matches": [
+        "반도체",
+        "로봇",
+        "건설"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_down"
+      ],
+      "change_reasons": [
+        "이익 추정 하향/감소"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "shinhan_investment_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "shinhan-gicomment-944880",
+      "title": "마켓레이더 - AI 자본제약 본격화, 재차 20일선 테스트 (12월 11일)",
+      "display_title": "마켓레이더 - AI 자본제약 본격화, 재차 20일선 테스트 (12월 11일)",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=944880",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355476",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355476",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 45,
+      "analyst": "강진혁",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "KOSPI는 4.5% 하락한 5,109.6p. 여전한 인플레 부담과 AI 자본제약 우려 속 반도체 중심 Risk-off",
+      "summary": "KOSPI는 4.5% 하락한 5,109.6p. 여전한 인플레 부담과 AI 자본제약 우려 속 반도체 중심 Risk-off KOSDAQ은 3.2% 하락한 710.5p.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 12.55,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "관심 종목(삼성전자)",
+        "관심 섹터/키워드(반도체, 로봇, 건설)",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.0,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.8,
+          "kind": "boost"
+        },
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.65,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "삼성전자"
+      ],
+      "priority_keyword_matches": [
+        "반도체",
+        "로봇",
+        "건설"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "shinhan_investment_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "shinhan-gicomment-944894",
+      "title": "국내 주식 마감 시황 - AI 넘어 자산시장 전반 Risk-off 확산(12월 11일)",
+      "display_title": "국내 주식 마감 시황 - AI 넘어 자산시장 전반 Risk-off 확산(12월 11일)",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=944894",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355486",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355486",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 39,
+      "analyst": "강진혁",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "Risk-off 가운데 AI 악재에 KOSPI 매도 사이드카 대부분 업종 부진에 20일선 지지도 실패",
+      "summary": "Risk-off 가운데 AI 악재에 KOSPI 매도 사이드카 대부분 업종 부진에 20일선 지지도 실패 단기에 해소되기 어려운 공급 제약 노이즈",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 12.29,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "관심 종목(삼성전자)",
+        "관심 섹터/키워드(반도체, 건설, 우주)",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.0,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.8,
+          "kind": "boost"
+        },
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.59,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 패널티: 마감",
+          "value": -0.2,
+          "kind": "penalty"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "삼성전자"
+      ],
+      "priority_keyword_matches": [
+        "반도체",
+        "건설",
+        "우주"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "shinhan_investment_official",
       "category": "market",
       "category_label": "시황정보",
       "report_id": "shinhan-gicomment-944864",
@@ -2210,7 +5274,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 5,
+      "views": 64,
       "analyst": "강진혁",
       "target_price": null,
       "target_price_value": null,
@@ -2229,7 +5293,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 10.9,
+      "score": 12.01,
       "score_reasons": [
         "시황정보 카테고리",
         "공식 소스",
@@ -2249,6 +5313,11 @@
           "kind": "boost"
         },
         {
+          "label": "조회수",
+          "value": 1.81,
+          "kind": "boost"
+        },
+        {
           "label": "시황정보 카테고리",
           "value": 1.8,
           "kind": "boost"
@@ -2256,11 +5325,6 @@
         {
           "label": "우선 추적 증권사",
           "value": 1.1,
-          "kind": "boost"
-        },
-        {
-          "label": "조회수",
-          "value": 0.7,
           "kind": "boost"
         },
         {
@@ -2325,7 +5389,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 13,
+      "views": 88,
       "analyst": "허성규",
       "target_price": "16,500원",
       "target_price_value": 16500,
@@ -2389,7 +5453,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 10.54,
+      "score": 11.37,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -2404,13 +5468,13 @@
           "kind": "boost"
         },
         {
-          "label": "이익 추정 상향",
-          "value": 1.8,
+          "label": "조회수",
+          "value": 1.94,
           "kind": "boost"
         },
         {
-          "label": "조회수",
-          "value": 1.11,
+          "label": "이익 추정 상향",
+          "value": 1.8,
           "kind": "boost"
         },
         {
@@ -2480,6 +5544,275 @@
       "has_change_signal": true
     },
     {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344923",
+      "title": "인텔리빅스 (420610/Not Rated)",
+      "display_title": "인텔리빅스 (420610/Not Rated)",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344923&messageNumber=2575&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149018.pdf?attachmentId=2149018",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149018.pdf?attachmentId=2149018",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "임희석",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "관련종목 안전 특화 Vision AI 솔루션 기업",
+      "summary": "관련종목 안전 특화 Vision AI 솔루션 기업 2000년 설립된 인텔리빅스는 자체 Vision AI 기술을 기반으로 공공·산업·교통·국방 분야에 안전관제 솔루션을 제공하는 기업이다.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [
+        {
+          "metric": "revenue",
+          "metric_group": "earnings",
+          "label": "매출액",
+          "period": "3Q26",
+          "value": 105.0,
+          "unit": "억원",
+          "source_excerpt": "3Q26 Review: 가파른 외형 성장 및 수익성 개선 3Q26 매출액 105억원(+190% YoY), 영업손실 8억원(적자지속 YoY)을 기록했다.",
+          "value_krw_100m": 105.0
+        },
+        {
+          "metric": "revenue",
+          "metric_group": "earnings",
+          "label": "매출액",
+          "period": null,
+          "value": 340.0,
+          "unit": "억원",
+          "source_excerpt": "3Q26 누적 매출액은 340억원(+34% YoY), 영업이익은 4억원(흑자전환 YoY)을 기록했다.",
+          "value_krw_100m": 340.0
+        },
+        {
+          "metric": "operating_profit",
+          "metric_group": "earnings",
+          "label": "영업이익",
+          "period": null,
+          "value": 4.0,
+          "unit": "억원",
+          "source_excerpt": "3Q26 누적 매출액은 340억원(+34% YoY), 영업이익은 4억원(흑자전환 YoY)을 기록했다.",
+          "value_krw_100m": 4.0
+        }
+      ],
+      "estimate_signal_types": [
+        "margin_estimate_up",
+        "earnings_estimate_up"
+      ],
+      "estimate_reasons": [
+        "마진율 추정 상승/개선",
+        "이익 추정 상향/증가"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 11.06,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(로봇)",
+        "실적/마진 추정치 포함",
+        "이익 추정 상향/증가"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "마진율 개선",
+          "value": 1.5,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "실적/마진 추정치",
+          "value": 0.71,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "로봇"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "margin_estimate_up",
+        "earnings_estimate_up"
+      ],
+      "change_reasons": [
+        "마진율 추정 상승/개선",
+        "이익 추정 상향/증가"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "shinhan_investment_official",
+      "category": "economy",
+      "category_label": "경제분석",
+      "report_id": "shinhan-gieconomy-944859",
+      "title": "미국 11월 소비자물가; 주거비 착시 속 더딘 안정",
+      "display_title": "미국 11월 소비자물가; 주거비 착시 속 더딘 안정",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gieconomy&messageId=944859",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355464",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355464",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 36,
+      "analyst": "하건형",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "미국 11월 소비자물가 MoM -0.1%, YoY +3.7%로 6월 이후 첫 하락. 핵심 물가 MoM +0.2%, YoY +2.9% 기록.",
+      "summary": "미국 11월 소비자물가 MoM -0.1%, YoY +3.7%로 6월 이후 첫 하락. 핵심 물가 MoM +0.2%, YoY +2.9% 기록. 핵심 전월대비 오름폭 4개월 만에 축소",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 8.76,
+      "score_reasons": [
+        "경제분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(건설, 항공)",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.6,
+          "kind": "boost"
+        },
+        {
+          "label": "경제분석 카테고리",
+          "value": 2.3,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.56,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "건설",
+        "항공"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
       "source": "shinhan_investment_official",
       "category": "company",
       "category_label": "종목분석",
@@ -2495,7 +5828,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 15,
+      "views": 180,
       "analyst": "엄민용",
       "target_price": null,
       "target_price_value": null,
@@ -2514,7 +5847,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 7.28,
+      "score": 8.36,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -2529,7 +5862,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.18,
+          "value": 2.26,
           "kind": "boost"
         },
         {
@@ -2585,23 +5918,23 @@
       "has_change_signal": false
     },
     {
-      "source": "shinhan_investment_official",
-      "category": "economy",
-      "category_label": "경제분석",
-      "report_id": "shinhan-gieconomy-944859",
-      "title": "미국 11월 소비자물가; 주거비 착시 속 더딘 안정",
-      "display_title": "미국 11월 소비자물가; 주거비 착시 속 더딘 안정",
-      "broker": "신한투자증권",
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344915",
+      "title": "월스트리트파인더 Ep.218",
+      "display_title": "월스트리트파인더 Ep.218",
+      "broker": "미래에셋증권",
       "published_date": "2026-12-11",
-      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gieconomy&messageId=944859",
-      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355464",
-      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355464",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344915&messageNumber=2572&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149011.pdf?attachmentId=2149011",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149011.pdf?attachmentId=2149011",
       "primary_url_label": "PDF",
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 1,
-      "analyst": "하건형",
+      "views": 0,
+      "analyst": "김석환",
       "target_price": null,
       "target_price_value": null,
       "opinion": null,
@@ -2610,8 +5943,119 @@
       "content_sources": [
         "html"
       ],
-      "excerpt": "미국 11월 소비자물가 MoM -0.1%, YoY +3.7%로 6월 이후 첫 하락. 핵심 물가 MoM +0.2%, YoY +2.9% 기록.",
-      "summary": "미국 11월 소비자물가 MoM -0.1%, YoY +3.7%로 6월 이후 첫 하락. 핵심 물가 MoM +0.2%, YoY +2.9% 기록. 핵심 전월대비 오름폭 4개월 만에 축소",
+      "excerpt": "2027년 성장 지속에도 2028년 이후 반도체 업황 둔화 전망 (Weekly Preview) G20 정상회담, 오라클·마이크론 실적, 영국·유럽·일본 금리 결정",
+      "summary": "2027년 성장 지속에도 2028년 이후 반도체 업황 둔화 전망 (Weekly Preview) G20 정상회담, 오라클·마이크론 실적, 영국·유럽·일본 금리 결정 **** 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 상향/증가"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 8.3,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(반도체)",
+        "이익 추정 상향/증가",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "반도체"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 상향/증가"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "shinhan_investment_official",
+      "category": "economy",
+      "category_label": "경제분석",
+      "report_id": "shinhan-gieconomy-944884",
+      "title": "신한 FX Check-up; ECB와 BOJ 주목. 원/달러 수급 공방",
+      "display_title": "신한 FX Check-up; ECB와 BOJ 주목. 원/달러 수급 공방",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gieconomy&messageId=944884",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355477",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355477",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 11,
+      "analyst": "최예찬",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "Review: AI 불안에 강달러 재개. 원화 강세 제동",
+      "summary": "Review: AI 불안에 강달러 재개. 원화 강세 제동 Preview: ECB와 BOJ 주목.",
       "summary_engine": "rule",
       "investment_memo": {},
       "estimate_metrics": [],
@@ -2619,17 +6063,17 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 7.2,
+      "score": 8.04,
       "score_reasons": [
         "경제분석 카테고리",
         "공식 소스",
-        "관심 섹터/키워드(건설, 항공)",
+        "관심 섹터/키워드(반도체)",
         "우선 추적 증권사"
       ],
       "score_breakdown": [
         {
           "label": "관심 섹터/키워드",
-          "value": 2.6,
+          "value": 2.4,
           "kind": "boost"
         },
         {
@@ -2640,6 +6084,11 @@
         {
           "label": "우선 추적 증권사",
           "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.04,
           "kind": "boost"
         },
         {
@@ -2669,8 +6118,7 @@
       },
       "priority_subject_matches": [],
       "priority_keyword_matches": [
-        "건설",
-        "항공"
+        "반도체"
       ],
       "is_priority_match": true,
       "previous_report_date": null,
@@ -2688,23 +6136,23 @@
       "has_change_signal": false
     },
     {
-      "source": "korea_investment_official",
+      "source": "mirae_asset_official",
       "category": "industry",
       "category_label": "산업분석",
-      "report_id": "kis-162223",
-      "title": "2026년 12월 11일 한눈에 투데이",
-      "display_title": "2026년 12월 11일 한눈에 투데이",
-      "broker": "한국투자증권",
+      "report_id": "mirae-2344903",
+      "title": "중국반도체",
+      "display_title": "중국반도체",
+      "broker": "미래에셋증권",
       "published_date": "2026-12-11",
-      "detail_url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162223",
-      "pdf_url": null,
-      "primary_url": "https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162223",
-      "primary_url_label": "상세",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344903&messageNumber=2567&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149001.pdf?attachmentId=2149001",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149001.pdf?attachmentId=2149001",
+      "primary_url_label": "PDF",
       "subject": null,
       "subject_key": null,
       "ticker": null,
       "views": 0,
-      "analyst": "리서치본부",
+      "analyst": "강민희",
       "target_price": null,
       "target_price_value": null,
       "opinion": null,
@@ -2713,8 +6161,8 @@
       "content_sources": [
         "html"
       ],
-      "excerpt": "- 미국 10월 CPI 헤드라인은 전월비 -0.1%, 전년동기대비 3.7% 상승하며 시장 컨센서스 부합. 근원물가도 전월비 0.2%, 전년동기대비 2.9% 상승하며 컨센서스에 부합",
-      "summary": "- 미국 10월 CPI 헤드라인은 전월비 -0.1%, 전년동기대비 3.7% 상승하며 시장 컨센서스 부합. 근원물가도 전월비 0.2%, 전년동기대비 2.9% 상승하며 컨센서스에 부합 -",
+      "excerpt": "관련종목 미국의 중국 반도체 규제 영향 점검",
+      "summary": "관련종목 미국의 중국 반도체 규제 영향 점검 규제 시한 앞둔 중국 반도체, 노광이 증설의 병목으로",
       "summary_engine": "rule",
       "investment_memo": {},
       "estimate_metrics": [],
@@ -2722,11 +6170,13 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 4.35,
+      "score": 7.55,
       "score_reasons": [
         "산업분석 카테고리",
         "공식 소스",
-        "우선 추적 증권사"
+        "관심 섹터/키워드(반도체)",
+        "우선 추적 증권사",
+        "핵심 키워드(반도체)"
       ],
       "score_breakdown": [
         {
@@ -2735,12 +6185,135 @@
           "kind": "boost"
         },
         {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
           "label": "우선 추적 증권사",
-          "value": 1.05,
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 키워드: 반도체",
+          "value": 0.5,
           "kind": "boost"
         },
         {
           "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "반도체"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344908",
+      "title": "글로벌/한국 ETF 시장 동향",
+      "display_title": "글로벌/한국 ETF 시장 동향",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344908&messageNumber=2570&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149005.pdf?attachmentId=2149005",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149005.pdf?attachmentId=2149005",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "윤재홍",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "FOMC 직후 반도체주가 반등했으나, 목요일에는 물가 부담과 데이터센터 자금조달 우려가 겹치며 상승분을 반납했다. 수익률: 글로벌(ACWI US) -3.3%, 미국 대형주(VOO US) -3.4%, 나스닥100(QQQ US) -3.3% 하락했다.",
+      "summary": "FOMC 직후 반도체주가 반등했으나, 목요일에는 물가 부담과 데이터센터 자금조달 우려가 겹치며 상승분을 반납했다. 수익률: 글로벌(ACWI US) -3.3%, 미국 대형주(VOO US) -3.4%, 나스닥100(QQQ US) -3.3% 하락했다. 미국 반도체(SOXX US)는 -6.4% 하락한 반면 중국 인터넷(KWEB US)은 내수 지원 기대 속 +3% 상승했다.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 7.45,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(반도체)",
+        "우선 추적 증권사",
+        "핵심 키워드(etf)"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 키워드: etf",
           "value": 0.4,
           "kind": "boost"
         },
@@ -2751,13 +6324,599 @@
         }
       ],
       "link_health": {
-        "status": "detail_only",
-        "primary_kind": "detail",
-        "has_pdf": false,
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
         "has_detail": true,
-        "detail_host": "securities.koreainvestment.com",
-        "pdf_host": "",
-        "note": "상세 페이지 링크만 확보됐습니다."
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "반도체"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344907",
+      "title": "Macro Week Ahead",
+      "display_title": "Macro Week Ahead",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344907&messageNumber=2569&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149004.pdf?attachmentId=2149004",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149004.pdf?attachmentId=2149004",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "민지희",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "커브 플랫을 이끄는 요인 (12/14~18) [Macro Issues] 12월 FOMC에서 27년 연내 3회 인상 의견을 제시한 위원이 18명 중 8명.",
+      "summary": "커브 플랫을 이끄는 요인 (12/14~18) [Macro Issues] 12월 FOMC에서 27년 연내 3회 인상 의견을 제시한 위원이 18명 중 8명. 11월 코어 CPI는 상품 물가 하락에도 서비스 부문 높은 상승률 지속.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 6.95,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "관심 섹터/키워드(반도체, 건설)",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.6,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.25,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [
+        "반도체",
+        "건설"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "industry",
+      "category_label": "산업분석",
+      "report_id": "mirae-2344914",
+      "title": "Energy Bites",
+      "display_title": "Energy Bites",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344914&messageNumber=2571&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149010.pdf?attachmentId=2149010",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149010.pdf?attachmentId=2149010",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "이진호",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "관련종목 US Solar Market Insight",
+      "summary": "관련종목 US Solar Market Insight - 설치량은 부진했으나, 늘어난 세이프하버 물량",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 상향/증가"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 6.45,
+      "score_reasons": [
+        "산업분석 카테고리",
+        "공식 소스",
+        "이익 추정 상향/증가",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "산업분석 카테고리",
+          "value": 2.7,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [],
+      "is_priority_match": false,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 상향/증가"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "shinhan_investment_official",
+      "category": "economy",
+      "category_label": "경제분석",
+      "report_id": "shinhan-gieconomy-944885",
+      "title": "신한 Econ Check-up; 미국 비용 전가 압력 가늠 속 주요국 인상 경로 점검",
+      "display_title": "신한 Econ Check-up; 미국 비용 전가 압력 가늠 속 주요국 인상 경로 점검",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gieconomy&messageId=944885",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355478",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355478",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 12,
+      "analyst": "하건형",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "Review: 연준 인상 경로 상향, 미국 물가 더딘 안정 Preview: 미국 비용 전가 압력 가늠 속 주요국 인상 경로 점검",
+      "summary": "Review: 연준 인상 경로 상향, 미국 물가 더딘 안정 Preview: 미국 비용 전가 압력 가늠 속 주요국 인상 경로 점검 Review: 연준 인상 경로 상향, 미국 물가 더딘 안정",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 5.68,
+      "score_reasons": [
+        "경제분석 카테고리",
+        "공식 소스",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "경제분석 카테고리",
+          "value": 2.3,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.08,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [],
+      "is_priority_match": false,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "invest",
+      "category_label": "투자정보",
+      "report_id": "mirae-2344922",
+      "title": "NAV Weekly Dashboard",
+      "display_title": "NAV Weekly Dashboard",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344922&messageNumber=2574&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149017.pdf?attachmentId=2149017",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149017.pdf?attachmentId=2149017",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "류제현",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "관련종목 제도의 변화가 만들어 내는 할인율 축소",
+      "summary": "관련종목 제도의 변화가 만들어 내는 할인율 축소 커버리지 평균 현할인 54.3% · 할인 최대 확대 CJ -2.3%p · 최대 축소 HD현대 -7.0%p",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 4.55,
+      "score_reasons": [
+        "투자정보 카테고리",
+        "공식 소스",
+        "우선 추적 증권사",
+        "핵심 키워드(weekly)"
+      ],
+      "score_breakdown": [
+        {
+          "label": "투자정보 카테고리",
+          "value": 2.5,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 키워드: weekly",
+          "value": 0.4,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.25,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [],
+      "is_priority_match": false,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "mirae-2344891",
+      "title": "글로벌 마켓 브리핑(12월 11일)",
+      "display_title": "글로벌 마켓 브리핑(12월 11일)",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344891&messageNumber=2566&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2148983.pdf?attachmentId=2148983",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2148983.pdf?attachmentId=2148983",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "김주연",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [],
+      "excerpt": "글로벌 마켓 브리핑(12월 11일)",
+      "summary": "글로벌 마켓 브리핑(12월 11일)",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 3.2,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [],
+      "priority_keyword_matches": [],
+      "is_priority_match": false,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [],
+      "change_reasons": [],
+      "has_change_signal": false
+    },
+    {
+      "source": "mirae_asset_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "mirae-2344906",
+      "title": "마켓 뷰(12월 11일)",
+      "display_title": "마켓 뷰(12월 11일)",
+      "broker": "미래에셋증권",
+      "published_date": "2026-12-11",
+      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344906&messageNumber=2568&categoryId=1521",
+      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149003.pdf?attachmentId=2149003",
+      "primary_url": "https://securities.miraeasset.com/bbs/download/2149003.pdf?attachmentId=2149003",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 0,
+      "analyst": "김주연",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [],
+      "excerpt": "마켓 뷰(12월 11일)",
+      "summary": "마켓 뷰(12월 11일)",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [],
+      "estimate_reasons": [],
+      "estimate_revisions": [],
+      "stance": "neutral",
+      "score": 3.2,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "우선 추적 증권사"
+      ],
+      "score_breakdown": [
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 0.75,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "securities.miraeasset.com",
+        "pdf_host": "securities.miraeasset.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
       },
       "priority_subject_matches": [],
       "priority_keyword_matches": [],
