@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
-  "requested_date": "2026-12-16",
-  "generated_at": "2026-12-16T04:00:16+09:00",
-  "collection_note": "2026-12-16 기준 리포트가 없어 2026-12-15 자료로 대체했습니다.",
+  "requested_date": "2026-12-17",
+  "generated_at": "2026-12-17T02:30:39+09:00",
+  "collection_note": "2026-12-17 기준 리포트가 없어 2026-12-15 자료로 대체했습니다.",
   "dashboard_url": "https://lce99.github.io/report-collector/?date=2026-12-15",
   "editorial_note": "이익 추정 상향 1건, 마진 개선 1건이 감지됐습니다. 오늘은 산업분석 리포트가 2건으로 가장 많았습니다. 미래에셋증권 발간 비중이 높았고, 우선 확인할 만한 핵심 리포트는 마키나락스 (477850/Not Rated), 한국&중국 마켓 클로징(12월 15일), 글로벌 마켓 브리핑(12월 15일)입니다.",
   "keywords": [
@@ -60,7 +60,7 @@
         "collector": "NaverResearchCollector",
         "status": "empty",
         "report_count": 0,
-        "duration_seconds": 8.36,
+        "duration_seconds": 11.35,
         "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
       },
       {
@@ -69,7 +69,7 @@
         "collector": "MiraeAssetCollector",
         "status": "ok",
         "report_count": 4,
-        "duration_seconds": 8.75,
+        "duration_seconds": 10.34,
         "message": ""
       },
       {
@@ -78,7 +78,7 @@
         "collector": "KoreaInvestmentCollector",
         "status": "failed",
         "report_count": 0,
-        "duration_seconds": 0.86,
+        "duration_seconds": 0.96,
         "message": "HTTPError: HTTP Error 403: Forbidden"
       },
       {
@@ -87,14 +87,14 @@
         "collector": "ShinhanInvestmentCollector",
         "status": "failed",
         "report_count": 0,
-        "duration_seconds": 63.75,
-        "message": "URLError: <urlopen error timed out>"
+        "duration_seconds": 2.68,
+        "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
       }
     ],
     "collector_health_summary": {
       "available": true,
       "active_date": "2026-12-15",
-      "attempt_count": 2,
+      "attempt_count": 3,
       "ok_sources": 1,
       "empty_sources": 1,
       "failed_sources": 2,
@@ -102,6 +102,49 @@
       "deduped_report_count": 4
     },
     "collector_health_attempts": [
+      {
+        "date": "2026-12-17",
+        "raw_report_count": 0,
+        "deduped_report_count": 0,
+        "collectors": [
+          {
+            "source": "naver_research",
+            "label": "네이버 금융 리서치",
+            "collector": "NaverResearchCollector",
+            "status": "empty",
+            "report_count": 0,
+            "duration_seconds": 12.46,
+            "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
+          },
+          {
+            "source": "mirae_asset_official",
+            "label": "미래에셋증권 공식",
+            "collector": "MiraeAssetCollector",
+            "status": "empty",
+            "report_count": 0,
+            "duration_seconds": 1.89,
+            "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
+          },
+          {
+            "source": "korea_investment_official",
+            "label": "한국투자증권 공식",
+            "collector": "KoreaInvestmentCollector",
+            "status": "failed",
+            "report_count": 0,
+            "duration_seconds": 1.17,
+            "message": "HTTPError: HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "shinhan_investment_official",
+            "label": "신한투자증권 공식",
+            "collector": "ShinhanInvestmentCollector",
+            "status": "failed",
+            "report_count": 0,
+            "duration_seconds": 2.63,
+            "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+          }
+        ]
+      },
       {
         "date": "2026-12-16",
         "raw_report_count": 0,
@@ -113,7 +156,7 @@
             "collector": "NaverResearchCollector",
             "status": "empty",
             "report_count": 0,
-            "duration_seconds": 9.16,
+            "duration_seconds": 11.77,
             "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
           },
           {
@@ -122,7 +165,7 @@
             "collector": "MiraeAssetCollector",
             "status": "empty",
             "report_count": 0,
-            "duration_seconds": 1.43,
+            "duration_seconds": 1.48,
             "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
           },
           {
@@ -131,7 +174,7 @@
             "collector": "KoreaInvestmentCollector",
             "status": "failed",
             "report_count": 0,
-            "duration_seconds": 1.09,
+            "duration_seconds": 1.55,
             "message": "HTTPError: HTTP Error 403: Forbidden"
           },
           {
@@ -140,8 +183,8 @@
             "collector": "ShinhanInvestmentCollector",
             "status": "failed",
             "report_count": 0,
-            "duration_seconds": 64.02,
-            "message": "URLError: <urlopen error timed out>"
+            "duration_seconds": 2.21,
+            "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
           }
         ]
       },
@@ -156,7 +199,7 @@
             "collector": "NaverResearchCollector",
             "status": "empty",
             "report_count": 0,
-            "duration_seconds": 8.36,
+            "duration_seconds": 11.35,
             "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
           },
           {
@@ -165,7 +208,7 @@
             "collector": "MiraeAssetCollector",
             "status": "ok",
             "report_count": 4,
-            "duration_seconds": 8.75,
+            "duration_seconds": 10.34,
             "message": ""
           },
           {
@@ -174,7 +217,7 @@
             "collector": "KoreaInvestmentCollector",
             "status": "failed",
             "report_count": 0,
-            "duration_seconds": 0.86,
+            "duration_seconds": 0.96,
             "message": "HTTPError: HTTP Error 403: Forbidden"
           },
           {
@@ -183,8 +226,8 @@
             "collector": "ShinhanInvestmentCollector",
             "status": "failed",
             "report_count": 0,
-            "duration_seconds": 63.75,
-            "message": "URLError: <urlopen error timed out>"
+            "duration_seconds": 2.68,
+            "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
           }
         ]
       }
@@ -207,7 +250,7 @@
         "source": "shinhan_investment_official",
         "label": "신한투자증권 공식",
         "title": "신한투자증권 공식 수집 실패",
-        "message": "URLError: <urlopen error timed out>",
+        "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
         "current_count": 0,
         "average_count": 7.6,
         "sample_days": 5
@@ -265,16 +308,16 @@
       "글로벌"
     ],
     "selection_performance": {
-      "tracked_selections": 1969,
+      "tracked_selections": 1981,
       "pending_by_horizon": {
-        "1d": 13,
+        "1d": 12,
         "7d": 64,
-        "30d": 318
+        "30d": 312
       },
       "completed_by_horizon": {
-        "1d": 1956,
-        "7d": 1905,
-        "30d": 1651
+        "1d": 1969,
+        "7d": 1917,
+        "30d": 1669
       },
       "priced_by_horizon": {
         "1d": 297,
@@ -287,7 +330,7 @@
         "30d": -1.2
       },
       "price_source_counts": {
-        "naver_daily_price": 1163
+        "naver_daily_price": 1170
       },
       "horizons": [
         "1d",
