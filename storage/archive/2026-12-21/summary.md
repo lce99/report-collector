@@ -1,130 +1,92 @@
 # 2026-12-21 증권사 리포트 데일리
 
-- 요청 기준일: 2026-12-21
-- 생성 시각: 2026-12-21T13:44:01+09:00
+- 요청 기준일: 2026-12-23
+- 생성 시각: 2026-12-23T23:17:49+09:00
 - 대시보드: https://lce99.github.io/report-collector/?date=2026-12-21
-- 수집 건수: 19건
+- 수집 건수: 12건
 - PDF 텍스트 보강: 0건
 - OpenAI 요약 적용: 0건
 - LLM 투자 메모: 0건
-- 키워드: 스티펠, USA, 피델리티, 투자전략, 주식시장, 전망, 헤이코, HEI
+- 키워드: 피델리티, 투자전략, 전망, 스티펠, 주식시장, USA, 소비재, 전략
+
+## 수집 메모
+2026-12-23 기준 리포트가 없어 2026-12-21 자료로 대체했습니다.
+
+## 운영 알림
+
+- [긴급] 미래에셋증권 공식 수집 실패: URLError: <urlopen error timed out>
+- [긴급] 신한투자증권 공식 수집 실패: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 
 ## 수집 소스 상태
 
-- 네이버 금융 리서치: 무출력, 0건, 12.01초 - 정상 종료됐지만 해당 날짜 리포트가 없습니다.
-- 미래에셋증권 공식: 정상, 5건, 11.82초
-- 한국투자증권 공식: 정상, 8건, 32.22초
-- 신한투자증권 공식: 정상, 6건, 7.51초
+- 네이버 금융 리서치: 무출력, 0건, 10.74초 - 정상 종료됐지만 해당 날짜 리포트가 없습니다.
+- 미래에셋증권 공식: 실패, 0건, 64.60초 - URLError: <urlopen error timed out>
+- 한국투자증권 공식: 정상, 12건, 59.85초
+- 신한투자증권 공식: 실패, 0건, 1.89초 - JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 
 ## 관심 필터
 - 관심 종목: 삼성전자, SK하이닉스, 미래에셋증권, 대한항공, 삼성에스디에스, 이노스페이스
 - 관심 섹터/키워드: 반도체, 방산, 원자력, 로봇, 건설, 우주, 항공
-- 일치 리포트: 9건
+- 일치 리포트: 4건
 - 엄격 필터 모드: 꺼짐
 
 ## 오늘의 한줄
-이익 추정 상향 8건, 마진 개선 4건이 감지됐습니다. 오늘은 산업분석 리포트가 9건으로 가장 많았습니다. 한국투자증권, 신한투자증권, 미래에셋증권 발간 비중이 높았고, 우선 확인할 만한 핵심 리포트는 스티펠 - 헤이코(HEI USA):단기보다 장기 투자자에게 반가운 F4Q 실적, 피델리티 - 투자전략:2027년 중국 주식시장 전망: 소비재, 티앤이코리아; 연료전지와 함께 개화할 2027년입니다.
+이익 추정 상향 4건, 마진 개선 1건이 감지됐습니다. 오늘은 산업분석 리포트가 5건으로 가장 많았습니다. 한국투자증권 발간 비중이 높았고, 우선 확인할 만한 핵심 리포트는 피델리티 - 투자전략:2027년 중국 주식시장 전망: 소비재, 스티펠 - 카맥스(KMX USA):GEAR 전략 성과 가시화, 지속성이 관건…목표주가 상향, 국태해통증권 - 삼일중공업(600031 CHN):성장성과 밸류에이션 매력 갖춘 건설기계 대표 기업, 사업 전반 경쟁력입니다.
 
 ## 이익·마진 추정 변화
-- 변화 감지 리포트: 10건
+- 변화 감지 리포트: 4건
 - 추정치 수치 상향/하향: 0건 / 0건
-- 이익 추정 상향/하향: 8건 / 3건
-- 마진 개선/악화: 4건 / 1건
+- 이익 추정 상향/하향: 4건 / 2건
+- 마진 개선/악화: 1건 / 0건
 - 목표가 상향/하향: 0건 / 0건
 - 의견 변경/애널리스트 변경: 0건 / 0건
 
-### 1. 스티펠 - 헤이코(HEI USA):단기보다 장기 투자자에게 반가운 F4Q 실적
-- 증권사: 한국투자증권
-- 변화 유형: 이익 추정 상향/증가, 마진율 추정 상승/개선, 이익 추정 하향/감소
-- 비교 기준일: 2026-12-07
-- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162485
-
-### 2. 피델리티 - 투자전략:2027년 중국 주식시장 전망: 소비재
+### 1. 피델리티 - 투자전략:2027년 중국 주식시장 전망: 소비재
 - 증권사: 한국투자증권
 - 변화 유형: 이익 추정 상향/증가, 마진율 추정 상승/개선
 - 비교 기준일: 2026-12-01
 - 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162489
 
-### 3. 티앤이코리아; 연료전지와 함께 개화할 2027년
-- 증권사: 신한투자증권
-- 변화 유형: 이익 추정 상향/증가, 마진율 추정 상승/개선
-- 대표 링크: https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355616
-
-### 4. 한샘 (009240/매수)
-- 증권사: 미래에셋증권
-- 변화 유형: 이익 추정 상향/증가, 이익 추정 하향/감소
-- 대표 링크: https://securities.miraeasset.com/bbs/download/2149133.pdf?attachmentId=2149133
-
-### 5. 피델리티 - 투자전략:2027년 일본 주식시장 전망
+### 2. 피델리티 - 투자전략:2027년 일본 주식시장 전망
 - 증권사: 한국투자증권
 - 변화 유형: 이익 추정 상향/증가
 - 비교 기준일: 2026-12-01
 - 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162488
 
-### 6. 보험; 해약환급금준비금 제도 개선 기대감 고조
-- 증권사: 신한투자증권
-- 변화 유형: 이익 추정 상향/증가
-- 대표 링크: https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355609
-
-### 7. 스티펠 - 온투 이노베이션(ONTO USA):Investor Day 후기: 실행력과 기회에 주목
+### 3. 스티펠 - 카맥스(KMX USA):GEAR 전략 성과 가시화, 지속성이 관건…목표주가 상향
 - 증권사: 한국투자증권
-- 변화 유형: 이익 추정 상향/증가
+- 변화 유형: 이익 추정 상향/증가, 이익 추정 하향/감소
 - 비교 기준일: 2026-12-07
-- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162484
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162495
 
-### 8. 스티펠 - 소프트웨어:산업 동향: PANW, ORCL, FTNT, ACN, INTA,TENB
+### 4. 스티펠 - 마이크론 테크놀로지(MU USA):[Review] eSSD로 소비자용 NAND 부진 방어, 28년까지 공급 부족
 - 증권사: 한국투자증권
-- 변화 유형: 이익 추정 상향/증가
+- 변화 유형: 이익 추정 상향/증가, 이익 추정 하향/감소
 - 비교 기준일: 2026-12-07
-- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162486
-
-### 9. 신한 운송 Weekly T.M.I; 택배 운임 정상화와 새벽배송 규제 논의
-- 증권사: 신한투자증권
-- 변화 유형: 마진율 추정 하락/악화, 마진율 추정 상승/개선
-- 대표 링크: https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355608
-
-### 10. 마켓레이더 - 외국인 이탈 지속, 20일선은 지지 (12월 18일)
-- 증권사: 신한투자증권
-- 변화 유형: 이익 추정 하향/감소
-- 대표 링크: https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355617
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162497
 
 ## 카테고리 랭킹
 
 ### 종목 랭킹
-- 1. 스티펠 - 헤이코(HEI USA):단기보다 장기 투자자에게 반가운 F4Q 실적 | 한국투자증권 | 우선순위 13.00
-- 2. 티앤이코리아; 연료전지와 함께 개화할 2027년 | 신한투자증권 | 우선순위 11.56
-- 3. 스티펠 - 온투 이노베이션(ONTO USA):Investor Day 후기: 실행력과 기회에 주목 | 한국투자증권 | 우선순위 6.90
-- 4. 스티펠 - 힌지 헬스(HNGE USA):수면 솔루션 추가로 성장 기회 확대 | 한국투자증권 | 우선순위 5.10
+- 1. 스티펠 - 마이크론 테크놀로지(MU USA):[Review] eSSD로 소비자용 NAND 부진 방어, 28년까지 공급 부족 | 한국투자증권 | 우선순위 8.00
+- 2. 스티펠 - 카맥스(KMX USA):GEAR 전략 성과 가시화, 지속성이 관건…목표주가 상향 | 한국투자증권 | 우선순위 8.00
+- 3. 국태해통증권 - 삼일중공업(600031 CHN):성장성과 밸류에이션 매력 갖춘 건설기계 대표 기업, 사업 전반 경쟁력 | 한국투자증권 | 우선순위 7.25
+- 4. 스티펠 - 메타 플랫폼스(페이스북)(META USA):뮤즈 관심사 연동 기능, 광고 수익화의 길을 열다 | 한국투자증권 | 우선순위 5.10
 
 ### 산업 랭킹
-- 1. 신한 운송 Weekly T.M.I; 택배 운임 정상화와 새벽배송 규제 논의 | 신한투자증권 | 우선순위 15.28
-- 2. 피델리티 - 투자전략:2027년 중국 주식시장 전망: 소비재 | 한국투자증권 | 우선순위 12.10
-- 3. Weekly Flow Monitor | 미래에셋증권 | 우선순위 11.80
-- 4. 유틸리티/신재생 Weekly Power Up(12월 3주차); BAAJA, 선형발전기 | 신한투자증권 | 우선순위 9.21
-- 5. 이슈&ETF | 미래에셋증권 | 우선순위 8.50
+- 1. 피델리티 - 투자전략:2027년 중국 주식시장 전망: 소비재 | 한국투자증권 | 우선순위 12.10
+- 2. 피델리티 - 투자전략:2027년 주식시장 성과를 좌우할 실적, 현금흐름, 주가 | 한국투자증권 | 우선순위 8.15
+- 3. 피델리티 - 투자전략:2027년 미달러 채권 전망: 축소되고 있는 성장 동력 | 한국투자증권 | 우선순위 5.95
+- 4. 스티펠 - 소비재/유통:엘니뇨 겨울과 그다음 봄 투자 전략: TSCO, ORLY, CASY | 한국투자증권 | 우선순위 4.60
+- 5. 국태해통증권 - 전자부품:AI 수요에 출하량-가격 동반 상승, 타이트한 수급과 제품 국산화 수혜 기대 | 한국투자증권 | 우선순위 4.35
 
 ### 매크로 랭킹
-- 1. 마켓레이더 - 외국인 이탈 지속, 20일선은 지지 (12월 18일) | 신한투자증권 | 우선순위 13.41
-- 2. 피델리티 - 투자전략:2027년 일본 주식시장 전망 | 한국투자증권 | 우선순위 9.50
-- 3. 피델리티 - 투자전략:2027년 아시아 HY 채권 전망: 격차가 확대되는 시장에서 기회 발굴하기 | 한국투자증권 | 우선순위 5.05
-- 4. 글로벌 마켓 브리핑(12월 21일) | 미래에셋증권 | 우선순위 3.20
-- 5. 마켓 뷰(12월 21일) | 미래에셋증권 | 우선순위 3.20
-
-### 전략 랭킹
-- 1. 한샘 (009240/매수) | 미래에셋증권 | 우선순위 11.35
+- 1. 피델리티 - 투자전략:2027년 일본 주식시장 전망 | 한국투자증권 | 우선순위 9.50
+- 2. 피델리티 - 투자전략:2027년 아시아 HY 채권 전망: 격차가 확대되는 시장에서 기회 발굴하기 | 한국투자증권 | 우선순위 5.05
+- 3. 피델리티 - 투자전략:채권시장 전망: 매력적인 캐리가 제공하는 기다림의 여유 | 한국투자증권 | 우선순위 5.05
 
 ## 우선 검토 후보
-### 1. [종목분석] 스티펠 - 헤이코(HEI USA):단기보다 장기 투자자에게 반가운 F4Q 실적
-- 증권사: 한국투자증권
-- 발행일: 2026-12-21
-- 우선순위 점수: 13.00
-- 선정 근거: 종목분석 카테고리, 공식 소스, 관심 섹터/키워드(방산, 항공), 이익 추정 상향/증가, 마진율 추정 상승/개선
-- 요약 엔진: rule
-- 관심 필터 일치: 종목 없음 / 키워드 방산, 항공
-- 요약: 헤이코(HEICO)의 F4Q 실적은 민항기 애프터마켓 성장률이 정상화되는 가운데서도 매력적인 장기 누적 성장세를 지속할 수 있다는 우리의 견해를 뒷받침한다. 방산 중심의 전자기술그룹(ETG) 실적 호조, 우호적인 제품 믹스 및 풍부한 인수 파이프라인이 향후 성장을 견인할 전망이다. ETG의 25% 유기적 성장률과 29.6%의 영업이익률이 분기 실적의 기대치 상회를 견인했다.
-- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162485
-
-### 2. [산업분석] 피델리티 - 투자전략:2027년 중국 주식시장 전망: 소비재
+### 1. [산업분석] 피델리티 - 투자전략:2027년 중국 주식시장 전망: 소비재
 - 증권사: 한국투자증권
 - 발행일: 2026-12-21
 - 우선순위 점수: 12.10
@@ -134,62 +96,27 @@
 - 요약: l 2027년 일부 기회에 대한 건설적인 견해: 중국 주식시장 전반에서 밸류에이션과 실적이 큰 격차를 보이고 있어 매력적인 기회가 나타나고 있습니다. 경제 회복이 여전히 고르지 않지만, 산업 역학 개선세와 혁신 및 우수한 경쟁력이 전반적인 회복세가 나타나지 않는 경우에도 개별 기업 실적에 힘을 실을 수 있습니다. l 경쟁력 있는 기회를 제공하는 소비재 및 인터넷 기업: 유제품, 돼지고기, 소매 약품의 공급이 개선되며 가격 및 수익성에 힘이 실릴 수 있습니다.
 - 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162489
 
-### 3. [종목분석] 티앤이코리아; 연료전지와 함께 개화할 2027년
-- 증권사: 신한투자증권
+### 2. [종목분석] 스티펠 - 카맥스(KMX USA):GEAR 전략 성과 가시화, 지속성이 관건…목표주가 상향
+- 증권사: 한국투자증권
 - 발행일: 2026-12-21
-- 우선순위 점수: 11.56
-- 선정 근거: 종목분석 카테고리, 공식 소스, 투자의견 포함, 실적/마진 추정치 포함, 이익 추정 상향/증가
+- 우선순위 점수: 8.00
+- 선정 근거: 종목분석 카테고리, 공식 소스, 이익 추정 상향/증가, 이익 추정 하향/감소, 우선 추적 증권사
 - 요약 엔진: rule
 - 관심 필터 일치: 없음
-- 요약: 신한생각: 수처리 설비에서 온사이트 발전원으로 연료전지 고객 증산에 더해질 세트 납품 효과 Valuation & Risk: 가파른 이익 성장이 뒷받침할 밸류에이션
-- 대표 링크: https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355616
-- 상세 페이지: https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicompanyanalyst&messageId=945178
+- 요약: 업계 중고차 판매량이 약 1% 감소한 가운데 기존점 판매량은 13.5%, 조정 EPS는 46% 증가했다. 차량 상품화 비용 및 판관비 절감을 통한 가격 경쟁력 강화, 미국 연방거래위원회(FTC)의 공정 가격 규제 집행, 재고 확대 등이 주효했다. 판관비는 예상보다 낮았으며, 보증 연장 상품(EPP) 이익도 신상품 출시와 가입률 상승에 힘입어 기대치를 상회했다.
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162495
 
-### 4. [산업분석] 신한 운송 Weekly T.M.I; 택배 운임 정상화와 새벽배송 규제 논의
-- 증권사: 신한투자증권
+### 3. [종목분석] 국태해통증권 - 삼일중공업(600031 CHN):성장성과 밸류에이션 매력 갖춘 건설기계 대표 기업, 사업 전반 경쟁력
+- 증권사: 한국투자증권
 - 발행일: 2026-12-21
-- 우선순위 점수: 15.28
-- 선정 근거: 산업분석 카테고리, 공식 소스, 관심 종목(대한항공), 관심 섹터/키워드(항공), 마진율 추정 상승/개선
+- 우선순위 점수: 7.25
+- 선정 근거: 종목분석 카테고리, 공식 소스, 관심 섹터/키워드(건설), 우선 추적 증권사
 - 요약 엔진: rule
-- 관심 필터 일치: 종목 대한항공 / 키워드 항공
-- 요약: Trend Comment: 택배 운임 정상화와 새벽배송 규제 논의 Market Review: 주춤한 외국인 매수세에도 기관 수급 유입 Trend Comment: 택배 운임 정상화와 새벽배송 규제 논의
-- 대표 링크: https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355608
-- 상세 페이지: https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=giindustry&messageId=945164
+- 관심 필터 일치: 종목 없음 / 키워드 건설
+- 요약: 회사의 경영 효율성 개선세가 지속되는 가운데 영업활동현금흐름은 사상 최고치를 기록했다. 향후 업종 내 수요 회복이 확인되고 글로벌 경쟁력이 입증되면서 밸류에이션 리레이팅이 가능할 것으로 전망한다.
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162491
 
-### 5. [투자정보] 한샘 (009240/매수)
-- 증권사: 미래에셋증권
-- 발행일: 2026-12-21
-- 우선순위 점수: 11.35
-- 선정 근거: 투자정보 카테고리, 공식 소스, 관심 종목(미래에셋증권), 이익 추정 상향/증가, 이익 추정 하향/감소
-- 요약 엔진: rule
-- 관심 필터 일치: 종목 미래에셋증권 / 키워드 없음
-- 요약: 관련종목 주가 급등 배경, 예상 시나리오 분석 한샘의 주가 급등 배경, 계획을 크게 상회하는 주주환원 시행 중
-- 대표 링크: https://securities.miraeasset.com/bbs/download/2149133.pdf?attachmentId=2149133
-- 상세 페이지: https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2345072&messageNumber=2541&categoryId=1521
-
-### 6. [시황정보] 마켓레이더 - 외국인 이탈 지속, 20일선은 지지 (12월 18일)
-- 증권사: 신한투자증권
-- 발행일: 2026-12-21
-- 우선순위 점수: 13.41
-- 선정 근거: 시황정보 카테고리, 공식 소스, 관심 종목(삼성전자), 관심 섹터/키워드(반도체, 원자력, 로봇), 이익 추정 하향/감소
-- 요약 엔진: rule
-- 관심 필터 일치: 종목 삼성전자 / 키워드 반도체, 원자력, 로봇
-- 요약: KOSPI는 0.4% 상승한 5,169.4p. Micron 여파 선반영에도 수급 불안에 반도체 상승 제약되며 강보합 KOSDAQ은 1.4% 상승한 757.4p.
-- 대표 링크: https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355617
-- 상세 페이지: https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=945181
-
-### 7. [산업분석] Weekly Flow Monitor
-- 증권사: 미래에셋증권
-- 발행일: 2026-12-21
-- 우선순위 점수: 11.80
-- 선정 근거: 산업분석 카테고리, 공식 소스, 관심 종목(삼성전자, SK하이닉스), 관심 섹터/키워드(반도체), 우선 추적 증권사
-- 요약 엔진: rule
-- 관심 필터 일치: 종목 삼성전자, SK하이닉스 / 키워드 반도체
-- 요약: [현물 매매 동향] (시장) 5거래일 기준 외국인 순매도 지속(-5.5조), 코스피에서 -5.4조 순매도. 기관은 2.6조 순매수 전환, 개인은 2,327억 순매수
-- 대표 링크: https://securities.miraeasset.com/bbs/download/2149131.pdf?attachmentId=2149131
-- 상세 페이지: https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2345065&messageNumber=2540&categoryId=1521
-
-### 8. [시황정보] 피델리티 - 투자전략:2027년 일본 주식시장 전망
+### 4. [시황정보] 피델리티 - 투자전략:2027년 일본 주식시장 전망
 - 증권사: 한국투자증권
 - 발행일: 2026-12-21
 - 우선순위 점수: 9.50
@@ -199,67 +126,97 @@
 - 요약: l 일본 주식시장은 실적 성장, 기업 자본 효율성 개선, 지속적인 지배구조 개혁으로 힘이 실리고 있습니다. 최근 조정장 이후, 밸류에이션이 다소 회복될 수 있습니다. 하지만, 투자자들이 실적 기대치를 보다 면밀히 검토하고 있어 종목 선정 전략의 중요성이 보다 강조되고 있습니다.
 - 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162488
 
-### 9. [산업분석] 유틸리티/신재생 Weekly Power Up(12월 3주차); BAAJA, 선형발전기
-- 증권사: 신한투자증권
-- 발행일: 2026-12-21
-- 우선순위 점수: 9.21
-- 선정 근거: 산업분석 카테고리, 공식 소스, 관심 섹터/키워드(건설), 우선 추적 증권사, 핵심 키워드(weekly)
-- 요약 엔진: rule
-- 관심 필터 일치: 종목 없음 / 키워드 건설
-- 요약: [분산발전] 선형발전기, 새로운 데이터센터 주전원 후보 [종목 코멘트] 티앤이코리아, 두산에너빌리티, 한국전력 12월 3일 제정된 BAAJA의 데이터센터 비용 부담 원칙이 발전사업 심사에 반영되기 시작.
-- 대표 링크: https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355607
-- 상세 페이지: https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=giindustry&messageId=945163
-
-### 10. [산업분석] 이슈&ETF
-- 증권사: 미래에셋증권
-- 발행일: 2026-12-21
-- 우선순위 점수: 8.50
-- 선정 근거: 산업분석 카테고리, 공식 소스, 관심 종목(삼성전자), 우선 추적 증권사, 핵심 키워드(etf)
-- 요약 엔진: rule
-- 관심 필터 일치: 종목 삼성전자 / 키워드 없음
-- 요약: 한국 주식형 ETF 편출입 Weekly (12.14~12.18) (산업) 코스피 화장품 순편입 1위(11건). 순편출 상위는 코스피 보험(-10건, 직전 주 순편입 10건), 코스닥 건강관리(-7건)
-- 대표 링크: https://securities.miraeasset.com/bbs/download/2149130.pdf?attachmentId=2149130
-- 상세 페이지: https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2345064&messageNumber=2539&categoryId=1521
-
-### 11. [산업분석] 보험; 해약환급금준비금 제도 개선 기대감 고조
-- 증권사: 신한투자증권
-- 발행일: 2026-12-21
-- 우선순위 점수: 8.42
-- 선정 근거: 산업분석 카테고리, 공식 소스, 이익 추정 상향/증가, 우선 추적 증권사
-- 요약 엔진: rule
-- 관심 필터 일치: 없음
-- 요약: 음의 시가부채 0 처리 및 변액보험 산정 대상 제외 논의 중 IFRS17 도입 이후 신계약분부터 적용 시 현대해상 배당 재개 가능 기대 해약환급금준비금 제도 개선 기대감에 일부 보험사 주가 급등.
-- 대표 링크: https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355609
-- 상세 페이지: https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=giindustry&messageId=945165
-
-### 12. [종목분석] 스티펠 - 온투 이노베이션(ONTO USA):Investor Day 후기: 실행력과 기회에 주목
+### 5. [종목분석] 스티펠 - 마이크론 테크놀로지(MU USA):[Review] eSSD로 소비자용 NAND 부진 방어, 28년까지 공급 부족
 - 증권사: 한국투자증권
 - 발행일: 2026-12-21
-- 우선순위 점수: 6.90
-- 선정 근거: 종목분석 카테고리, 공식 소스, 이익 추정 상향/증가, 우선 추적 증권사
+- 우선순위 점수: 8.00
+- 선정 근거: 종목분석 카테고리, 공식 소스, 이익 추정 상향/증가, 이익 추정 하향/감소, 우선 추적 증권사
 - 요약 엔진: rule
 - 관심 필터 일치: 없음
-- 요약: ONTO의 투자자 설명회에서 고위 경영진은 기존 제품 영역에서의 유효시장(SAM) 확대 전망 및 주요 동력, 신규 제품 출시 사이클 개선, 그리고 더욱 유연하고 확장 가능한 제조 운영 체계에 대해 발표했다. 경영진은 새로운 중기 목표 재무 모델을 제시하며 행사를 마무리했다. 다만 기존에 예상했던 내용에 더해 새로운 시나리오가 추가됐다.
-- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162484
+- 요약: FY2027년 1분기(11월) 매출액과 EPS는 각각 636억 달러, 39.93달러로 당사 추정치와 컨센서스, 가이던스 상단을 모두 상회했다. FY2분기(2월) 가이던스 중간값은 각각 680억 달러, 43.50달러로 컨센서스를 소폭 상회했으나 당사 추정치를 소폭 하회했다. 시장의 실질적인 매출 기대치는 1분기 640억달러, 2분기 680억~700억달러 수준이었던 것으로 추정한다.
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162497
+
+### 6. [산업분석] 피델리티 - 투자전략:2027년 주식시장 성과를 좌우할 실적, 현금흐름, 주가
+- 증권사: 한국투자증권
+- 발행일: 2026-12-21
+- 우선순위 점수: 8.15
+- 선정 근거: 산업분석 카테고리, 공식 소스, 관심 섹터/키워드(건설), 우선 추적 증권사, 핵심 키워드(실적, 투자전략)
+- 요약 엔진: rule
+- 관심 필터 일치: 종목 없음 / 키워드 건설
+- 요약: 11월에는 10월에 이어 기술주 조정이 이어졌지만 AI 생태계 전반의 차별화는 심화됐습니다. 상당한 거시경제 불확실성에도 2027년 주식에 대한 건설적인 전망을 유지합니다. 실적과 함께 현금흐름, 주가가 핵심이며 지속적인 검증이 필요합니다.
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162501
+
+### 7. [산업분석] 피델리티 - 투자전략:2027년 미달러 채권 전망: 축소되고 있는 성장 동력
+- 증권사: 한국투자증권
+- 발행일: 2026-12-21
+- 우선순위 점수: 5.95
+- 선정 근거: 산업분석 카테고리, 공식 소스, 우선 추적 증권사, 핵심 키워드(전망, 투자전략)
+- 요약 엔진: rule
+- 관심 필터 일치: 없음
+- 요약: l 미국 소비 전망이 2027년 금융시장을 좌우하는 핵심 요인이 될 것으로 보입니다. 장기간 견조한 흐름을 이어온 소비 지출 둔화의 초기 움직임이 확대되고 있습니다. l 미국 듀레이션을 계속해서 긍정적으로 평가합니다.
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162490
+
+### 8. [종목분석] 스티펠 - 메타 플랫폼스(페이스북)(META USA):뮤즈 관심사 연동 기능, 광고 수익화의 길을 열다
+- 증권사: 한국투자증권
+- 발행일: 2026-12-21
+- 우선순위 점수: 5.10
+- 선정 근거: 종목분석 카테고리, 공식 소스, 우선 추적 증권사
+- 요약 엔진: rule
+- 관심 필터 일치: 없음
+- 요약: 메타는 금요일 저녁 뮤즈(Muse)의 일부 데이터를 인스타그램, 페이스북 등 자사 여타 앱과 공유할 계획이라고 발표했다. 이는 뮤즈 데이터를 메타의 광고 시스템과 공유하지 않겠다는 초기 방침에서 선회한 것이다. 우리는 이번 조치가 메타의 전체 앱에서 광고 타겟팅의 정확도를 높이고, 나아가 광고 수익화 역량을 강화할 수 있다는 점에서 매우 중요하다고 판단한다.
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162496
+
+### 9. [시황정보] 피델리티 - 투자전략:2027년 아시아 HY 채권 전망: 격차가 확대되는 시장에서 기회 발굴하기
+- 증권사: 한국투자증권
+- 발행일: 2026-12-21
+- 우선순위 점수: 5.05
+- 선정 근거: 시황정보 카테고리, 공식 소스, 우선 추적 증권사, 핵심 키워드(전망, 투자전략)
+- 요약 엔진: rule
+- 관심 필터 일치: 없음
+- 요약: l 제한적인 듀레이션 리스크로 매력적인 인컴 추구: 이미 높은 수준의 수익률과 상대적으로 짧은 듀레이션은 금리 불확실성이 장기화하는 환경에서 아시아 하이일드에 힘을 싣고 있으며 2027년에는 인컴이 성과를 견인하는 주요 동인이 될 것으로 예상됩니다. l 보다 다각화된 시장: 신용등급 개선, 매우 낮은 수준의 부도율, 일부 아시아 국가의 우수한 펀더멘털이 자산군의 보다 탄력적인 기반이 되고 있습니다. l 캐리 이외의 선별적인 기회: 프런티어 국채, 인도네시아 및 중국 부동산에서 선별적인 기회가 예상되며, 밸류에이션과 신용등급에 대한 원칙을 유지합니다.
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162487
+
+### 10. [시황정보] 피델리티 - 투자전략:채권시장 전망: 매력적인 캐리가 제공하는 기다림의 여유
+- 증권사: 한국투자증권
+- 발행일: 2026-12-21
+- 우선순위 점수: 5.05
+- 선정 근거: 시황정보 카테고리, 공식 소스, 우선 추적 증권사, 핵심 키워드(전망, 투자전략)
+- 요약 엔진: rule
+- 관심 필터 일치: 없음
+- 요약: 11월에는 영국과 호주 국채를 선호하며 듀레이션 롱 비중을 확대했고, 금리 상승에 따라 미국과 뉴질랜드 금리에도 소규모 비중을 추가했습니다. 미국 인플레이션 비중을 확대하고 유로 듀레이션을 숏에서 롱으로 전환했습니다. 매력적인 인컴, 탄력적인 크레딧 펀더멘털, 연말 회복 가능성을 반영해 미국 하이일드는 중립으로 전환했습니다.
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162500
+
+### 11. [산업분석] 스티펠 - 소비재/유통:엘니뇨 겨울과 그다음 봄 투자 전략: TSCO, ORLY, CASY
+- 증권사: 한국투자증권
+- 발행일: 2026-12-21
+- 우선순위 점수: 4.60
+- 선정 근거: 산업분석 카테고리, 공식 소스, 우선 추적 증권사
+- 요약 엔진: rule
+- 관심 필터 일치: 없음
+- 요약: 미국 해양대기청(NOAA)의 주간 관측 기록상 가장 강력한 엘니뇨가 이미 소매업체들의 매장 방문객 수에 긍정적·부정적 영향을 미치고 있다. 본 보고서에서는 목요일 NOAA의 기후 전망 발표와 향후 봄철 판매 시즌에 대비한 커버리지 종목별 투자 전략을 제시한다. 12월 초 니뇨 3.4(Nino 3.4) 해역의 해수면 온도 편차는 +3.6°C로 2015~2016년 고점인 +3°C를 넘어섰으며, 당사 커버리지 업체들의 매장 소재 지역 난방도일(heating degree days)은 평년 대비 26% 낮은 수준이다.
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162498
+
+### 12. [산업분석] 국태해통증권 - 전자부품:AI 수요에 출하량-가격 동반 상승, 타이트한 수급과 제품 국산화 수혜 기대
+- 증권사: 한국투자증권
+- 발행일: 2026-12-21
+- 우선순위 점수: 4.35
+- 선정 근거: 산업분석 카테고리, 공식 소스, 우선 추적 증권사
+- 요약 엔진: rule
+- 관심 필터 일치: 없음
+- 요약: 중국 IC 패키지기판 업체들은 BT 기판 시장점유율 확대와 ABF 기판 국산화를 기반으로 성장할 것으로 기대된다.
+- 대표 링크: https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162492
 
 ## 전체 수집 결과
 
-- [산업분석] 신한 운송 Weekly T.M.I; 택배 운임 정상화와 새벽배송 규제 논의 | 신한투자증권 | 2026-12-21 | 우선순위 15.28 | https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355608
-- [시황정보] 마켓레이더 - 외국인 이탈 지속, 20일선은 지지 (12월 18일) | 신한투자증권 | 2026-12-21 | 우선순위 13.41 | https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355617
-- [종목분석] 스티펠 - 헤이코(HEI USA):단기보다 장기 투자자에게 반가운 F4Q 실적 | 한국투자증권 | 2026-12-21 | 우선순위 13.00 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162485
 - [산업분석] 피델리티 - 투자전략:2027년 중국 주식시장 전망: 소비재 | 한국투자증권 | 2026-12-21 | 우선순위 12.10 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162489
-- [산업분석] Weekly Flow Monitor | 미래에셋증권 | 2026-12-21 | 우선순위 11.80 | https://securities.miraeasset.com/bbs/download/2149131.pdf?attachmentId=2149131
-- [종목분석] 티앤이코리아; 연료전지와 함께 개화할 2027년 | 신한투자증권 | 2026-12-21 | 우선순위 11.56 | https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355616
-- [투자정보] 한샘 (009240/매수) | 미래에셋증권 | 2026-12-21 | 우선순위 11.35 | https://securities.miraeasset.com/bbs/download/2149133.pdf?attachmentId=2149133
 - [시황정보] 피델리티 - 투자전략:2027년 일본 주식시장 전망 | 한국투자증권 | 2026-12-21 | 우선순위 9.50 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162488
-- [산업분석] 유틸리티/신재생 Weekly Power Up(12월 3주차); BAAJA, 선형발전기 | 신한투자증권 | 2026-12-21 | 우선순위 9.21 | https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355607
-- [산업분석] 이슈&ETF | 미래에셋증권 | 2026-12-21 | 우선순위 8.50 | https://securities.miraeasset.com/bbs/download/2149130.pdf?attachmentId=2149130
-- [산업분석] 보험; 해약환급금준비금 제도 개선 기대감 고조 | 신한투자증권 | 2026-12-21 | 우선순위 8.42 | https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355609
-- [산업분석] 신한 플랫폼팀 WEEKLY: 돈이 되는 오지랖 (12월 3주차) | 신한투자증권 | 2026-12-21 | 우선순위 6.98 | https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355614
-- [종목분석] 스티펠 - 온투 이노베이션(ONTO USA):Investor Day 후기: 실행력과 기회에 주목 | 한국투자증권 | 2026-12-21 | 우선순위 6.90 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162484
-- [산업분석] 스티펠 - 소프트웨어:산업 동향: PANW, ORCL, FTNT, ACN, INTA,TENB | 한국투자증권 | 2026-12-21 | 우선순위 6.15 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162486
+- [산업분석] 피델리티 - 투자전략:2027년 주식시장 성과를 좌우할 실적, 현금흐름, 주가 | 한국투자증권 | 2026-12-21 | 우선순위 8.15 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162501
+- [종목분석] 스티펠 - 마이크론 테크놀로지(MU USA):[Review] eSSD로 소비자용 NAND 부진 방어, 28년까지 공급 부족 | 한국투자증권 | 2026-12-21 | 우선순위 8.00 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162497
+- [종목분석] 스티펠 - 카맥스(KMX USA):GEAR 전략 성과 가시화, 지속성이 관건…목표주가 상향 | 한국투자증권 | 2026-12-21 | 우선순위 8.00 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162495
+- [종목분석] 국태해통증권 - 삼일중공업(600031 CHN):성장성과 밸류에이션 매력 갖춘 건설기계 대표 기업, 사업 전반 경쟁력 | 한국투자증권 | 2026-12-21 | 우선순위 7.25 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162491
 - [산업분석] 피델리티 - 투자전략:2027년 미달러 채권 전망: 축소되고 있는 성장 동력 | 한국투자증권 | 2026-12-21 | 우선순위 5.95 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162490
-- [종목분석] 스티펠 - 힌지 헬스(HNGE USA):수면 솔루션 추가로 성장 기회 확대 | 한국투자증권 | 2026-12-21 | 우선순위 5.10 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162483
+- [종목분석] 스티펠 - 메타 플랫폼스(페이스북)(META USA):뮤즈 관심사 연동 기능, 광고 수익화의 길을 열다 | 한국투자증권 | 2026-12-21 | 우선순위 5.10 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162496
 - [시황정보] 피델리티 - 투자전략:2027년 아시아 HY 채권 전망: 격차가 확대되는 시장에서 기회 발굴하기 | 한국투자증권 | 2026-12-21 | 우선순위 5.05 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162487
-- [시황정보] 글로벌 마켓 브리핑(12월 21일) | 미래에셋증권 | 2026-12-21 | 우선순위 3.20 | https://securities.miraeasset.com/bbs/download/2149129.pdf?attachmentId=2149129
-- [시황정보] 마켓 뷰(12월 21일) | 미래에셋증권 | 2026-12-21 | 우선순위 3.20 | https://securities.miraeasset.com/bbs/download/2149134.pdf?attachmentId=2149134
+- [시황정보] 피델리티 - 투자전략:채권시장 전망: 매력적인 캐리가 제공하는 기다림의 여유 | 한국투자증권 | 2026-12-21 | 우선순위 5.05 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162500
+- [산업분석] 스티펠 - 소비재/유통:엘니뇨 겨울과 그다음 봄 투자 전략: TSCO, ORLY, CASY | 한국투자증권 | 2026-12-21 | 우선순위 4.60 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162498
+- [산업분석] 국태해통증권 - 전자부품:AI 수요에 출하량-가격 동반 상승, 타이트한 수급과 제품 국산화 수혜 기대 | 한국투자증권 | 2026-12-21 | 우선순위 4.35 | https://securities.koreainvestment.com/main/research/research/StrategyDetail.jsp?jkGubun=6&id=162492
