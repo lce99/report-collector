@@ -1,7 +1,7 @@
 # 2026-12-25 증권사 리포트 데일리
 
 - 요청 기준일: 2026-12-25
-- 생성 시각: 2026-12-25T14:18:42+09:00
+- 생성 시각: 2026-12-25T23:21:10+09:00
 - 대시보드: https://lce99.github.io/report-collector/?date=2026-12-25
 - 수집 건수: 0건
 - PDF 텍스트 보강: 0건
@@ -20,10 +20,10 @@
 
 ## 수집 소스 상태
 
-- 네이버 금융 리서치: 무출력, 0건, 9.14초 - 정상 종료됐지만 해당 날짜 리포트가 없습니다.
-- 미래에셋증권 공식: 실패, 0건, 63.40초 - URLError: <urlopen error timed out>
-- 한국투자증권 공식: 실패, 0건, 63.30초 - URLError: <urlopen error timed out>
-- 신한투자증권 공식: 실패, 0건, 1.63초 - JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+- 네이버 금융 리서치: 무출력, 0건, 9.08초 - 정상 종료됐지만 해당 날짜 리포트가 없습니다.
+- 미래에셋증권 공식: 실패, 0건, 63.34초 - URLError: <urlopen error timed out>
+- 한국투자증권 공식: 실패, 0건, 63.21초 - URLError: <urlopen error timed out>
+- 신한투자증권 공식: 실패, 0건, 1.59초 - JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 
 ## 관심 필터
 - 관심 종목: 삼성전자, SK하이닉스, 미래에셋증권, 대한항공, 삼성에스디에스, 이노스페이스
