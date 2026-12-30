@@ -1,19 +1,19 @@
 {
   "date": "2026-12-30",
   "requested_date": "2026-12-30",
-  "generated_at": "2026-12-30T14:35:29+09:00",
+  "generated_at": "2026-12-30T23:41:10+09:00",
   "collection_note": "",
   "dashboard_url": "https://lce99.github.io/report-collector/?date=2026-12-30",
-  "editorial_note": "이익 추정 상향 4건, 마진 개선 2건이 감지됐습니다. 오늘은 종목분석 리포트가 4건으로 가장 많았습니다. 신한투자증권, 미래에셋증권 발간 비중이 높았고, 우선 확인할 만한 핵심 리포트는 삼성전자; 약세 시나리오를 선반영한 주가, 풍산; 구리 가격과 환율이 동시에 부담인 4분기, SK하이닉스; 다시 한 번 언급될 Sold-out입니다.",
+  "editorial_note": "이익 추정 상향 5건, 마진 개선 3건이 감지됐습니다. 오늘은 종목분석 리포트가 4건으로 가장 많았습니다. 신한투자증권 발간 비중이 높았고, 우선 확인할 만한 핵심 리포트는 삼성전자; 약세 시나리오를 선반영한 주가, 풍산; 구리 가격과 환율이 동시에 부담인 4분기, 국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)입니다.",
   "keywords": [
-    "마켓",
     "삼성전자",
     "약세",
     "시나리오를",
     "선반영한",
     "주가",
     "풍산",
-    "구리"
+    "구리",
+    "가격과"
   ],
   "priority_filters": {
     "enabled": true,
@@ -35,24 +35,24 @@
       "항공"
     ],
     "priority_only": false,
-    "matched_reports": 5,
-    "matched_must_read": 5
+    "matched_reports": 6,
+    "matched_must_read": 6
   },
   "stats": {
-    "total_reports": 8,
-    "priority_match_reports": 5,
+    "total_reports": 7,
+    "priority_match_reports": 6,
     "pdf_text_reports": 0,
     "estimate_metric_reports": 4,
-    "estimate_signal_reports": 4,
-    "earnings_estimate_up": 4,
+    "estimate_signal_reports": 5,
+    "earnings_estimate_up": 5,
     "earnings_estimate_down": 3,
-    "margin_estimate_up": 2,
+    "margin_estimate_up": 3,
     "margin_estimate_down": 1,
     "estimate_revision_up": 0,
     "estimate_revision_down": 0,
     "llm_summary_reports": 0,
     "llm_investment_memo_reports": 0,
-    "changed_reports": 4,
+    "changed_reports": 5,
     "collector_health": [
       {
         "source": "naver_research",
@@ -60,17 +60,17 @@
         "collector": "NaverResearchCollector",
         "status": "empty",
         "report_count": 0,
-        "duration_seconds": 9.21,
+        "duration_seconds": 11.49,
         "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
       },
       {
         "source": "mirae_asset_official",
         "label": "미래에셋증권 공식",
         "collector": "MiraeAssetCollector",
-        "status": "ok",
-        "report_count": 2,
-        "duration_seconds": 4.8,
-        "message": ""
+        "status": "failed",
+        "report_count": 0,
+        "duration_seconds": 63.66,
+        "message": "URLError: <urlopen error timed out>"
       },
       {
         "source": "korea_investment_official",
@@ -78,7 +78,7 @@
         "collector": "KoreaInvestmentCollector",
         "status": "failed",
         "report_count": 0,
-        "duration_seconds": 63.58,
+        "duration_seconds": 63.35,
         "message": "URLError: <urlopen error timed out>"
       },
       {
@@ -86,8 +86,8 @@
         "label": "신한투자증권 공식",
         "collector": "ShinhanInvestmentCollector",
         "status": "ok",
-        "report_count": 6,
-        "duration_seconds": 4.4,
+        "report_count": 7,
+        "duration_seconds": 6.19,
         "message": ""
       }
     ],
@@ -95,17 +95,17 @@
       "available": true,
       "active_date": "2026-12-30",
       "attempt_count": 1,
-      "ok_sources": 2,
+      "ok_sources": 1,
       "empty_sources": 1,
-      "failed_sources": 1,
-      "raw_report_count": 8,
-      "deduped_report_count": 8
+      "failed_sources": 2,
+      "raw_report_count": 7,
+      "deduped_report_count": 7
     },
     "collector_health_attempts": [
       {
         "date": "2026-12-30",
-        "raw_report_count": 8,
-        "deduped_report_count": 8,
+        "raw_report_count": 7,
+        "deduped_report_count": 7,
         "collectors": [
           {
             "source": "naver_research",
@@ -113,17 +113,17 @@
             "collector": "NaverResearchCollector",
             "status": "empty",
             "report_count": 0,
-            "duration_seconds": 9.21,
+            "duration_seconds": 11.49,
             "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
           },
           {
             "source": "mirae_asset_official",
             "label": "미래에셋증권 공식",
             "collector": "MiraeAssetCollector",
-            "status": "ok",
-            "report_count": 2,
-            "duration_seconds": 4.8,
-            "message": ""
+            "status": "failed",
+            "report_count": 0,
+            "duration_seconds": 63.66,
+            "message": "URLError: <urlopen error timed out>"
           },
           {
             "source": "korea_investment_official",
@@ -131,7 +131,7 @@
             "collector": "KoreaInvestmentCollector",
             "status": "failed",
             "report_count": 0,
-            "duration_seconds": 63.58,
+            "duration_seconds": 63.35,
             "message": "URLError: <urlopen error timed out>"
           },
           {
@@ -139,14 +139,25 @@
             "label": "신한투자증권 공식",
             "collector": "ShinhanInvestmentCollector",
             "status": "ok",
-            "report_count": 6,
-            "duration_seconds": 4.4,
+            "report_count": 7,
+            "duration_seconds": 6.19,
             "message": ""
           }
         ]
       }
     ],
     "collector_alerts": [
+      {
+        "type": "collector_failed",
+        "severity": "critical",
+        "source": "mirae_asset_official",
+        "label": "미래에셋증권 공식",
+        "title": "미래에셋증권 공식 수집 실패",
+        "message": "URLError: <urlopen error timed out>",
+        "current_count": 0,
+        "average_count": 2.4,
+        "sample_days": 5
+      },
       {
         "type": "collector_failed",
         "severity": "critical",
@@ -161,24 +172,24 @@
     ],
     "collector_alert_summary": {
       "available": true,
-      "total_alerts": 1,
-      "critical_alerts": 1,
+      "total_alerts": 2,
+      "critical_alerts": 2,
       "warning_alerts": 0,
-      "failed_sources": 1,
+      "failed_sources": 2,
       "empty_sources": 0,
       "volume_drop_alerts": 0
     },
     "link_health": {
-      "pdf_preferred": 8,
+      "pdf_preferred": 7,
       "detail_only": 0,
       "missing": 0,
-      "total": 8
+      "total": 7
     },
     "must_read_diversity": {
-      "selected": 8,
-      "unique_subject_or_title": 8,
-      "unique_brokers": 2,
-      "max_broker_count": 6,
+      "selected": 7,
+      "unique_subject_or_title": 7,
+      "unique_brokers": 1,
+      "max_broker_count": 7,
       "max_subject_or_title_count": 1,
       "broker_soft_limit": 3,
       "broker_hard_limit": 5,
@@ -191,7 +202,7 @@
       },
       {
         "label": "시황정보",
-        "count": 3
+        "count": 2
       },
       {
         "label": "경제분석",
@@ -201,29 +212,25 @@
     "brokers": [
       {
         "name": "신한투자증권",
-        "count": 6
-      },
-      {
-        "name": "미래에셋증권",
-        "count": 2
+        "count": 7
       }
     ],
     "keywords": [
-      "마켓",
       "삼성전자",
       "약세",
       "시나리오를",
       "선반영한",
       "주가",
       "풍산",
-      "구리"
+      "구리",
+      "가격과"
     ],
     "selection_performance": {
-      "tracked_selections": 2094,
+      "tracked_selections": 2095,
       "pending_by_horizon": {
-        "1d": 8,
-        "7d": 42,
-        "30d": 262
+        "1d": 9,
+        "7d": 43,
+        "30d": 263
       },
       "completed_by_horizon": {
         "1d": 2086,
@@ -818,7 +825,7 @@
   },
   "change_summary": {
     "available": true,
-    "changed_reports": 4,
+    "changed_reports": 5,
     "target_price_up": 0,
     "target_price_down": 0,
     "opinion_changed": 0,
@@ -826,10 +833,10 @@
     "opinion_down": 0,
     "analyst_changed": 0,
     "coverage_initiated": 0,
-    "estimate_signal_reports": 4,
-    "earnings_estimate_up": 4,
+    "estimate_signal_reports": 5,
+    "earnings_estimate_up": 5,
     "earnings_estimate_down": 3,
-    "margin_estimate_up": 2,
+    "margin_estimate_up": 3,
     "margin_estimate_down": 1,
     "estimate_revision_up": 0,
     "estimate_revision_down": 0
@@ -854,7 +861,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 1927,
+          "views": 2154,
           "analyst": "김형태",
           "target_price": "903,920원",
           "target_price_value": 903920,
@@ -1027,7 +1034,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 4470,
+          "views": 4939,
           "analyst": "김형태",
           "target_price": "145,537원",
           "target_price_value": 145537,
@@ -1212,7 +1219,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 109,
+          "views": 142,
           "analyst": "박광래",
           "target_price": "91,000원",
           "target_price_value": 91000,
@@ -1322,7 +1329,7 @@
           ],
           "estimate_revisions": [],
           "stance": "neutral",
-          "score": 17.44,
+          "score": 17.55,
           "score_reasons": [
             "종목분석 카테고리",
             "공식 소스",
@@ -1343,7 +1350,7 @@
             },
             {
               "label": "조회수",
-              "value": 2.04,
+              "value": 2.15,
               "kind": "boost"
             },
             {
@@ -1456,7 +1463,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 61,
+          "views": 92,
           "analyst": "박현우",
           "target_price": null,
           "target_price_value": null,
@@ -1510,7 +1517,7 @@
           ],
           "estimate_revisions": [],
           "stance": "positive",
-          "score": 13.4,
+          "score": 13.57,
           "score_reasons": [
             "종목분석 카테고리",
             "공식 소스",
@@ -1530,13 +1537,13 @@
               "kind": "boost"
             },
             {
-              "label": "이익 추정 상향",
-              "value": 1.8,
+              "label": "조회수",
+              "value": 1.96,
               "kind": "boost"
             },
             {
-              "label": "조회수",
-              "value": 1.79,
+              "label": "이익 추정 상향",
+              "value": 1.8,
               "kind": "boost"
             },
             {
@@ -1616,6 +1623,148 @@
           "source": "shinhan_investment_official",
           "category": "market",
           "category_label": "시황정보",
+          "report_id": "shinhan-gicomment-945450",
+          "title": "국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)",
+          "display_title": "국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)",
+          "broker": "신한투자증권",
+          "published_date": "2026-12-30",
+          "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=945450",
+          "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355718",
+          "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355718",
+          "primary_url_label": "PDF",
+          "subject": null,
+          "subject_key": null,
+          "ticker": null,
+          "views": 42,
+          "analyst": "강진혁",
+          "target_price": null,
+          "target_price_value": null,
+          "opinion": null,
+          "opinion_normalized": null,
+          "has_pdf_text": false,
+          "content_sources": [
+            "html"
+          ],
+          "excerpt": "변동성 장세 지나 내년 증시 방향성 주목 금일 KOSPI, KOSDAQ 각각 -1.2%, +2.3% 등락했습니다.",
+          "summary": "변동성 장세 지나 내년 증시 방향성 주목 금일 KOSPI, KOSDAQ 각각 -1.2%, +2.3% 등락했습니다. 올해 마지막 거래일 한산한 움직임 가운데 금리 및 AI·반도체 부담에 KOSPI는 횡보하며 수렴을 이어갔습니다.",
+          "summary_engine": "rule",
+          "investment_memo": {},
+          "estimate_metrics": [],
+          "estimate_signal_types": [
+            "earnings_estimate_up",
+            "margin_estimate_up"
+          ],
+          "estimate_reasons": [
+            "이익 추정 상향/증가",
+            "마진율 추정 상승/개선"
+          ],
+          "estimate_revisions": [],
+          "stance": "positive",
+          "score": 15.22,
+          "score_reasons": [
+            "시황정보 카테고리",
+            "공식 소스",
+            "관심 종목(삼성전자)",
+            "관심 섹터/키워드(반도체)",
+            "이익 추정 상향/증가"
+          ],
+          "score_breakdown": [
+            {
+              "label": "관심 종목",
+              "value": 4.0,
+              "kind": "boost"
+            },
+            {
+              "label": "관심 섹터/키워드",
+              "value": 2.4,
+              "kind": "boost"
+            },
+            {
+              "label": "시황정보 카테고리",
+              "value": 1.8,
+              "kind": "boost"
+            },
+            {
+              "label": "이익 추정 상향",
+              "value": 1.8,
+              "kind": "boost"
+            },
+            {
+              "label": "조회수",
+              "value": 1.62,
+              "kind": "boost"
+            },
+            {
+              "label": "마진율 개선",
+              "value": 1.5,
+              "kind": "boost"
+            },
+            {
+              "label": "우선 추적 증권사",
+              "value": 1.1,
+              "kind": "boost"
+            },
+            {
+              "label": "본문 정보량",
+              "value": 0.55,
+              "kind": "boost"
+            },
+            {
+              "label": "소스 가중치",
+              "value": 0.45,
+              "kind": "boost"
+            },
+            {
+              "label": "애널리스트",
+              "value": 0.2,
+              "kind": "boost"
+            },
+            {
+              "label": "제목 패널티: 마감",
+              "value": -0.2,
+              "kind": "penalty"
+            }
+          ],
+          "link_health": {
+            "status": "pdf_preferred",
+            "primary_kind": "pdf",
+            "has_pdf": true,
+            "has_detail": true,
+            "detail_host": "bbs2.shinhansec.com",
+            "pdf_host": "bbs2.shinhansec.com",
+            "note": "PDF 링크를 대표 링크로 사용합니다."
+          },
+          "priority_subject_matches": [
+            "삼성전자"
+          ],
+          "priority_keyword_matches": [
+            "반도체"
+          ],
+          "is_priority_match": true,
+          "previous_report_date": null,
+          "previous_target_price": null,
+          "previous_opinion": null,
+          "previous_analyst": null,
+          "target_price_change": null,
+          "target_price_change_pct": null,
+          "opinion_changed": false,
+          "opinion_change_direction": null,
+          "analyst_changed": false,
+          "coverage_initiated": false,
+          "change_types": [
+            "earnings_estimate_up",
+            "margin_estimate_up"
+          ],
+          "change_reasons": [
+            "이익 추정 상향/증가",
+            "마진율 추정 상승/개선"
+          ],
+          "has_change_signal": true
+        },
+        {
+          "source": "shinhan_investment_official",
+          "category": "market",
+          "category_label": "시황정보",
           "report_id": "shinhan-gicomment-945445",
           "title": "마켓레이더 - 2026년의 마지막, 중단기 이평선 수렴 속 방향성 대기 (12월 30일)",
           "display_title": "마켓레이더 - 2026년의 마지막, 중단기 이평선 수렴 속 방향성 대기 (12월 30일)",
@@ -1628,7 +1777,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 15,
+          "views": 30,
           "analyst": "강진혁",
           "target_price": null,
           "target_price_value": null,
@@ -1647,7 +1796,7 @@
           "estimate_reasons": [],
           "estimate_revisions": [],
           "stance": "neutral",
-          "score": 11.68,
+          "score": 11.98,
           "score_reasons": [
             "시황정보 카테고리",
             "공식 소스",
@@ -1673,7 +1822,7 @@
             },
             {
               "label": "조회수",
-              "value": 1.18,
+              "value": 1.48,
               "kind": "boost"
             },
             {
@@ -1743,7 +1892,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 38,
+          "views": 58,
           "analyst": "하건형",
           "target_price": null,
           "target_price_value": null,
@@ -1762,7 +1911,7 @@
           "estimate_reasons": [],
           "estimate_revisions": [],
           "stance": "neutral",
-          "score": 5.88,
+          "score": 6.06,
           "score_reasons": [
             "경제분석 카테고리",
             "공식 소스",
@@ -1776,7 +1925,7 @@
             },
             {
               "label": "조회수",
-              "value": 1.58,
+              "value": 1.76,
               "kind": "boost"
             },
             {
@@ -1825,180 +1974,6 @@
           "change_types": [],
           "change_reasons": [],
           "has_change_signal": false
-        },
-        {
-          "source": "mirae_asset_official",
-          "category": "market",
-          "category_label": "시황정보",
-          "report_id": "mirae-2345243",
-          "title": "글로벌 마켓 브리핑(12월 30일)",
-          "display_title": "글로벌 마켓 브리핑(12월 30일)",
-          "broker": "미래에셋증권",
-          "published_date": "2026-12-30",
-          "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2345243&messageNumber=2534&categoryId=1521",
-          "pdf_url": "https://securities.miraeasset.com/bbs/download/2149299.pdf?attachmentId=2149299",
-          "primary_url": "https://securities.miraeasset.com/bbs/download/2149299.pdf?attachmentId=2149299",
-          "primary_url_label": "PDF",
-          "subject": null,
-          "subject_key": null,
-          "ticker": null,
-          "views": 0,
-          "analyst": "김주연",
-          "target_price": null,
-          "target_price_value": null,
-          "opinion": null,
-          "opinion_normalized": null,
-          "has_pdf_text": false,
-          "content_sources": [],
-          "excerpt": "글로벌 마켓 브리핑(12월 30일)",
-          "summary": "글로벌 마켓 브리핑(12월 30일)",
-          "summary_engine": "rule",
-          "investment_memo": {},
-          "estimate_metrics": [],
-          "estimate_signal_types": [],
-          "estimate_reasons": [],
-          "estimate_revisions": [],
-          "stance": "neutral",
-          "score": 3.2,
-          "score_reasons": [
-            "시황정보 카테고리",
-            "공식 소스",
-            "우선 추적 증권사"
-          ],
-          "score_breakdown": [
-            {
-              "label": "시황정보 카테고리",
-              "value": 1.8,
-              "kind": "boost"
-            },
-            {
-              "label": "우선 추적 증권사",
-              "value": 0.75,
-              "kind": "boost"
-            },
-            {
-              "label": "소스 가중치",
-              "value": 0.45,
-              "kind": "boost"
-            },
-            {
-              "label": "애널리스트",
-              "value": 0.2,
-              "kind": "boost"
-            }
-          ],
-          "link_health": {
-            "status": "pdf_preferred",
-            "primary_kind": "pdf",
-            "has_pdf": true,
-            "has_detail": true,
-            "detail_host": "securities.miraeasset.com",
-            "pdf_host": "securities.miraeasset.com",
-            "note": "PDF 링크를 대표 링크로 사용합니다."
-          },
-          "priority_subject_matches": [],
-          "priority_keyword_matches": [],
-          "is_priority_match": false,
-          "previous_report_date": null,
-          "previous_target_price": null,
-          "previous_opinion": null,
-          "previous_analyst": null,
-          "target_price_change": null,
-          "target_price_change_pct": null,
-          "opinion_changed": false,
-          "opinion_change_direction": null,
-          "analyst_changed": false,
-          "coverage_initiated": false,
-          "change_types": [],
-          "change_reasons": [],
-          "has_change_signal": false
-        },
-        {
-          "source": "mirae_asset_official",
-          "category": "market",
-          "category_label": "시황정보",
-          "report_id": "mirae-2345253",
-          "title": "마켓 뷰(12월 30일)",
-          "display_title": "마켓 뷰(12월 30일)",
-          "broker": "미래에셋증권",
-          "published_date": "2026-12-30",
-          "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2345253&messageNumber=2535&categoryId=1521",
-          "pdf_url": "https://securities.miraeasset.com/bbs/download/2149301.pdf?attachmentId=2149301",
-          "primary_url": "https://securities.miraeasset.com/bbs/download/2149301.pdf?attachmentId=2149301",
-          "primary_url_label": "PDF",
-          "subject": null,
-          "subject_key": null,
-          "ticker": null,
-          "views": 0,
-          "analyst": "김주연",
-          "target_price": null,
-          "target_price_value": null,
-          "opinion": null,
-          "opinion_normalized": null,
-          "has_pdf_text": false,
-          "content_sources": [],
-          "excerpt": "마켓 뷰(12월 30일)",
-          "summary": "마켓 뷰(12월 30일)",
-          "summary_engine": "rule",
-          "investment_memo": {},
-          "estimate_metrics": [],
-          "estimate_signal_types": [],
-          "estimate_reasons": [],
-          "estimate_revisions": [],
-          "stance": "neutral",
-          "score": 3.2,
-          "score_reasons": [
-            "시황정보 카테고리",
-            "공식 소스",
-            "우선 추적 증권사"
-          ],
-          "score_breakdown": [
-            {
-              "label": "시황정보 카테고리",
-              "value": 1.8,
-              "kind": "boost"
-            },
-            {
-              "label": "우선 추적 증권사",
-              "value": 0.75,
-              "kind": "boost"
-            },
-            {
-              "label": "소스 가중치",
-              "value": 0.45,
-              "kind": "boost"
-            },
-            {
-              "label": "애널리스트",
-              "value": 0.2,
-              "kind": "boost"
-            }
-          ],
-          "link_health": {
-            "status": "pdf_preferred",
-            "primary_kind": "pdf",
-            "has_pdf": true,
-            "has_detail": true,
-            "detail_host": "securities.miraeasset.com",
-            "pdf_host": "securities.miraeasset.com",
-            "note": "PDF 링크를 대표 링크로 사용합니다."
-          },
-          "priority_subject_matches": [],
-          "priority_keyword_matches": [],
-          "is_priority_match": false,
-          "previous_report_date": null,
-          "previous_target_price": null,
-          "previous_opinion": null,
-          "previous_analyst": null,
-          "target_price_change": null,
-          "target_price_change_pct": null,
-          "opinion_changed": false,
-          "opinion_change_direction": null,
-          "analyst_changed": false,
-          "coverage_initiated": false,
-          "change_types": [],
-          "change_reasons": [],
-          "has_change_signal": false
         }
       ]
     }
@@ -2020,7 +1995,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 4470,
+      "views": 4939,
       "analyst": "김형태",
       "target_price": "145,537원",
       "target_price_value": 145537,
@@ -2205,7 +2180,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 109,
+      "views": 142,
       "analyst": "박광래",
       "target_price": "91,000원",
       "target_price_value": 91000,
@@ -2315,7 +2290,7 @@
       ],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 17.44,
+      "score": 17.55,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -2336,7 +2311,7 @@
         },
         {
           "label": "조회수",
-          "value": 2.04,
+          "value": 2.15,
           "kind": "boost"
         },
         {
@@ -2435,6 +2410,148 @@
     },
     {
       "source": "shinhan_investment_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "shinhan-gicomment-945450",
+      "title": "국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)",
+      "display_title": "국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-30",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=945450",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355718",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355718",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 42,
+      "analyst": "강진혁",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "변동성 장세 지나 내년 증시 방향성 주목 금일 KOSPI, KOSDAQ 각각 -1.2%, +2.3% 등락했습니다.",
+      "summary": "변동성 장세 지나 내년 증시 방향성 주목 금일 KOSPI, KOSDAQ 각각 -1.2%, +2.3% 등락했습니다. 올해 마지막 거래일 한산한 움직임 가운데 금리 및 AI·반도체 부담에 KOSPI는 횡보하며 수렴을 이어갔습니다.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 15.22,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "관심 종목(삼성전자)",
+        "관심 섹터/키워드(반도체)",
+        "이익 추정 상향/증가"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.0,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.62,
+          "kind": "boost"
+        },
+        {
+          "label": "마진율 개선",
+          "value": 1.5,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 패널티: 마감",
+          "value": -0.2,
+          "kind": "penalty"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "삼성전자"
+      ],
+      "priority_keyword_matches": [
+        "반도체"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "shinhan_investment_official",
       "category": "company",
       "category_label": "종목분석",
       "report_id": "shinhan-gicompanyanalyst-945424",
@@ -2449,7 +2566,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 1927,
+      "views": 2154,
       "analyst": "김형태",
       "target_price": "903,920원",
       "target_price_value": 903920,
@@ -2622,7 +2739,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 61,
+      "views": 92,
       "analyst": "박현우",
       "target_price": null,
       "target_price_value": null,
@@ -2676,7 +2793,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 13.4,
+      "score": 13.57,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -2696,13 +2813,13 @@
           "kind": "boost"
         },
         {
-          "label": "이익 추정 상향",
-          "value": 1.8,
+          "label": "조회수",
+          "value": 1.96,
           "kind": "boost"
         },
         {
-          "label": "조회수",
-          "value": 1.79,
+          "label": "이익 추정 상향",
+          "value": 1.8,
           "kind": "boost"
         },
         {
@@ -2791,7 +2908,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 4470,
+      "views": 4939,
       "analyst": "김형태",
       "target_price": "145,537원",
       "target_price_value": 145537,
@@ -2976,7 +3093,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 109,
+      "views": 142,
       "analyst": "박광래",
       "target_price": "91,000원",
       "target_price_value": 91000,
@@ -3086,7 +3203,7 @@
       ],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 17.44,
+      "score": 17.55,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -3107,7 +3224,7 @@
         },
         {
           "label": "조회수",
-          "value": 2.04,
+          "value": 2.15,
           "kind": "boost"
         },
         {
@@ -3206,6 +3323,148 @@
     },
     {
       "source": "shinhan_investment_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "shinhan-gicomment-945450",
+      "title": "국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)",
+      "display_title": "국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-30",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=945450",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355718",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355718",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 42,
+      "analyst": "강진혁",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "변동성 장세 지나 내년 증시 방향성 주목 금일 KOSPI, KOSDAQ 각각 -1.2%, +2.3% 등락했습니다.",
+      "summary": "변동성 장세 지나 내년 증시 방향성 주목 금일 KOSPI, KOSDAQ 각각 -1.2%, +2.3% 등락했습니다. 올해 마지막 거래일 한산한 움직임 가운데 금리 및 AI·반도체 부담에 KOSPI는 횡보하며 수렴을 이어갔습니다.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 15.22,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "관심 종목(삼성전자)",
+        "관심 섹터/키워드(반도체)",
+        "이익 추정 상향/증가"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.0,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.62,
+          "kind": "boost"
+        },
+        {
+          "label": "마진율 개선",
+          "value": 1.5,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 패널티: 마감",
+          "value": -0.2,
+          "kind": "penalty"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "삼성전자"
+      ],
+      "priority_keyword_matches": [
+        "반도체"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "shinhan_investment_official",
       "category": "company",
       "category_label": "종목분석",
       "report_id": "shinhan-gicompanyanalyst-945424",
@@ -3220,7 +3479,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 1927,
+      "views": 2154,
       "analyst": "김형태",
       "target_price": "903,920원",
       "target_price_value": 903920,
@@ -3378,93 +3637,6 @@
       "has_change_signal": true
     },
     {
-      "source": "mirae_asset_official",
-      "category": "market",
-      "category_label": "시황정보",
-      "report_id": "mirae-2345243",
-      "title": "글로벌 마켓 브리핑(12월 30일)",
-      "display_title": "글로벌 마켓 브리핑(12월 30일)",
-      "broker": "미래에셋증권",
-      "published_date": "2026-12-30",
-      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2345243&messageNumber=2534&categoryId=1521",
-      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149299.pdf?attachmentId=2149299",
-      "primary_url": "https://securities.miraeasset.com/bbs/download/2149299.pdf?attachmentId=2149299",
-      "primary_url_label": "PDF",
-      "subject": null,
-      "subject_key": null,
-      "ticker": null,
-      "views": 0,
-      "analyst": "김주연",
-      "target_price": null,
-      "target_price_value": null,
-      "opinion": null,
-      "opinion_normalized": null,
-      "has_pdf_text": false,
-      "content_sources": [],
-      "excerpt": "글로벌 마켓 브리핑(12월 30일)",
-      "summary": "글로벌 마켓 브리핑(12월 30일)",
-      "summary_engine": "rule",
-      "investment_memo": {},
-      "estimate_metrics": [],
-      "estimate_signal_types": [],
-      "estimate_reasons": [],
-      "estimate_revisions": [],
-      "stance": "neutral",
-      "score": 3.2,
-      "score_reasons": [
-        "시황정보 카테고리",
-        "공식 소스",
-        "우선 추적 증권사"
-      ],
-      "score_breakdown": [
-        {
-          "label": "시황정보 카테고리",
-          "value": 1.8,
-          "kind": "boost"
-        },
-        {
-          "label": "우선 추적 증권사",
-          "value": 0.75,
-          "kind": "boost"
-        },
-        {
-          "label": "소스 가중치",
-          "value": 0.45,
-          "kind": "boost"
-        },
-        {
-          "label": "애널리스트",
-          "value": 0.2,
-          "kind": "boost"
-        }
-      ],
-      "link_health": {
-        "status": "pdf_preferred",
-        "primary_kind": "pdf",
-        "has_pdf": true,
-        "has_detail": true,
-        "detail_host": "securities.miraeasset.com",
-        "pdf_host": "securities.miraeasset.com",
-        "note": "PDF 링크를 대표 링크로 사용합니다."
-      },
-      "priority_subject_matches": [],
-      "priority_keyword_matches": [],
-      "is_priority_match": false,
-      "previous_report_date": null,
-      "previous_target_price": null,
-      "previous_opinion": null,
-      "previous_analyst": null,
-      "target_price_change": null,
-      "target_price_change_pct": null,
-      "opinion_changed": false,
-      "opinion_change_direction": null,
-      "analyst_changed": false,
-      "coverage_initiated": false,
-      "change_types": [],
-      "change_reasons": [],
-      "has_change_signal": false
-    },
-    {
       "source": "shinhan_investment_official",
       "category": "company",
       "category_label": "종목분석",
@@ -3480,7 +3652,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 61,
+      "views": 92,
       "analyst": "박현우",
       "target_price": null,
       "target_price_value": null,
@@ -3534,7 +3706,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 13.4,
+      "score": 13.57,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -3554,13 +3726,13 @@
           "kind": "boost"
         },
         {
-          "label": "이익 추정 상향",
-          "value": 1.8,
+          "label": "조회수",
+          "value": 1.96,
           "kind": "boost"
         },
         {
-          "label": "조회수",
-          "value": 1.79,
+          "label": "이익 추정 상향",
+          "value": 1.8,
           "kind": "boost"
         },
         {
@@ -3647,7 +3819,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 15,
+      "views": 30,
       "analyst": "강진혁",
       "target_price": null,
       "target_price_value": null,
@@ -3666,7 +3838,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 11.68,
+      "score": 11.98,
       "score_reasons": [
         "시황정보 카테고리",
         "공식 소스",
@@ -3692,7 +3864,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.18,
+          "value": 1.48,
           "kind": "boost"
         },
         {
@@ -3747,93 +3919,6 @@
       "has_change_signal": false
     },
     {
-      "source": "mirae_asset_official",
-      "category": "market",
-      "category_label": "시황정보",
-      "report_id": "mirae-2345253",
-      "title": "마켓 뷰(12월 30일)",
-      "display_title": "마켓 뷰(12월 30일)",
-      "broker": "미래에셋증권",
-      "published_date": "2026-12-30",
-      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2345253&messageNumber=2535&categoryId=1521",
-      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149301.pdf?attachmentId=2149301",
-      "primary_url": "https://securities.miraeasset.com/bbs/download/2149301.pdf?attachmentId=2149301",
-      "primary_url_label": "PDF",
-      "subject": null,
-      "subject_key": null,
-      "ticker": null,
-      "views": 0,
-      "analyst": "김주연",
-      "target_price": null,
-      "target_price_value": null,
-      "opinion": null,
-      "opinion_normalized": null,
-      "has_pdf_text": false,
-      "content_sources": [],
-      "excerpt": "마켓 뷰(12월 30일)",
-      "summary": "마켓 뷰(12월 30일)",
-      "summary_engine": "rule",
-      "investment_memo": {},
-      "estimate_metrics": [],
-      "estimate_signal_types": [],
-      "estimate_reasons": [],
-      "estimate_revisions": [],
-      "stance": "neutral",
-      "score": 3.2,
-      "score_reasons": [
-        "시황정보 카테고리",
-        "공식 소스",
-        "우선 추적 증권사"
-      ],
-      "score_breakdown": [
-        {
-          "label": "시황정보 카테고리",
-          "value": 1.8,
-          "kind": "boost"
-        },
-        {
-          "label": "우선 추적 증권사",
-          "value": 0.75,
-          "kind": "boost"
-        },
-        {
-          "label": "소스 가중치",
-          "value": 0.45,
-          "kind": "boost"
-        },
-        {
-          "label": "애널리스트",
-          "value": 0.2,
-          "kind": "boost"
-        }
-      ],
-      "link_health": {
-        "status": "pdf_preferred",
-        "primary_kind": "pdf",
-        "has_pdf": true,
-        "has_detail": true,
-        "detail_host": "securities.miraeasset.com",
-        "pdf_host": "securities.miraeasset.com",
-        "note": "PDF 링크를 대표 링크로 사용합니다."
-      },
-      "priority_subject_matches": [],
-      "priority_keyword_matches": [],
-      "is_priority_match": false,
-      "previous_report_date": null,
-      "previous_target_price": null,
-      "previous_opinion": null,
-      "previous_analyst": null,
-      "target_price_change": null,
-      "target_price_change_pct": null,
-      "opinion_changed": false,
-      "opinion_change_direction": null,
-      "analyst_changed": false,
-      "coverage_initiated": false,
-      "change_types": [],
-      "change_reasons": [],
-      "has_change_signal": false
-    },
-    {
       "source": "shinhan_investment_official",
       "category": "economy",
       "category_label": "경제분석",
@@ -3849,7 +3934,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 38,
+      "views": 58,
       "analyst": "하건형",
       "target_price": null,
       "target_price_value": null,
@@ -3868,7 +3953,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 5.88,
+      "score": 6.06,
       "score_reasons": [
         "경제분석 카테고리",
         "공식 소스",
@@ -3882,7 +3967,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.58,
+          "value": 1.76,
           "kind": "boost"
         },
         {
@@ -3950,7 +4035,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 1927,
+      "views": 2154,
       "analyst": "김형태",
       "target_price": "903,920원",
       "target_price_value": 903920,
@@ -4123,7 +4208,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 4470,
+      "views": 4939,
       "analyst": "김형태",
       "target_price": "145,537원",
       "target_price_value": 145537,
@@ -4308,7 +4393,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 109,
+      "views": 142,
       "analyst": "박광래",
       "target_price": "91,000원",
       "target_price_value": 91000,
@@ -4418,7 +4503,7 @@
       ],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 17.44,
+      "score": 17.55,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -4439,7 +4524,7 @@
         },
         {
           "label": "조회수",
-          "value": 2.04,
+          "value": 2.15,
           "kind": "boost"
         },
         {
@@ -4538,6 +4623,148 @@
     },
     {
       "source": "shinhan_investment_official",
+      "category": "market",
+      "category_label": "시황정보",
+      "report_id": "shinhan-gicomment-945450",
+      "title": "국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)",
+      "display_title": "국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)",
+      "broker": "신한투자증권",
+      "published_date": "2026-12-30",
+      "detail_url": "https://bbs2.shinhansec.com/siw/board/message/view.file.pop.do?boardName=gicomment&messageId=945450",
+      "pdf_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355718",
+      "primary_url": "https://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355718",
+      "primary_url_label": "PDF",
+      "subject": null,
+      "subject_key": null,
+      "ticker": null,
+      "views": 42,
+      "analyst": "강진혁",
+      "target_price": null,
+      "target_price_value": null,
+      "opinion": null,
+      "opinion_normalized": null,
+      "has_pdf_text": false,
+      "content_sources": [
+        "html"
+      ],
+      "excerpt": "변동성 장세 지나 내년 증시 방향성 주목 금일 KOSPI, KOSDAQ 각각 -1.2%, +2.3% 등락했습니다.",
+      "summary": "변동성 장세 지나 내년 증시 방향성 주목 금일 KOSPI, KOSDAQ 각각 -1.2%, +2.3% 등락했습니다. 올해 마지막 거래일 한산한 움직임 가운데 금리 및 AI·반도체 부담에 KOSPI는 횡보하며 수렴을 이어갔습니다.",
+      "summary_engine": "rule",
+      "investment_memo": {},
+      "estimate_metrics": [],
+      "estimate_signal_types": [
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "estimate_reasons": [
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "estimate_revisions": [],
+      "stance": "positive",
+      "score": 15.22,
+      "score_reasons": [
+        "시황정보 카테고리",
+        "공식 소스",
+        "관심 종목(삼성전자)",
+        "관심 섹터/키워드(반도체)",
+        "이익 추정 상향/증가"
+      ],
+      "score_breakdown": [
+        {
+          "label": "관심 종목",
+          "value": 4.0,
+          "kind": "boost"
+        },
+        {
+          "label": "관심 섹터/키워드",
+          "value": 2.4,
+          "kind": "boost"
+        },
+        {
+          "label": "시황정보 카테고리",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "이익 추정 상향",
+          "value": 1.8,
+          "kind": "boost"
+        },
+        {
+          "label": "조회수",
+          "value": 1.62,
+          "kind": "boost"
+        },
+        {
+          "label": "마진율 개선",
+          "value": 1.5,
+          "kind": "boost"
+        },
+        {
+          "label": "우선 추적 증권사",
+          "value": 1.1,
+          "kind": "boost"
+        },
+        {
+          "label": "본문 정보량",
+          "value": 0.55,
+          "kind": "boost"
+        },
+        {
+          "label": "소스 가중치",
+          "value": 0.45,
+          "kind": "boost"
+        },
+        {
+          "label": "애널리스트",
+          "value": 0.2,
+          "kind": "boost"
+        },
+        {
+          "label": "제목 패널티: 마감",
+          "value": -0.2,
+          "kind": "penalty"
+        }
+      ],
+      "link_health": {
+        "status": "pdf_preferred",
+        "primary_kind": "pdf",
+        "has_pdf": true,
+        "has_detail": true,
+        "detail_host": "bbs2.shinhansec.com",
+        "pdf_host": "bbs2.shinhansec.com",
+        "note": "PDF 링크를 대표 링크로 사용합니다."
+      },
+      "priority_subject_matches": [
+        "삼성전자"
+      ],
+      "priority_keyword_matches": [
+        "반도체"
+      ],
+      "is_priority_match": true,
+      "previous_report_date": null,
+      "previous_target_price": null,
+      "previous_opinion": null,
+      "previous_analyst": null,
+      "target_price_change": null,
+      "target_price_change_pct": null,
+      "opinion_changed": false,
+      "opinion_change_direction": null,
+      "analyst_changed": false,
+      "coverage_initiated": false,
+      "change_types": [
+        "earnings_estimate_up",
+        "margin_estimate_up"
+      ],
+      "change_reasons": [
+        "이익 추정 상향/증가",
+        "마진율 추정 상승/개선"
+      ],
+      "has_change_signal": true
+    },
+    {
+      "source": "shinhan_investment_official",
       "category": "company",
       "category_label": "종목분석",
       "report_id": "shinhan-gicompanyanalyst-945423",
@@ -4552,7 +4779,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 61,
+      "views": 92,
       "analyst": "박현우",
       "target_price": null,
       "target_price_value": null,
@@ -4606,7 +4833,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 13.4,
+      "score": 13.57,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -4626,13 +4853,13 @@
           "kind": "boost"
         },
         {
-          "label": "이익 추정 상향",
-          "value": 1.8,
+          "label": "조회수",
+          "value": 1.96,
           "kind": "boost"
         },
         {
-          "label": "조회수",
-          "value": 1.79,
+          "label": "이익 추정 상향",
+          "value": 1.8,
           "kind": "boost"
         },
         {
@@ -4719,7 +4946,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 15,
+      "views": 30,
       "analyst": "강진혁",
       "target_price": null,
       "target_price_value": null,
@@ -4738,7 +4965,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 11.68,
+      "score": 11.98,
       "score_reasons": [
         "시황정보 카테고리",
         "공식 소스",
@@ -4764,7 +4991,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.18,
+          "value": 1.48,
           "kind": "boost"
         },
         {
@@ -4834,7 +5061,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 38,
+      "views": 58,
       "analyst": "하건형",
       "target_price": null,
       "target_price_value": null,
@@ -4853,7 +5080,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 5.88,
+      "score": 6.06,
       "score_reasons": [
         "경제분석 카테고리",
         "공식 소스",
@@ -4867,7 +5094,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.58,
+          "value": 1.76,
           "kind": "boost"
         },
         {
@@ -4898,180 +5125,6 @@
         "has_detail": true,
         "detail_host": "bbs2.shinhansec.com",
         "pdf_host": "bbs2.shinhansec.com",
-        "note": "PDF 링크를 대표 링크로 사용합니다."
-      },
-      "priority_subject_matches": [],
-      "priority_keyword_matches": [],
-      "is_priority_match": false,
-      "previous_report_date": null,
-      "previous_target_price": null,
-      "previous_opinion": null,
-      "previous_analyst": null,
-      "target_price_change": null,
-      "target_price_change_pct": null,
-      "opinion_changed": false,
-      "opinion_change_direction": null,
-      "analyst_changed": false,
-      "coverage_initiated": false,
-      "change_types": [],
-      "change_reasons": [],
-      "has_change_signal": false
-    },
-    {
-      "source": "mirae_asset_official",
-      "category": "market",
-      "category_label": "시황정보",
-      "report_id": "mirae-2345243",
-      "title": "글로벌 마켓 브리핑(12월 30일)",
-      "display_title": "글로벌 마켓 브리핑(12월 30일)",
-      "broker": "미래에셋증권",
-      "published_date": "2026-12-30",
-      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2345243&messageNumber=2534&categoryId=1521",
-      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149299.pdf?attachmentId=2149299",
-      "primary_url": "https://securities.miraeasset.com/bbs/download/2149299.pdf?attachmentId=2149299",
-      "primary_url_label": "PDF",
-      "subject": null,
-      "subject_key": null,
-      "ticker": null,
-      "views": 0,
-      "analyst": "김주연",
-      "target_price": null,
-      "target_price_value": null,
-      "opinion": null,
-      "opinion_normalized": null,
-      "has_pdf_text": false,
-      "content_sources": [],
-      "excerpt": "글로벌 마켓 브리핑(12월 30일)",
-      "summary": "글로벌 마켓 브리핑(12월 30일)",
-      "summary_engine": "rule",
-      "investment_memo": {},
-      "estimate_metrics": [],
-      "estimate_signal_types": [],
-      "estimate_reasons": [],
-      "estimate_revisions": [],
-      "stance": "neutral",
-      "score": 3.2,
-      "score_reasons": [
-        "시황정보 카테고리",
-        "공식 소스",
-        "우선 추적 증권사"
-      ],
-      "score_breakdown": [
-        {
-          "label": "시황정보 카테고리",
-          "value": 1.8,
-          "kind": "boost"
-        },
-        {
-          "label": "우선 추적 증권사",
-          "value": 0.75,
-          "kind": "boost"
-        },
-        {
-          "label": "소스 가중치",
-          "value": 0.45,
-          "kind": "boost"
-        },
-        {
-          "label": "애널리스트",
-          "value": 0.2,
-          "kind": "boost"
-        }
-      ],
-      "link_health": {
-        "status": "pdf_preferred",
-        "primary_kind": "pdf",
-        "has_pdf": true,
-        "has_detail": true,
-        "detail_host": "securities.miraeasset.com",
-        "pdf_host": "securities.miraeasset.com",
-        "note": "PDF 링크를 대표 링크로 사용합니다."
-      },
-      "priority_subject_matches": [],
-      "priority_keyword_matches": [],
-      "is_priority_match": false,
-      "previous_report_date": null,
-      "previous_target_price": null,
-      "previous_opinion": null,
-      "previous_analyst": null,
-      "target_price_change": null,
-      "target_price_change_pct": null,
-      "opinion_changed": false,
-      "opinion_change_direction": null,
-      "analyst_changed": false,
-      "coverage_initiated": false,
-      "change_types": [],
-      "change_reasons": [],
-      "has_change_signal": false
-    },
-    {
-      "source": "mirae_asset_official",
-      "category": "market",
-      "category_label": "시황정보",
-      "report_id": "mirae-2345253",
-      "title": "마켓 뷰(12월 30일)",
-      "display_title": "마켓 뷰(12월 30일)",
-      "broker": "미래에셋증권",
-      "published_date": "2026-12-30",
-      "detail_url": "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2345253&messageNumber=2535&categoryId=1521",
-      "pdf_url": "https://securities.miraeasset.com/bbs/download/2149301.pdf?attachmentId=2149301",
-      "primary_url": "https://securities.miraeasset.com/bbs/download/2149301.pdf?attachmentId=2149301",
-      "primary_url_label": "PDF",
-      "subject": null,
-      "subject_key": null,
-      "ticker": null,
-      "views": 0,
-      "analyst": "김주연",
-      "target_price": null,
-      "target_price_value": null,
-      "opinion": null,
-      "opinion_normalized": null,
-      "has_pdf_text": false,
-      "content_sources": [],
-      "excerpt": "마켓 뷰(12월 30일)",
-      "summary": "마켓 뷰(12월 30일)",
-      "summary_engine": "rule",
-      "investment_memo": {},
-      "estimate_metrics": [],
-      "estimate_signal_types": [],
-      "estimate_reasons": [],
-      "estimate_revisions": [],
-      "stance": "neutral",
-      "score": 3.2,
-      "score_reasons": [
-        "시황정보 카테고리",
-        "공식 소스",
-        "우선 추적 증권사"
-      ],
-      "score_breakdown": [
-        {
-          "label": "시황정보 카테고리",
-          "value": 1.8,
-          "kind": "boost"
-        },
-        {
-          "label": "우선 추적 증권사",
-          "value": 0.75,
-          "kind": "boost"
-        },
-        {
-          "label": "소스 가중치",
-          "value": 0.45,
-          "kind": "boost"
-        },
-        {
-          "label": "애널리스트",
-          "value": 0.2,
-          "kind": "boost"
-        }
-      ],
-      "link_health": {
-        "status": "pdf_preferred",
-        "primary_kind": "pdf",
-        "has_pdf": true,
-        "has_detail": true,
-        "detail_host": "securities.miraeasset.com",
-        "pdf_host": "securities.miraeasset.com",
         "note": "PDF 링크를 대표 링크로 사용합니다."
       },
       "priority_subject_matches": [],
