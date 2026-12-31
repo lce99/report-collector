@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
-  "requested_date": "2026-12-30",
-  "generated_at": "2026-12-30T23:41:10+09:00",
-  "collection_note": "",
+  "requested_date": "2026-12-31",
+  "generated_at": "2026-12-31T23:52:00+09:00",
+  "collection_note": "2026-12-31 기준 리포트가 없어 2026-12-30 자료로 대체했습니다.",
   "dashboard_url": "https://lce99.github.io/report-collector/?date=2026-12-30",
   "editorial_note": "이익 추정 상향 5건, 마진 개선 3건이 감지됐습니다. 오늘은 종목분석 리포트가 4건으로 가장 많았습니다. 신한투자증권 발간 비중이 높았고, 우선 확인할 만한 핵심 리포트는 삼성전자; 약세 시나리오를 선반영한 주가, 풍산; 구리 가격과 환율이 동시에 부담인 4분기, 국내 주식 마감 시황 - 일장춘몽 2026, 호시우보 2027(12월 30일)입니다.",
   "keywords": [
@@ -60,7 +60,7 @@
         "collector": "NaverResearchCollector",
         "status": "empty",
         "report_count": 0,
-        "duration_seconds": 11.49,
+        "duration_seconds": 10.61,
         "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
       },
       {
@@ -69,7 +69,7 @@
         "collector": "MiraeAssetCollector",
         "status": "failed",
         "report_count": 0,
-        "duration_seconds": 63.66,
+        "duration_seconds": 64.51,
         "message": "URLError: <urlopen error timed out>"
       },
       {
@@ -78,8 +78,8 @@
         "collector": "KoreaInvestmentCollector",
         "status": "failed",
         "report_count": 0,
-        "duration_seconds": 63.35,
-        "message": "URLError: <urlopen error timed out>"
+        "duration_seconds": 1.58,
+        "message": "HTTPError: HTTP Error 403: Forbidden"
       },
       {
         "source": "shinhan_investment_official",
@@ -87,14 +87,14 @@
         "collector": "ShinhanInvestmentCollector",
         "status": "ok",
         "report_count": 7,
-        "duration_seconds": 6.19,
+        "duration_seconds": 6.92,
         "message": ""
       }
     ],
     "collector_health_summary": {
       "available": true,
       "active_date": "2026-12-30",
-      "attempt_count": 1,
+      "attempt_count": 2,
       "ok_sources": 1,
       "empty_sources": 1,
       "failed_sources": 2,
@@ -102,6 +102,49 @@
       "deduped_report_count": 7
     },
     "collector_health_attempts": [
+      {
+        "date": "2026-12-31",
+        "raw_report_count": 0,
+        "deduped_report_count": 0,
+        "collectors": [
+          {
+            "source": "naver_research",
+            "label": "네이버 금융 리서치",
+            "collector": "NaverResearchCollector",
+            "status": "empty",
+            "report_count": 0,
+            "duration_seconds": 10.67,
+            "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
+          },
+          {
+            "source": "mirae_asset_official",
+            "label": "미래에셋증권 공식",
+            "collector": "MiraeAssetCollector",
+            "status": "failed",
+            "report_count": 0,
+            "duration_seconds": 65.31,
+            "message": "URLError: <urlopen error timed out>"
+          },
+          {
+            "source": "korea_investment_official",
+            "label": "한국투자증권 공식",
+            "collector": "KoreaInvestmentCollector",
+            "status": "failed",
+            "report_count": 0,
+            "duration_seconds": 1.5,
+            "message": "HTTPError: HTTP Error 403: Forbidden"
+          },
+          {
+            "source": "shinhan_investment_official",
+            "label": "신한투자증권 공식",
+            "collector": "ShinhanInvestmentCollector",
+            "status": "empty",
+            "report_count": 0,
+            "duration_seconds": 3.86,
+            "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
+          }
+        ]
+      },
       {
         "date": "2026-12-30",
         "raw_report_count": 7,
@@ -113,7 +156,7 @@
             "collector": "NaverResearchCollector",
             "status": "empty",
             "report_count": 0,
-            "duration_seconds": 11.49,
+            "duration_seconds": 10.61,
             "message": "정상 종료됐지만 해당 날짜 리포트가 없습니다."
           },
           {
@@ -122,7 +165,7 @@
             "collector": "MiraeAssetCollector",
             "status": "failed",
             "report_count": 0,
-            "duration_seconds": 63.66,
+            "duration_seconds": 64.51,
             "message": "URLError: <urlopen error timed out>"
           },
           {
@@ -131,8 +174,8 @@
             "collector": "KoreaInvestmentCollector",
             "status": "failed",
             "report_count": 0,
-            "duration_seconds": 63.35,
-            "message": "URLError: <urlopen error timed out>"
+            "duration_seconds": 1.58,
+            "message": "HTTPError: HTTP Error 403: Forbidden"
           },
           {
             "source": "shinhan_investment_official",
@@ -140,7 +183,7 @@
             "collector": "ShinhanInvestmentCollector",
             "status": "ok",
             "report_count": 7,
-            "duration_seconds": 6.19,
+            "duration_seconds": 6.92,
             "message": ""
           }
         ]
@@ -164,7 +207,7 @@
         "source": "korea_investment_official",
         "label": "한국투자증권 공식",
         "title": "한국투자증권 공식 수집 실패",
-        "message": "URLError: <urlopen error timed out>",
+        "message": "HTTPError: HTTP Error 403: Forbidden",
         "current_count": 0,
         "average_count": 2.4,
         "sample_days": 5
@@ -226,16 +269,16 @@
       "가격과"
     ],
     "selection_performance": {
-      "tracked_selections": 2095,
+      "tracked_selections": 2098,
       "pending_by_horizon": {
-        "1d": 9,
-        "7d": 43,
-        "30d": 263
+        "1d": 3,
+        "7d": 34,
+        "30d": 254
       },
       "completed_by_horizon": {
-        "1d": 2086,
-        "7d": 2052,
-        "30d": 1832
+        "1d": 2095,
+        "7d": 2064,
+        "30d": 1844
       },
       "priced_by_horizon": {
         "1d": 297,
@@ -861,7 +904,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 2154,
+          "views": 2234,
           "analyst": "김형태",
           "target_price": "903,920원",
           "target_price_value": 903920,
@@ -1034,7 +1077,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 4939,
+          "views": 5061,
           "analyst": "김형태",
           "target_price": "145,537원",
           "target_price_value": 145537,
@@ -1219,7 +1262,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 142,
+          "views": 178,
           "analyst": "박광래",
           "target_price": "91,000원",
           "target_price_value": 91000,
@@ -1329,7 +1372,7 @@
           ],
           "estimate_revisions": [],
           "stance": "neutral",
-          "score": 17.55,
+          "score": 17.65,
           "score_reasons": [
             "종목분석 카테고리",
             "공식 소스",
@@ -1350,7 +1393,7 @@
             },
             {
               "label": "조회수",
-              "value": 2.15,
+              "value": 2.25,
               "kind": "boost"
             },
             {
@@ -1463,7 +1506,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 92,
+          "views": 124,
           "analyst": "박현우",
           "target_price": null,
           "target_price_value": null,
@@ -1517,7 +1560,7 @@
           ],
           "estimate_revisions": [],
           "stance": "positive",
-          "score": 13.57,
+          "score": 13.7,
           "score_reasons": [
             "종목분석 카테고리",
             "공식 소스",
@@ -1538,7 +1581,7 @@
             },
             {
               "label": "조회수",
-              "value": 1.96,
+              "value": 2.09,
               "kind": "boost"
             },
             {
@@ -1635,7 +1678,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 42,
+          "views": 151,
           "analyst": "강진혁",
           "target_price": null,
           "target_price_value": null,
@@ -1660,7 +1703,7 @@
           ],
           "estimate_revisions": [],
           "stance": "positive",
-          "score": 15.22,
+          "score": 15.78,
           "score_reasons": [
             "시황정보 카테고리",
             "공식 소스",
@@ -1680,6 +1723,11 @@
               "kind": "boost"
             },
             {
+              "label": "조회수",
+              "value": 2.18,
+              "kind": "boost"
+            },
+            {
               "label": "시황정보 카테고리",
               "value": 1.8,
               "kind": "boost"
@@ -1687,11 +1735,6 @@
             {
               "label": "이익 추정 상향",
               "value": 1.8,
-              "kind": "boost"
-            },
-            {
-              "label": "조회수",
-              "value": 1.62,
               "kind": "boost"
             },
             {
@@ -1777,7 +1820,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 30,
+          "views": 101,
           "analyst": "강진혁",
           "target_price": null,
           "target_price_value": null,
@@ -1796,7 +1839,7 @@
           "estimate_reasons": [],
           "estimate_revisions": [],
           "stance": "neutral",
-          "score": 11.98,
+          "score": 12.5,
           "score_reasons": [
             "시황정보 카테고리",
             "공식 소스",
@@ -1816,13 +1859,13 @@
               "kind": "boost"
             },
             {
-              "label": "시황정보 카테고리",
-              "value": 1.8,
+              "label": "조회수",
+              "value": 2.0,
               "kind": "boost"
             },
             {
-              "label": "조회수",
-              "value": 1.48,
+              "label": "시황정보 카테고리",
+              "value": 1.8,
               "kind": "boost"
             },
             {
@@ -1892,7 +1935,7 @@
           "subject": null,
           "subject_key": null,
           "ticker": null,
-          "views": 58,
+          "views": 118,
           "analyst": "하건형",
           "target_price": null,
           "target_price_value": null,
@@ -1911,7 +1954,7 @@
           "estimate_reasons": [],
           "estimate_revisions": [],
           "stance": "neutral",
-          "score": 6.06,
+          "score": 6.37,
           "score_reasons": [
             "경제분석 카테고리",
             "공식 소스",
@@ -1925,7 +1968,7 @@
             },
             {
               "label": "조회수",
-              "value": 1.76,
+              "value": 2.07,
               "kind": "boost"
             },
             {
@@ -1995,7 +2038,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 4939,
+      "views": 5061,
       "analyst": "김형태",
       "target_price": "145,537원",
       "target_price_value": 145537,
@@ -2180,7 +2223,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 142,
+      "views": 178,
       "analyst": "박광래",
       "target_price": "91,000원",
       "target_price_value": 91000,
@@ -2290,7 +2333,7 @@
       ],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 17.55,
+      "score": 17.65,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -2311,7 +2354,7 @@
         },
         {
           "label": "조회수",
-          "value": 2.15,
+          "value": 2.25,
           "kind": "boost"
         },
         {
@@ -2424,7 +2467,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 42,
+      "views": 151,
       "analyst": "강진혁",
       "target_price": null,
       "target_price_value": null,
@@ -2449,7 +2492,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 15.22,
+      "score": 15.78,
       "score_reasons": [
         "시황정보 카테고리",
         "공식 소스",
@@ -2469,6 +2512,11 @@
           "kind": "boost"
         },
         {
+          "label": "조회수",
+          "value": 2.18,
+          "kind": "boost"
+        },
+        {
           "label": "시황정보 카테고리",
           "value": 1.8,
           "kind": "boost"
@@ -2476,11 +2524,6 @@
         {
           "label": "이익 추정 상향",
           "value": 1.8,
-          "kind": "boost"
-        },
-        {
-          "label": "조회수",
-          "value": 1.62,
           "kind": "boost"
         },
         {
@@ -2566,7 +2609,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 2154,
+      "views": 2234,
       "analyst": "김형태",
       "target_price": "903,920원",
       "target_price_value": 903920,
@@ -2739,7 +2782,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 92,
+      "views": 124,
       "analyst": "박현우",
       "target_price": null,
       "target_price_value": null,
@@ -2793,7 +2836,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 13.57,
+      "score": 13.7,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -2814,7 +2857,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.96,
+          "value": 2.09,
           "kind": "boost"
         },
         {
@@ -2908,7 +2951,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 4939,
+      "views": 5061,
       "analyst": "김형태",
       "target_price": "145,537원",
       "target_price_value": 145537,
@@ -3093,7 +3136,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 142,
+      "views": 178,
       "analyst": "박광래",
       "target_price": "91,000원",
       "target_price_value": 91000,
@@ -3203,7 +3246,7 @@
       ],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 17.55,
+      "score": 17.65,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -3224,7 +3267,7 @@
         },
         {
           "label": "조회수",
-          "value": 2.15,
+          "value": 2.25,
           "kind": "boost"
         },
         {
@@ -3337,7 +3380,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 42,
+      "views": 151,
       "analyst": "강진혁",
       "target_price": null,
       "target_price_value": null,
@@ -3362,7 +3405,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 15.22,
+      "score": 15.78,
       "score_reasons": [
         "시황정보 카테고리",
         "공식 소스",
@@ -3382,6 +3425,11 @@
           "kind": "boost"
         },
         {
+          "label": "조회수",
+          "value": 2.18,
+          "kind": "boost"
+        },
+        {
           "label": "시황정보 카테고리",
           "value": 1.8,
           "kind": "boost"
@@ -3389,11 +3437,6 @@
         {
           "label": "이익 추정 상향",
           "value": 1.8,
-          "kind": "boost"
-        },
-        {
-          "label": "조회수",
-          "value": 1.62,
           "kind": "boost"
         },
         {
@@ -3479,7 +3522,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 2154,
+      "views": 2234,
       "analyst": "김형태",
       "target_price": "903,920원",
       "target_price_value": 903920,
@@ -3652,7 +3695,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 92,
+      "views": 124,
       "analyst": "박현우",
       "target_price": null,
       "target_price_value": null,
@@ -3706,7 +3749,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 13.57,
+      "score": 13.7,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -3727,7 +3770,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.96,
+          "value": 2.09,
           "kind": "boost"
         },
         {
@@ -3819,7 +3862,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 30,
+      "views": 101,
       "analyst": "강진혁",
       "target_price": null,
       "target_price_value": null,
@@ -3838,7 +3881,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 11.98,
+      "score": 12.5,
       "score_reasons": [
         "시황정보 카테고리",
         "공식 소스",
@@ -3858,13 +3901,13 @@
           "kind": "boost"
         },
         {
-          "label": "시황정보 카테고리",
-          "value": 1.8,
+          "label": "조회수",
+          "value": 2.0,
           "kind": "boost"
         },
         {
-          "label": "조회수",
-          "value": 1.48,
+          "label": "시황정보 카테고리",
+          "value": 1.8,
           "kind": "boost"
         },
         {
@@ -3934,7 +3977,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 58,
+      "views": 118,
       "analyst": "하건형",
       "target_price": null,
       "target_price_value": null,
@@ -3953,7 +3996,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 6.06,
+      "score": 6.37,
       "score_reasons": [
         "경제분석 카테고리",
         "공식 소스",
@@ -3967,7 +4010,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.76,
+          "value": 2.07,
           "kind": "boost"
         },
         {
@@ -4035,7 +4078,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 2154,
+      "views": 2234,
       "analyst": "김형태",
       "target_price": "903,920원",
       "target_price_value": 903920,
@@ -4208,7 +4251,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 4939,
+      "views": 5061,
       "analyst": "김형태",
       "target_price": "145,537원",
       "target_price_value": 145537,
@@ -4393,7 +4436,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 142,
+      "views": 178,
       "analyst": "박광래",
       "target_price": "91,000원",
       "target_price_value": 91000,
@@ -4503,7 +4546,7 @@
       ],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 17.55,
+      "score": 17.65,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -4524,7 +4567,7 @@
         },
         {
           "label": "조회수",
-          "value": 2.15,
+          "value": 2.25,
           "kind": "boost"
         },
         {
@@ -4637,7 +4680,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 42,
+      "views": 151,
       "analyst": "강진혁",
       "target_price": null,
       "target_price_value": null,
@@ -4662,7 +4705,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 15.22,
+      "score": 15.78,
       "score_reasons": [
         "시황정보 카테고리",
         "공식 소스",
@@ -4682,6 +4725,11 @@
           "kind": "boost"
         },
         {
+          "label": "조회수",
+          "value": 2.18,
+          "kind": "boost"
+        },
+        {
           "label": "시황정보 카테고리",
           "value": 1.8,
           "kind": "boost"
@@ -4689,11 +4737,6 @@
         {
           "label": "이익 추정 상향",
           "value": 1.8,
-          "kind": "boost"
-        },
-        {
-          "label": "조회수",
-          "value": 1.62,
           "kind": "boost"
         },
         {
@@ -4779,7 +4822,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 92,
+      "views": 124,
       "analyst": "박현우",
       "target_price": null,
       "target_price_value": null,
@@ -4833,7 +4876,7 @@
       ],
       "estimate_revisions": [],
       "stance": "positive",
-      "score": 13.57,
+      "score": 13.7,
       "score_reasons": [
         "종목분석 카테고리",
         "공식 소스",
@@ -4854,7 +4897,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.96,
+          "value": 2.09,
           "kind": "boost"
         },
         {
@@ -4946,7 +4989,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 30,
+      "views": 101,
       "analyst": "강진혁",
       "target_price": null,
       "target_price_value": null,
@@ -4965,7 +5008,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 11.98,
+      "score": 12.5,
       "score_reasons": [
         "시황정보 카테고리",
         "공식 소스",
@@ -4985,13 +5028,13 @@
           "kind": "boost"
         },
         {
-          "label": "시황정보 카테고리",
-          "value": 1.8,
+          "label": "조회수",
+          "value": 2.0,
           "kind": "boost"
         },
         {
-          "label": "조회수",
-          "value": 1.48,
+          "label": "시황정보 카테고리",
+          "value": 1.8,
           "kind": "boost"
         },
         {
@@ -5061,7 +5104,7 @@
       "subject": null,
       "subject_key": null,
       "ticker": null,
-      "views": 58,
+      "views": 118,
       "analyst": "하건형",
       "target_price": null,
       "target_price_value": null,
@@ -5080,7 +5123,7 @@
       "estimate_reasons": [],
       "estimate_revisions": [],
       "stance": "neutral",
-      "score": 6.06,
+      "score": 6.37,
       "score_reasons": [
         "경제분석 카테고리",
         "공식 소스",
@@ -5094,7 +5137,7 @@
         },
         {
           "label": "조회수",
-          "value": 1.76,
+          "value": 2.07,
           "kind": "boost"
         },
         {
